@@ -1,0 +1,41 @@
+#!/bin/bash
+#PBS -q trc
+#PBS -l select=1:ncpus=40:vntype=cray_compute
+#PBS -l place=pack
+#PBS -j oe
+#PBS -N OQS_UniTEMPO
+#PBS -V
+
+# Conda's activation script expects interactive-shell variables such as PS1,
+# which PBS does not define.  Enable nounset only after activation.
+set -eo pipefail
+
+. /opt/modules/default/init/sh
+
+source /cray_home/sc1/anaconda3/etc/profile.d/conda.sh
+conda activate oqs
+
+set -u
+
+cd "$PBS_O_WORKDIR"
+
+export TEMPO_PYTHON=/cray_home/sc1/anaconda3/envs/oqs/bin/python
+export TEMPO_JULIA=/cray_home/sc1/.julia/juliaup/julia-1.10.13+0.x64.linux.gnu/bin/julia
+
+export JULIA_NUM_THREADS=1
+export OMP_NUM_THREADS=1
+export OPENBLAS_NUM_THREADS=1
+export MKL_NUM_THREADS=1
+
+echo "Host: $(hostname)"
+echo "Working directory: $PWD"
+echo "Python: $TEMPO_PYTHON"
+"$TEMPO_PYTHON" --version
+echo "Julia: $TEMPO_JULIA"
+"$TEMPO_JULIA" --version
+
+"$TEMPO_PYTHON" -c 'import numpy, scipy, tensornetwork, oqupy; print("Python dependencies OK")'
+"$TEMPO_JULIA" --startup-file=no --project="$PBS_O_WORKDIR" \
+    -e 'using UniformTEMPO, NPZ, SpecialFunctions; println("Julia dependencies OK")'
+
+exec bash run_UniTEMPO.sh --data-root "$PWD/data"

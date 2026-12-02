@@ -1,0 +1,46 @@
+#!/bin/bash
+#PBS -q trc
+#PBS -l select=1:ncpus=40:vntype=cray_compute
+
+## place=pack for single node jobs
+## place=scatter for two or more node jobs
+#PBS -l place=pack
+
+## join PBS output and error to a single file
+#PBS -j oe
+## Name of the JOB
+#PBS -N OQS_HOPS
+
+## Export the User Environment Variables to the PBS job.
+#PBS -V
+
+## Source the Environment Variables
+. /opt/modules/default/init/sh
+	
+## cd to PBS working directory
+cd "$PBS_O_WORKDIR"
+
+## Number of OMP threads for OpenMP jobs
+## Set according your Job
+## Comment it for MPI only jobs.
+export OMP_NUM_THREADS=1
+
+##PATH to your VASP executable
+#EXE=/lustrefs0/apps/gromacs/2018/gcc/7.3.0/bin/mdrun_mpi_d
+
+## run the executable
+## For MPI jobs like VASP, -n 40 means run a total of 40 MPI processes ; -N 40 means per node.
+## For 2 nodes it will be -n 80  -N 40 meaning it will run a total of 80 MPI processes in total and 40 per node
+## For 4 nodes it will be -n 160 -N 40 meaning it will run a total of 160 MPI processes in total  and 40 per node
+#aprun -n 320 -N 40 ${EXE} -deffnm tprfile
+
+#aprun -n 40 -N 40 -d 1 ${EXE} -deffnm npt0 -nsteps 250000
+#bash cagejob.sh
+#python parrun.py input.json par_run_scan_Del_hz_U_near_10
+#aprun -n 1 python GTO_STO_main.py try_dir/input_0000000010.json
+#python GTO_STO_main.py input.json &
+source /cray_home/sc1/anaconda3/etc/profile.d/conda.sh
+conda activate hops
+python -c 'import numpy, scipy, qutip, mesohops; print("HOPS Python dependencies OK")'
+bash run_HOPS.sh
+wait

@@ -1,0 +1,23 @@
+{
+  "bath_points_per_cutoff_time": 2,
+  "epsrel_floor": 1e-10,
+  "equilibrium_tolerance_percent": 2.0,
+  "guess_tolerance": 0.01,
+  "initial_epsrel": 0.001,
+  "initial_memory_fraction": 0.25,
+  "initial_steps": 40,
+  "max_sample_seconds": 604800,
+  "max_steps": 81920,
+  "max_trial_seconds": 172800,
+  "max_retries_per_sample": 3,
+  "retry_policy_version": 2,
+  "max_trials_per_sample": 200,
+  "memory_poll_seconds": 0.2,
+  "system_reserve_mib": 4096,
+  "minimum_worker_mib": 1024,
+  "omega0": 1.0,
+  "resource_wait_seconds": 30,
+  "system_points_per_period": 20,
+  "trace_distance_tolerance": 0.005,
+  "worker_overhead_mib": 192
+}

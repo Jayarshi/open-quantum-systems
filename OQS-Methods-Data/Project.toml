@@ -1,0 +1,13 @@
+[deps]
+NPZ = "15e1cf62-19b3-5cfa-8e77-841668bca605"
+SpecialFunctions = "276daf66-3868-5448-9aa4-cd146d93841b"
+UniformTEMPO = "df6cb18e-c722-4276-9e4b-1aef7d428362"
+
+[sources]
+UniformTEMPO = {url = "https://github.com/uniformTEMPO/UniformTEMPO.jl.git", rev = "b76a018c32e5415989761d902b1b0e95f1a337da"}
+
+[compat]
+julia = "1.10"
+NPZ = "0.4"
+SpecialFunctions = "2"
+UniformTEMPO = "0.1"
