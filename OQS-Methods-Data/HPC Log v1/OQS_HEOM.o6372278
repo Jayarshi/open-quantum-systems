@@ -1,0 +1,66 @@
+HEOM Python dependencies OK
+CPU cap                  : 36 processes
+CPU source               : nproc --all
+PBS nodefile entries     : 1
+total visible memory     : 64320 MiB (/proc/meminfo)
+memory launch watermark  : 48240 MiB (fraction 0.75)
+memory resume watermark  : 45024 MiB (fraction 0.70)
+emergency memory ceiling : 56280 MiB (fraction 0.875000)
+maximum retry ceiling    : 63033 MiB (fraction 0.98)
+system memory reserve    : 8040 MiB
+per-worker headroom      : 1024 MiB
+launch interval          : 5 seconds
+memory kill grace        : 10 seconds
+solver maximum depth     : 10
+maximum attempts         : 6
+selected HEOM samples    : 20
+completed trajectories   : 0
+permanently skipped      : 0
+active elsewhere         : 0
+resource-failure queue   : 0
+review queue             : 0
+retry queue              : 0
+pending queue            : 20
+run queue                : 20
+Started sample_id=21 pid=24149
+Started sample_id=22 pid=24164
+Started sample_id=23 pid=24179
+Started sample_id=24 pid=24195
+Started sample_id=25 pid=26598
+Started sample_id=26 pid=26618
+Completed sample_id=23 pid=24179
+Started sample_id=27 pid=26638
+Started sample_id=28 pid=26659
+Completed sample_id=24 pid=24195
+Started sample_id=29 pid=26682
+Completed sample_id=26 pid=26618
+Started sample_id=30 pid=26705
+Completed sample_id=25 pid=26598
+Started sample_id=31 pid=26728
+Completed sample_id=28 pid=26659
+Started sample_id=32 pid=26752
+Started sample_id=33 pid=26775
+Completed sample_id=27 pid=26638
+Started sample_id=34 pid=26799
+Completed sample_id=29 pid=26682
+Started sample_id=35 pid=26822
+Completed sample_id=31 pid=26728
+Completed sample_id=32 pid=26752
+Started sample_id=36 pid=26844
+Completed sample_id=33 pid=26775
+Started sample_id=37 pid=26865
+Started sample_id=38 pid=26890
+Completed sample_id=34 pid=26799
+Started sample_id=39 pid=26913
+Started sample_id=40 pid=26939
+Completed sample_id=37 pid=26865
+Completed sample_id=38 pid=26890
+Completed sample_id=40 pid=26939
+Completed sample_id=36 pid=26844
+Completed sample_id=35 pid=26822
+Completed sample_id=21 pid=24149
+Completed sample_id=39 pid=26913
+Failed sample_id=22 pid=24164 exit_code=1
+Completed sample_id=30 pid=26705
+Master reports: /lustrefs0/sc/sc1/Dibyendu/Jayarshi/Project-Pilot20/data/reports/MASTER_REPORT.txt and /lustrefs0/sc/sc1/Dibyendu/Jayarshi/Project-Pilot20/data/reports/MASTER_REPORT.json
+Master reports: /lustrefs0/sc/sc1/Dibyendu/Jayarshi/Project-Pilot20/data/reports/MASTER_REPORT.txt and MASTER_REPORT.json

@@ -1,0 +1,80 @@
+
+Testing Nr=4
+  esprit    | K=  8 | L2=4.683e-03 | Linf=8.666e-03 | successive=inf
+  espira-II | K=  8 | L2=5.906e-01 | Linf=6.565e-01 | successive=inf
+  espira-I  | K=  8 | L2=6.446e-03 | Linf=1.180e-02 | successive=inf
+  prony     | K=  8 | L2=4.683e-03 | Linf=8.666e-03 | successive=inf
+
+Testing Nr=5
+  esprit    | K= 10 | L2=3.826e-03 | Linf=7.536e-03 | successive=4.042e-03
+  espira-II | K= 10 | L2=5.295e-01 | Linf=7.919e-01 | successive=4.553e-01
+  espira-I  | K= 10 | L2=6.341e-03 | Linf=1.225e-02 | successive=5.250e-03
+  prony     | K= 10 | L2=3.826e-03 | Linf=7.536e-03 | successive=4.042e-03
+
+Converged correlation approximation:
+  Nr = 5
+  method = prony
+  final exponent count = 10
+  relative L2 error = 3.826e-03
+  maximum error = 7.536e-03
+  successive error = 4.042e-03
+10.0%. Run time:   2.06s. Est. time left: 00:00:00:18
+20.0%. Run time:   4.03s. Est. time left: 00:00:00:16
+30.0%. Run time:   5.97s. Est. time left: 00:00:00:13
+40.0%. Run time:   7.91s. Est. time left: 00:00:00:11
+50.0%. Run time:   9.88s. Est. time left: 00:00:00:09
+60.0%. Run time:  11.85s. Est. time left: 00:00:00:07
+70.0%. Run time:  13.81s. Est. time left: 00:00:00:05
+80.0%. Run time:  15.75s. Est. time left: 00:00:00:03
+90.0%. Run time:  17.66s. Est. time left: 00:00:00:01
+100.0%. Run time:  19.64s. Est. time left: 00:00:00:00
+Total run time:  19.64s
+10.0%. Run time:  36.67s. Est. time left: 00:00:05:30
+20.0%. Run time:  73.55s. Est. time left: 00:00:04:54
+30.0%. Run time: 110.79s. Est. time left: 00:00:04:18
+40.0%. Run time: 149.74s. Est. time left: 00:00:03:44
+50.0%. Run time: 184.68s. Est. time left: 00:00:03:04
+60.0%. Run time: 219.59s. Est. time left: 00:00:02:26
+70.0%. Run time: 254.48s. Est. time left: 00:00:01:49
+80.0%. Run time: 289.21s. Est. time left: 00:00:01:12
+90.0%. Run time: 323.90s. Est. time left: 00:00:00:35
+100.0%. Run time: 358.30s. Est. time left: 00:00:00:00
+Total run time: 358.30s
+HEOM max_depth 3 -> 4: max trace distance = 1.530826e-01 (not converged)
+10.0%. Run time: 141.70s. Est. time left: 00:00:21:15
+20.0%. Run time: 284.56s. Est. time left: 00:00:18:58
+30.0%. Run time: 417.32s. Est. time left: 00:00:16:13
+40.0%. Run time: 550.29s. Est. time left: 00:00:13:45
+50.0%. Run time: 683.22s. Est. time left: 00:00:11:23
+60.0%. Run time: 816.17s. Est. time left: 00:00:09:04
+70.0%. Run time: 940.18s. Est. time left: 00:00:06:42
+80.0%. Run time: 1061.05s. Est. time left: 00:00:04:25
+90.0%. Run time: 1181.84s. Est. time left: 00:00:02:11
+100.0%. Run time: 1302.70s. Est. time left: 00:00:00:00
+Total run time: 1302.70s
+HEOM max_depth 4 -> 5: max trace distance = 1.020404e-01 (not converged)
+10.0%. Run time: 544.33s. Est. time left: 00:01:21:38
+20.0%. Run time: 1088.68s. Est. time left: 00:01:12:34
+30.0%. Run time: 1631.82s. Est. time left: 00:01:03:27
+40.0%. Run time: 2122.01s. Est. time left: 00:00:53:03
+50.0%. Run time: 2597.84s. Est. time left: 00:00:43:17
+60.0%. Run time: 3076.81s. Est. time left: 00:00:34:11
+70.0%. Run time: 3555.39s. Est. time left: 00:00:25:23
+80.0%. Run time: 4035.22s. Est. time left: 00:00:16:48
+90.0%. Run time: 4515.76s. Est. time left: 00:00:08:21
+100.0%. Run time: 4994.06s. Est. time left: 00:00:00:00
+Total run time: 4994.06s
+HEOM max_depth 5 -> 6: max trace distance = 1.994852e-02 (not converged)
+10.0%. Run time: 1462.20s. Est. time left: 00:03:39:19
+20.0%. Run time: 2921.83s. Est. time left: 00:03:14:47
+30.0%. Run time: 4381.78s. Est. time left: 00:02:50:24
+40.0%. Run time: 5843.76s. Est. time left: 00:02:26:05
+50.0%. Run time: 7343.04s. Est. time left: 00:02:02:23
+60.0%. Run time: 8895.23s. Est. time left: 00:01:38:50
+70.0%. Run time: 10420.34s. Est. time left: 00:01:14:25
+80.0%. Run time: 11944.88s. Est. time left: 00:00:49:46
+90.0%. Run time: 13469.85s. Est. time left: 00:00:24:56
+100.0%. Run time: 14933.96s. Est. time left: 00:00:00:00
+Total run time: 14933.97s
+HEOM max_depth 6 -> 7: max trace distance = 2.832254e-03 (converged)
+Saved trajectory: /lustrefs0/sc/sc1/Dibyendu/Jayarshi/Project-Pilot20/data/trajectories/30.npz

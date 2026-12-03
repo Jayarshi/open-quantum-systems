@@ -1,0 +1,4 @@
+{
+  "outcome": "failed",
+  "reason": "RuntimeError: K versus K+2 did not converge within hierarchy_limit"
+}

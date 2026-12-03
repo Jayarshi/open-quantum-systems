@@ -1,0 +1,19 @@
+{
+  "dimension": 26,
+  "generalized_coupling": true,
+  "mesohops_version": "1.7.0",
+  "schema": 2,
+  "seeds": [
+    3408757160
+  ],
+  "spec": {
+    "adaptive_f_discard": 0.2,
+    "adaptive_update_step": 5,
+    "delta": 0.001,
+    "delta_s": 0.0,
+    "depth": 14,
+    "dt": 0.00031172097195914026,
+    "tau": 7.793024298978507e-05,
+    "tlen": 3.2418981083750587
+  }
+}

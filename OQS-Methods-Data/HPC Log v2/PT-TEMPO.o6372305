@@ -1,0 +1,17 @@
+PT-TEMPO Python dependencies OK
+Detected: 18 usable physical cores; RAM 64320MiB, available 52425MiB.
+Occupied by system/other processes 11895MiB; safety reserve 4096MiB.
+TEMPO usable 48329MiB; session worker ceiling 48137MiB; output /lustrefs0/sc/sc1/Dibyendu/Jayarshi/Project-Pilot20_v2/data
+Traceback (most recent call last):
+  File "/lustrefs0/sc/sc1/Dibyendu/Jayarshi/Project-Pilot20_v2/PT_TEMPO_controller.py", line 689, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/lustrefs0/sc/sc1/Dibyendu/Jayarshi/Project-Pilot20_v2/PT_TEMPO_controller.py", line 640, in main
+    prepare(args, cfg)
+  File "/lustrefs0/sc/sc1/Dibyendu/Jayarshi/Project-Pilot20_v2/PT_TEMPO_controller.py", line 324, in prepare
+    p = physical_parameters(row, cfg['omega0'])
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/lustrefs0/sc/sc1/Dibyendu/Jayarshi/Project-Pilot20_v2/PT_TEMPO_core.py", line 32, in physical_parameters
+    "t_max": float(row["t_max"])}
+                   ~~~^^^^^^^^^
+KeyError: 't_max'

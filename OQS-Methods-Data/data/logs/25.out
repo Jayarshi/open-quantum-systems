@@ -1,0 +1,50 @@
+
+Testing Nr=4
+  esprit    | K=  8 | L2=2.898e-02 | Linf=9.821e-03 | successive=inf
+  espira-II | K=  8 | L2=3.402e-01 | Linf=4.842e-01 | successive=inf
+  espira-I  | K=  8 | L2=1.405e-02 | Linf=3.842e-02 | successive=inf
+  prony     | K=  8 | L2=2.898e-02 | Linf=9.821e-03 | successive=inf
+
+Testing Nr=5
+  esprit    | K= 10 | L2=1.532e-02 | Linf=4.311e-03 | successive=2.476e-02
+  espira-II | K= 10 | L2=2.057e-01 | Linf=3.006e-01 | successive=3.209e-01
+  espira-I  | K= 10 | L2=4.735e-03 | Linf=1.499e-02 | successive=1.141e-02
+  prony     | K= 10 | L2=1.530e-02 | Linf=4.299e-03 | successive=2.480e-02
+
+Testing Nr=6
+  esprit    | K= 12 | L2=1.302e-02 | Linf=4.530e-03 | successive=1.066e-02
+  espira-II | K= 12 | L2=1.299e-01 | Linf=1.829e-01 | successive=1.905e-01
+  espira-I  | K= 12 | L2=5.408e-04 | Linf=2.298e-03 | successive=4.961e-03
+  prony     | K= 12 | L2=9.784e-03 | Linf=2.196e-03 | successive=1.169e-02
+
+Converged correlation approximation:
+  Nr = 6
+  method = espira-I
+  final exponent count = 12
+  relative L2 error = 5.408e-04
+  maximum error = 2.298e-03
+  successive error = 4.961e-03
+10.0%. Run time:   0.03s. Est. time left: 00:00:00:00
+20.0%. Run time:   0.05s. Est. time left: 00:00:00:00
+30.0%. Run time:   0.06s. Est. time left: 00:00:00:00
+40.0%. Run time:   0.07s. Est. time left: 00:00:00:00
+50.0%. Run time:   0.09s. Est. time left: 00:00:00:00
+60.0%. Run time:   0.10s. Est. time left: 00:00:00:00
+70.0%. Run time:   0.11s. Est. time left: 00:00:00:00
+80.0%. Run time:   0.13s. Est. time left: 00:00:00:00
+90.0%. Run time:   0.14s. Est. time left: 00:00:00:00
+100.0%. Run time:   0.15s. Est. time left: 00:00:00:00
+Total run time:   0.15s
+10.0%. Run time:   0.21s. Est. time left: 00:00:00:01
+20.0%. Run time:   0.42s. Est. time left: 00:00:00:01
+30.0%. Run time:   0.62s. Est. time left: 00:00:00:01
+40.0%. Run time:   0.83s. Est. time left: 00:00:00:01
+50.0%. Run time:   1.04s. Est. time left: 00:00:00:01
+60.0%. Run time:   1.25s. Est. time left: 00:00:00:00
+70.0%. Run time:   1.46s. Est. time left: 00:00:00:00
+80.0%. Run time:   1.66s. Est. time left: 00:00:00:00
+90.0%. Run time:   1.89s. Est. time left: 00:00:00:00
+100.0%. Run time:   2.10s. Est. time left: 00:00:00:00
+Total run time:   2.11s
+HEOM max_depth 3 -> 4: max trace distance = 8.601503e-04 (converged)
+Saved trajectory: /lustrefs0/sc/sc1/Dibyendu/Jayarshi/Project-Pilot20/data/trajectories/25.npz

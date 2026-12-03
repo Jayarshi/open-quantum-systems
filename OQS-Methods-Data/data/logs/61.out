@@ -1,0 +1,4 @@
+launcher cpu=10 grant=1771MiB active_workers=11/18
+id=61 trial=1 computed peak=1035MiB -> ready (guessed_refinement_1)
+launcher cpu=12 grant=1554MiB active_workers=16/18
+id=61 trial=2 computed peak=867MiB -> validated (guessed_trajectories_converged)

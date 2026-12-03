@@ -1,0 +1,17 @@
+{
+  "outcome": "prepared",
+  "report": {
+    "frozen_parameters": {
+      "adaptive_f_discard": 0.2,
+      "adaptive_update_step": 5,
+      "delta_a": null,
+      "delta_s": 0.0,
+      "dt": 0.0006217376749731143,
+      "hierarchy_depth": 10,
+      "noise_tau": 0.00015543441874327858,
+      "noise_tlen": 1.0893773766725185,
+      "worker_policy": "all_available_cores_subject_to_memory"
+    },
+    "prepared": true
+  }
+}

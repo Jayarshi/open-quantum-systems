@@ -1,0 +1,15 @@
+{
+  "attempts": [
+    {
+      "outcome": "prepared",
+      "peak_rss_mib": 1131.2734375,
+      "wall_seconds": 3436.034752224572
+    }
+  ],
+  "available_mib": 48032,
+  "memory_budget_mib": 10240,
+  "reason": "prepared",
+  "sample_id": 83,
+  "signature": "4732c43489f7862c03f2346c64069a85d72dfc33c8db5e3b7fb3fcb605cfe97f",
+  "status": "prepared"
+}

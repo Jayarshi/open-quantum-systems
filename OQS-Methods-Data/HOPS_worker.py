@@ -43,6 +43,16 @@ def settings(depth: int, dt: float, tau: float, tlen: float,
                 adaptive_f_discard=float(adaptive_f_discard))
 
 
+def hierarchy_depth_schedule(cfg: dict) -> list[int]:
+    """Use coarse K increments through the configured boundary, then K+1."""
+    coarse = list(range(
+        cfg['hierarchy_start'], cfg['hierarchy_fine_start'] + 1,
+        cfg['hierarchy_step']))
+    fine = list(range(cfg['hierarchy_fine_start'] + 1,
+                      cfg['hierarchy_limit'] + 1))
+    return coarse + fine
+
+
 def noise_quality(modes, tau: float, tlen: float, max_points: int) -> dict:
     """Measure the covariance change from FFT circulant-eigenvalue clipping."""
     count = math.ceil(tlen / tau) + 1
@@ -380,9 +390,7 @@ def converge(path: Path, physical: dict, t_end: float, cfg: dict,
     while True:
         preflight_tlen = t_end + 2 * problem.snap_dt(cfg['dt'])
         grid_checks = []
-        for preflight_depth in range(
-                cfg['hierarchy_start'], cfg['hierarchy_limit'] + 1,
-                cfg['hierarchy_step']):
+        for preflight_depth in hierarchy_depth_schedule(cfg):
             preflight_dt, _ = stable_dt(
                 problem, cfg['dt'], preflight_depth)
             preflight_tau = cfg['noise_tau_factor'] * preflight_dt
@@ -567,6 +575,10 @@ def converge(path: Path, physical: dict, t_end: float, cfg: dict,
         progress = state.get('hierarchy_progress', {})
         start_depth = state['adaptive_benchmark']['selected_start_depth']
         lower = int(progress.get('lower', start_depth))
+        depth_schedule = hierarchy_depth_schedule(cfg)
+        if lower not in depth_schedule:
+            raise RuntimeError(
+                f'saved hierarchy depth K{lower} is outside the current schedule')
         checks = list(progress.get('checks', []))
         if checks and any(
                 item.get('comparison_metric') != cfg['comparison_metric']
@@ -576,12 +588,14 @@ def converge(path: Path, physical: dict, t_end: float, cfg: dict,
             # Re-evaluate only the last two pairs under the new metric. This
             # reuses K8/K10/K12 caches without repeating the obviously coarse
             # K6 screen from the earlier trace-distance campaign.
-            lower = max(start_depth, lower - 2 * cfg['hierarchy_step'])
+            lower_index = depth_schedule.index(lower)
+            start_index = depth_schedule.index(start_depth)
+            lower = depth_schedule[max(start_index, lower_index - 2)]
             checks = []
             state['hierarchy_progress'] = dict(lower=lower, checks=checks)
             write_json(stage_file, state)
-        while lower + cfg['hierarchy_step'] <= cfg['hierarchy_limit']:
-            higher = lower + cfg['hierarchy_step']
+        while depth_schedule.index(lower) + 1 < len(depth_schedule):
+            higher = depth_schedule[depth_schedule.index(lower) + 1]
             dt, stability = stable_dt(problem, cfg['dt'], higher)
             tau = cfg['noise_tau_factor'] * dt
             low_spec = settings(lower, dt, tau, tlen, delta_a, delta_s,
@@ -620,7 +634,9 @@ def converge(path: Path, physical: dict, t_end: float, cfg: dict,
                 break
             lower = higher
         if 'hierarchy' not in state:
-            raise RuntimeError('K versus K+2 did not converge within hierarchy_limit')
+            raise RuntimeError(
+                'successive-K hierarchy comparison did not converge through '
+                f'K{cfg["hierarchy_limit"]}')
 
     depth = state['hierarchy']['depth']
     if 'basis_strategy' not in state:
@@ -806,7 +822,8 @@ def converge(path: Path, physical: dict, t_end: float, cfg: dict,
             f'no trajectory worker fits safely: budget={budget} MiB, '
             f'parent_rss={parent_rss_mib:.1f} MiB, '
             f'measured_worker_peak={measured_worker_mib} MiB')
-    workers = min(os.cpu_count() or 1, memory_workers)
+    available_cores = len(os.sched_getaffinity(0))
+    workers = min(cfg['max_workers'], available_cores, memory_workers)
     print(f'stage 7/7: final ensemble with {workers} parallel worker(s)',
           flush=True)
     _, _, report = run_hops_ensemble(

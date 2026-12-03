@@ -1,0 +1,16 @@
+{
+  "id": 51,
+  "status": "ready",
+  "retryable": true,
+  "reason": "larger_memory_reservation",
+  "attempts": 1,
+  "dt": 0.2428688678678963,
+  "tcut": 4.371639621622133,
+  "epsrel": 9.042e-05,
+  "t_end": 77.96090658559471,
+  "initial_t_end": 77.96090658559471,
+  "distance": null,
+  "tolerance": null,
+  "peak_memory_mib": 2062.3,
+  "output": null
+}

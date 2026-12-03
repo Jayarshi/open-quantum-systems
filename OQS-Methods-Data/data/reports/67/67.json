@@ -1,0 +1,16 @@
+{
+  "id": 67,
+  "status": "memory_issue",
+  "retryable": false,
+  "reason": "memory_issue_after_retry_budget_exhausted",
+  "attempts": 16,
+  "dt": 0.007674705951358196,
+  "tcut": 1.7114594271528776,
+  "epsrel": 3.724e-09,
+  "t_end": 3.0698823805432784,
+  "initial_t_end": 3.0698823805432784,
+  "distance": 0.0194813,
+  "tolerance": 0.0016666666666666668,
+  "peak_memory_mib": 1529.4,
+  "output": null
+}

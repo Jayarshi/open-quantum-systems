@@ -1,0 +1,23 @@
+HEOM MASTER REPORT
+Generated (UTC): 2026-12-02T19:07:39+00:00
+Completed: 19 out of 20 tried (20 total HEOM samples)
+For review: 0
+Complete sample failures: 1
+Retry pending: 0
+Active: 0
+Not tried: 0
+
+FOR REVIEW
+None
+
+COMPLETE SAMPLE FAILURES
+sample_id=22, attempt=1, reason=parameter_or_data: parameter_or_data: failed after 3485.33 seconds due to RuntimeError: Max-depth convergence was not reached through max_depth_limit=10. Last error: 2.925320e-02.
+
+RETRY PENDING
+None
+
+ACTIVE
+None
+
+NOT TRIED
+None

@@ -1,0 +1,32 @@
+launcher cpu=2 grant=1024MiB active_workers=13/18
+id=69 trial=1 computed peak=957MiB -> ready (guessed_refinement_1)
+launcher cpu=2 grant=1436MiB active_workers=15/18
+id=69 trial=2 computed peak=1334MiB -> ready (guessed_refinement_2)
+launcher cpu=0 grant=2001MiB active_workers=11/18
+id=69 trial=3 computed peak=1153MiB -> ready (guessed_refinement_3)
+launcher cpu=7 grant=1730MiB active_workers=9/18
+id=69 trial=4 computed peak=1308MiB -> ready (individual_search_after_guess_comparisons)
+launcher cpu=3 grant=1373MiB active_workers=7/18
+id=69 trial=5 computed peak=972MiB -> ready (verify_bath_cutoff)
+launcher cpu=3 grant=1458MiB active_workers=8/18
+id=69 trial=6 computed peak=807MiB -> ready (original_system_short_dt)
+launcher cpu=3 grant=1024MiB active_workers=8/18
+id=69 trial=7 computed peak=1063MiB -> ready (verify_short_dt)
+launcher cpu=3 grant=1595MiB active_workers=8/18
+id=69 trial=8 computed peak=870MiB -> ready (refine_short_dt)
+launcher cpu=3 grant=2015MiB active_workers=7/18
+id=69 trial=9 computed peak=901MiB -> ready (original_system_full_horizon)
+launcher cpu=3 grant=2215MiB active_workers=6/18
+id=69 trial=10 computed peak=968MiB -> ready (verify_precision)
+launcher cpu=3 grant=2908MiB active_workers=5/18
+id=69 trial=11 computed peak=1029MiB -> ready (refine_precision)
+launcher cpu=2 grant=2852MiB active_workers=4/18
+id=69 trial=12 computed peak=1124MiB -> ready (refine_precision)
+launcher cpu=2 grant=2568MiB active_workers=4/18
+id=69 trial=13 computed peak=2049MiB -> ready (refine_precision)
+launcher cpu=2 grant=3075MiB active_workers=3/18
+id=69 trial=14 numerical_error peak=861MiB -> ready (retry_after_JuliaProcessError)
+launcher cpu=0 grant=18867MiB active_workers=1/18
+id=69 trial=15 numerical_error peak=860MiB -> ready (retry_after_JuliaProcessError)
+launcher cpu=0 grant=20832MiB active_workers=1/18
+id=69 trial=16 numerical_error peak=895MiB -> memory_limited (memory_issue_after_retry_budget_exhausted)

@@ -1,0 +1,16 @@
+{
+  "attempts": [
+    {
+      "outcome": "failed",
+      "peak_rss_mib": 1975.3046875,
+      "reason": "RuntimeError: K versus K+2 did not converge within hierarchy_limit",
+      "wall_seconds": 39482.701244732365
+    }
+  ],
+  "available_mib": 48032,
+  "memory_budget_mib": 10240,
+  "reason": "RuntimeError: K versus K+2 did not converge within hierarchy_limit",
+  "sample_id": 87,
+  "signature": "4732c43489f7862c03f2346c64069a85d72dfc33c8db5e3b7fb3fcb605cfe97f",
+  "status": "failed"
+}

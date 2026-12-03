@@ -1,0 +1,8 @@
+launcher cpu=4 grant=2560MiB active_workers=5/18
+id=44 trial=1 memory peak=2571MiB -> ready (larger_memory_reservation)
+launcher cpu=0 grant=41031MiB active_workers=1/18
+id=44 trial=2 memory peak=41270MiB -> ready (cheaper_parameters_after_memory)
+launcher cpu=0 grant=49730MiB active_workers=1/18
+id=44 trial=3 computed peak=1222MiB -> ready (verify_bath_cutoff)
+launcher cpu=0 grant=2573MiB active_workers=1/18
+id=44 trial=4 memory peak=2577MiB -> memory_limited (memory_issue_after_retry_budget_exhausted)

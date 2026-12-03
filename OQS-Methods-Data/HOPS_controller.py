@@ -101,7 +101,8 @@ def read_config(path: Path) -> dict:
     for name in positive:
         if not math.isfinite(float(cfg[name])) or cfg[name] <= 0:
             raise ValueError(f'{name} must be finite and positive')
-    integer = ('hierarchy_start', 'hierarchy_step', 'hierarchy_limit', 'bath_max_nr',
+    integer = ('hierarchy_start', 'hierarchy_step', 'hierarchy_fine_start',
+               'hierarchy_limit', 'bath_max_nr',
                'benchmark_seeds', 'pilot_workers',
                'adaptive_update_step',
                'max_grid_refinements', 'max_noise_refinements',
@@ -113,6 +114,8 @@ def read_config(path: Path) -> dict:
             raise ValueError(f'{name} must be a positive integer')
     schedule = cfg['pilot_seed_schedule']
     if (cfg['hierarchy_limit'] <= cfg['hierarchy_start']
+            or not cfg['hierarchy_start'] <= cfg['hierarchy_fine_start'] < cfg['hierarchy_limit']
+            or (cfg['hierarchy_fine_start'] - cfg['hierarchy_start']) % cfg['hierarchy_step']
             or cfg['benchmark_seeds'] != 1
             or not isinstance(schedule, list) or not schedule
             or schedule != [1]
@@ -233,7 +236,8 @@ def run_sample(root: Path, row: dict, cfg: dict, signature: str,
             old_cfg = saved.get('config', {})
             changed = {key for key in set(old_cfg) | set(cfg)
                        if old_cfg.get(key) != cfg.get(key)}
-            safe_keys = {'hierarchy_start', 'hierarchy_limit',
+            safe_keys = {'hierarchy_start', 'hierarchy_step',
+                         'hierarchy_fine_start', 'hierarchy_limit',
                          'hierarchy_tolerance',
                          'comparison_metric', 'hierarchy_screen_factor',
                          'bath_l2_tolerance', 'bath_max_tolerance',
@@ -263,7 +267,8 @@ def run_sample(root: Path, row: dict, cfg: dict, signature: str,
             state['signature'] = signature
             scientific_keys = {
                 'bath_l2_tolerance', 'bath_max_tolerance',
-                'hierarchy_start', 'hierarchy_limit', 'hierarchy_tolerance',
+                'hierarchy_start', 'hierarchy_step', 'hierarchy_fine_start',
+                'hierarchy_limit', 'hierarchy_tolerance',
                 'adaptive_saturation_fraction'}
             if changed & scientific_keys:
                 state['status'] = 'ready'

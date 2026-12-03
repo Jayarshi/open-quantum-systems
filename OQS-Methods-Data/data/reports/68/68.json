@@ -1,0 +1,16 @@
+{
+  "id": 68,
+  "status": "converged",
+  "retryable": false,
+  "reason": "guessed_trajectories_converged",
+  "attempts": 3,
+  "dt": 0.018121879096228484,
+  "tcut": 2.899500655396557,
+  "epsrel": 8.223e-07,
+  "t_end": 2.899500655396557,
+  "initial_t_end": 2.899500655396557,
+  "distance": 0.00457636,
+  "tolerance": 0.005,
+  "peak_memory_mib": 1193.2,
+  "output": "trajectories/68.npz"
+}

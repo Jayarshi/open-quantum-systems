@@ -45,5 +45,5 @@ export OMP_NUM_THREADS=1
 source /cray_home/sc1/anaconda3/etc/profile.d/conda.sh
 conda activate oqs
 python -c 'import numpy, pandas, qutip; print("GKSL Python dependencies OK")'
-bash run_GKSL.sh
-wait
+exec aprun -n 1 -N 1 -d 40 bash -c \
+  'echo "Compute host: $(hostname)"; exec bash run_GKSL.sh'

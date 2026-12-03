@@ -1,0 +1,44 @@
+
+Testing Nr=4
+  esprit    | K=  8 | L2=1.436e-02 | Linf=4.828e-03 | successive=inf
+  espira-II | K=  8 | L2=2.017e-01 | Linf=3.270e-01 | successive=inf
+  espira-I  | K=  8 | L2=3.841e-03 | Linf=1.259e-02 | successive=inf
+  prony     | K=  8 | L2=1.437e-02 | Linf=4.979e-03 | successive=inf
+
+Testing Nr=5
+  esprit    | failed: FloatingPointError: The fit contains exponentially growing correlation terms.
+  espira-II | K= 10 | L2=1.243e-01 | Linf=2.076e-01 | successive=1.703e-01
+  espira-I  | K= 10 | L2=2.885e-04 | Linf=1.465e-03 | successive=3.987e-03
+  prony     | K= 10 | L2=8.028e-03 | Linf=3.523e-03 | successive=1.021e-02
+
+Converged correlation approximation:
+  Nr = 5
+  method = espira-I
+  final exponent count = 10
+  relative L2 error = 2.885e-04
+  maximum error = 1.465e-03
+  successive error = 3.987e-03
+10.0%. Run time:   0.03s. Est. time left: 00:00:00:00
+20.0%. Run time:   0.05s. Est. time left: 00:00:00:00
+30.0%. Run time:   0.08s. Est. time left: 00:00:00:00
+40.0%. Run time:   0.11s. Est. time left: 00:00:00:00
+50.0%. Run time:   0.13s. Est. time left: 00:00:00:00
+60.0%. Run time:   0.16s. Est. time left: 00:00:00:00
+70.0%. Run time:   0.19s. Est. time left: 00:00:00:00
+80.0%. Run time:   0.22s. Est. time left: 00:00:00:00
+90.0%. Run time:   0.25s. Est. time left: 00:00:00:00
+100.0%. Run time:   0.29s. Est. time left: 00:00:00:00
+Total run time:   0.29s
+10.0%. Run time:   0.15s. Est. time left: 00:00:00:01
+20.0%. Run time:   0.30s. Est. time left: 00:00:00:01
+30.0%. Run time:   0.41s. Est. time left: 00:00:00:00
+40.0%. Run time:   0.52s. Est. time left: 00:00:00:00
+50.0%. Run time:   0.63s. Est. time left: 00:00:00:00
+60.0%. Run time:   0.74s. Est. time left: 00:00:00:00
+70.0%. Run time:   0.85s. Est. time left: 00:00:00:00
+80.0%. Run time:   0.96s. Est. time left: 00:00:00:00
+90.0%. Run time:   1.08s. Est. time left: 00:00:00:00
+100.0%. Run time:   1.19s. Est. time left: 00:00:00:00
+Total run time:   1.19s
+HEOM max_depth 3 -> 4: max trace distance = 4.862951e-06 (converged)
+Saved trajectory: /lustrefs0/sc/sc1/Dibyendu/Jayarshi/Project-Pilot20/data/trajectories/40.npz

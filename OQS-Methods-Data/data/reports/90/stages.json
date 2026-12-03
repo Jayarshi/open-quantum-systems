@@ -1,0 +1,427 @@
+{
+  "adaptive_benchmark": {
+    "diagnostics": {
+      "generalized_offdiagonal_coupling": true,
+      "hierarchy_boundary_hit": true,
+      "max_active_auxiliaries": 3003,
+      "max_active_state_fraction": 1.0,
+      "max_active_states": 25,
+      "max_occupied_hierarchy_depth": 8,
+      "max_worker_peak_rss_mib": 372.734375,
+      "mean_active_auxiliaries": 2981.433208489388,
+      "mean_active_state_fraction": 0.9822721598002496,
+      "mean_active_states": 24.55680399500624,
+      "mesohops_version": "1.7.0",
+      "trajectories": 1
+    },
+    "fallback": {
+      "accepted": true,
+      "attempted": true,
+      "comparison": {
+        "comparison_metric": "density_elements",
+        "max_density_element_difference": 2.184061151377925e-08,
+        "max_trace_distance": 1.1190813129851954e-07,
+        "metric_observed": 2.184061151377925e-08,
+        "paired_2se_bound": 0.0,
+        "passed": true,
+        "pilot_trajectories": 1,
+        "tolerance": 0.005,
+        "upper_diagnostic": 2.184061151377925e-08
+      },
+      "diagnostics": {
+        "generalized_offdiagonal_coupling": true,
+        "hierarchy_boundary_hit": true,
+        "max_active_auxiliaries": 3003,
+        "max_active_state_fraction": 1.0,
+        "max_active_states": 25,
+        "max_occupied_hierarchy_depth": 8,
+        "max_worker_peak_rss_mib": 421.0234375,
+        "mean_active_auxiliaries": 2981.433208489388,
+        "mean_active_state_fraction": 1.0,
+        "mean_active_states": 25.0,
+        "mesohops_version": "1.7.0",
+        "trajectories": 1
+      },
+      "proposed_delta_a": 0.001,
+      "proposed_delta_s": 0.0,
+      "reason": "system-state basis saturation"
+    },
+    "full_auxiliaries": 3003,
+    "hierarchy_basis_saturated": true,
+    "maximum_active_auxiliary_fraction": 1.0,
+    "reference_delta_a": 0.001,
+    "reference_delta_s": 0.001,
+    "rk4_stability": [
+      {
+        "dt": 0.01,
+        "maximum_bare_pole_amplification": 3271.789210376275
+      },
+      {
+        "dt": 0.005,
+        "maximum_bare_pole_amplification": 174.35865990544636
+      },
+      {
+        "dt": 0.0025,
+        "maximum_bare_pole_amplification": 8.105306497409225
+      },
+      {
+        "dt": 0.00125,
+        "maximum_bare_pole_amplification": 0.9974925688271644
+      }
+    ],
+    "seeds": 1,
+    "selected_delta_a": 0.001,
+    "selected_delta_s": 0.0,
+    "selected_start_depth": 8,
+    "state_basis_saturated": true,
+    "t_end": 1.0
+  },
+  "bath": {
+    "modes": [
+      [
+        -21.122179925161987,
+        3.04256551388628,
+        148.4782541246963,
+        159.16504803168667
+      ],
+      [
+        41.571768146624436,
+        73.67716362061397,
+        95.61626856140829,
+        65.79779857526036
+      ],
+      [
+        66.7817137509282,
+        -47.29976545613611,
+        52.96775553360912,
+        22.12806003507253
+      ],
+      [
+        -9.112334900053668,
+        -26.939632556258164,
+        23.575555612584044,
+        5.38999843740009
+      ],
+      [
+        -3.8674381464193957,
+        -2.3860233375683677,
+        8.06323161164718,
+        1.205176455163779
+      ],
+      [
+        -0.3634746916988569,
+        -0.10934653604929483,
+        2.0084640345582843,
+        0.16628626465455795
+      ]
+    ],
+    "report": {
+      "Nr": 6,
+      "discarded_zero_weight_modes": 6,
+      "fit_points": 1001,
+      "fit_tmax": 6.822650381698974,
+      "method": "espira-I",
+      "n_modes": 6,
+      "noise_preflight": {
+        "grid_checks": [
+          {
+            "covariance": {
+              "clipped_eigenvalues": 24856,
+              "correlation_tail_relative": 5.522410671591718e-09,
+              "covariance_relative_l2": 0.000487216906882139,
+              "covariance_relative_max": 0.0011044439551104862,
+              "noise_points": 21921
+            },
+            "dt": 0.0012486549014822429,
+            "error": 0.0011044439551104862,
+            "hierarchy_depth": 8,
+            "noise_tau": 0.0003121637253705607,
+            "passed": true
+          },
+          {
+            "covariance": {
+              "clipped_eigenvalues": 46319,
+              "correlation_tail_relative": 5.522410671591718e-09,
+              "covariance_relative_l2": 0.0004837031775583071,
+              "covariance_relative_max": 0.001143050262566485,
+              "noise_points": 43841
+            },
+            "dt": 0.0006243274507411214,
+            "error": 0.001143050262566485,
+            "hierarchy_depth": 10,
+            "noise_tau": 0.00015608186268528036,
+            "passed": true
+          },
+          {
+            "covariance": {
+              "clipped_eigenvalues": 46319,
+              "correlation_tail_relative": 5.522410671591718e-09,
+              "covariance_relative_l2": 0.0004837031775583071,
+              "covariance_relative_max": 0.001143050262566485,
+              "noise_points": 43841
+            },
+            "dt": 0.0006243274507411214,
+            "error": 0.001143050262566485,
+            "hierarchy_depth": 12,
+            "noise_tau": 0.00015608186268528036,
+            "passed": true
+          },
+          {
+            "covariance": {
+              "clipped_eigenvalues": 46319,
+              "correlation_tail_relative": 5.522410671591718e-09,
+              "covariance_relative_l2": 0.0004837031775583071,
+              "covariance_relative_max": 0.001143050262566485,
+              "noise_points": 43841
+            },
+            "dt": 0.0006243274507411214,
+            "error": 0.001143050262566485,
+            "hierarchy_depth": 14,
+            "noise_tau": 0.00015608186268528036,
+            "passed": true
+          }
+        ],
+        "maximum_error": 0.001143050262566485,
+        "noise_tlen": 6.842628860122691,
+        "passed": true,
+        "tolerance": 0.005,
+        "worst_hierarchy_depth": 10
+      },
+      "qutip_ohmic_alpha": 0.1820695592203335,
+      "raw_n_modes": 12,
+      "relative_l2": 0.0005997153755577008,
+      "relative_max": 0.0003400595213581361,
+      "selection_basis": "correlation_error_and_fft_covariance",
+      "successive_relative_l2": 0.010330176887060425,
+      "validation_relative_l2": 0.0008476533626163292,
+      "validation_relative_max": 0.0016495989719770001
+    }
+  },
+  "hierarchy_progress": {
+    "checks": [
+      {
+        "accepted": false,
+        "active_basis": {
+          "generalized_offdiagonal_coupling": true,
+          "hierarchy_boundary_hit": true,
+          "max_active_auxiliaries": 8008,
+          "max_active_state_fraction": 1.0,
+          "max_active_states": 25,
+          "max_occupied_hierarchy_depth": 10,
+          "max_worker_peak_rss_mib": 636.984375,
+          "mean_active_auxiliaries": 7998.328575349986,
+          "mean_active_state_fraction": 1.0,
+          "mean_active_states": 25.0,
+          "mesohops_version": "1.7.0",
+          "trajectories": 1
+        },
+        "comparison_metric": "density_elements",
+        "dt": 0.0006243274507411214,
+        "higher": 10,
+        "lower": 8,
+        "max_density_element_difference": 0.24340277670253427,
+        "max_trace_distance": 0.9997871974142666,
+        "metric_observed": 0.24340277670253427,
+        "paired_2se_bound": 0.0,
+        "passed": false,
+        "pilot_trajectories": 1,
+        "progressive_checks": [
+          {
+            "comparison_metric": "density_elements",
+            "max_density_element_difference": 0.24340277670253427,
+            "max_trace_distance": 0.9997871974142666,
+            "metric_observed": 0.24340277670253427,
+            "paired_2se_bound": 0.0,
+            "passed": false,
+            "pilot_trajectories": 1,
+            "screened_out": true,
+            "tolerance": 0.03,
+            "upper_diagnostic": 0.24340277670253427
+          }
+        ],
+        "rk4_stability": [
+          {
+            "dt": 0.009989239211857943,
+            "maximum_bare_pole_amplification": 8208.922121095678
+          },
+          {
+            "dt": 0.0049946196059289715,
+            "maximum_bare_pole_amplification": 451.6264229267696
+          },
+          {
+            "dt": 0.0024973098029644858,
+            "maximum_bare_pole_amplification": 21.992332600251554
+          },
+          {
+            "dt": 0.0012486549014822429,
+            "maximum_bare_pole_amplification": 1.0522264834749113
+          },
+          {
+            "dt": 0.0006243274507411214,
+            "maximum_bare_pole_amplification": 0.998746846622691
+          }
+        ],
+        "screened_out": true,
+        "tolerance": 0.03,
+        "upper_diagnostic": 0.24340277670253427
+      },
+      {
+        "accepted": false,
+        "active_basis": {
+          "generalized_offdiagonal_coupling": true,
+          "hierarchy_boundary_hit": true,
+          "max_active_auxiliaries": 18564,
+          "max_active_state_fraction": 1.0,
+          "max_active_states": 25,
+          "max_occupied_hierarchy_depth": 12,
+          "max_worker_peak_rss_mib": 1316.4375,
+          "mean_active_auxiliaries": 18538.035318876384,
+          "mean_active_state_fraction": 1.0,
+          "mean_active_states": 25.0,
+          "mesohops_version": "1.7.0",
+          "trajectories": 1
+        },
+        "comparison_metric": "density_elements",
+        "dt": 0.0006243274507411214,
+        "higher": 12,
+        "lower": 10,
+        "max_density_element_difference": 0.3463726918254812,
+        "max_trace_distance": 0.9999994404479455,
+        "metric_observed": 0.3463726918254812,
+        "paired_2se_bound": 0.0,
+        "passed": false,
+        "pilot_trajectories": 1,
+        "progressive_checks": [
+          {
+            "comparison_metric": "density_elements",
+            "max_density_element_difference": 0.3463726918254812,
+            "max_trace_distance": 0.9999994404479455,
+            "metric_observed": 0.3463726918254812,
+            "paired_2se_bound": 0.0,
+            "passed": false,
+            "pilot_trajectories": 1,
+            "screened_out": true,
+            "tolerance": 0.03,
+            "upper_diagnostic": 0.3463726918254812
+          }
+        ],
+        "rk4_stability": [
+          {
+            "dt": 0.009989239211857943,
+            "maximum_bare_pole_amplification": 17385.717345170215
+          },
+          {
+            "dt": 0.0049946196059289715,
+            "maximum_bare_pole_amplification": 977.2474481855328
+          },
+          {
+            "dt": 0.0024973098029644858,
+            "maximum_bare_pole_amplification": 49.44159836131082
+          },
+          {
+            "dt": 0.0012486549014822429,
+            "maximum_bare_pole_amplification": 2.2413916342152413
+          },
+          {
+            "dt": 0.0006243274507411214,
+            "maximum_bare_pole_amplification": 0.998746846622691
+          }
+        ],
+        "screened_out": true,
+        "tolerance": 0.03,
+        "upper_diagnostic": 0.3463726918254812
+      },
+      {
+        "accepted": false,
+        "active_basis": {
+          "generalized_offdiagonal_coupling": true,
+          "hierarchy_boundary_hit": true,
+          "max_active_auxiliaries": 38760,
+          "max_active_state_fraction": 1.0,
+          "max_active_states": 25,
+          "max_occupied_hierarchy_depth": 14,
+          "max_worker_peak_rss_mib": 1767.70703125,
+          "mean_active_auxiliaries": 38698.54350809772,
+          "mean_active_state_fraction": 1.0,
+          "mean_active_states": 25.0,
+          "mesohops_version": "1.7.0",
+          "trajectories": 1
+        },
+        "comparison_metric": "density_elements",
+        "dt": 0.0006243274507411214,
+        "higher": 14,
+        "lower": 12,
+        "max_density_element_difference": 0.3512840211488511,
+        "max_trace_distance": 0.9999999882429527,
+        "metric_observed": 0.3512840211488511,
+        "paired_2se_bound": 0.0,
+        "passed": false,
+        "pilot_trajectories": 1,
+        "progressive_checks": [
+          {
+            "comparison_metric": "density_elements",
+            "max_density_element_difference": 0.3512840211488511,
+            "max_trace_distance": 0.9999999882429527,
+            "metric_observed": 0.3512840211488511,
+            "paired_2se_bound": 0.0,
+            "passed": false,
+            "pilot_trajectories": 1,
+            "screened_out": true,
+            "tolerance": 0.03,
+            "upper_diagnostic": 0.3512840211488511
+          }
+        ],
+        "rk4_stability": [
+          {
+            "dt": 0.009989239211857943,
+            "maximum_bare_pole_amplification": 32698.395823621628
+          },
+          {
+            "dt": 0.0049946196059289715,
+            "maximum_bare_pole_amplification": 1866.3375273851916
+          },
+          {
+            "dt": 0.0024973098029644858,
+            "maximum_bare_pole_amplification": 97.22539981495346
+          },
+          {
+            "dt": 0.0012486549014822429,
+            "maximum_bare_pole_amplification": 4.425829773395506
+          },
+          {
+            "dt": 0.0006243274507411214,
+            "maximum_bare_pole_amplification": 0.998746846622691
+          }
+        ],
+        "screened_out": true,
+        "tolerance": 0.03,
+        "upper_diagnostic": 0.3512840211488511
+      }
+    ],
+    "lower": 14
+  },
+  "numerical_setup": {
+    "adaptive_delta": 0.001,
+    "adaptive_f_discard": 0.2,
+    "adaptive_saturation_fraction": 0.9,
+    "adaptive_update_step": 5,
+    "bath_l2_tolerance": 0.01,
+    "bath_max_tolerance": 0.02,
+    "bath_selection": "error_against_exact_correlation",
+    "benchmark_t_end": 1.0,
+    "fallback_tolerance": 0.005,
+    "hierarchy_selection_policy": "validated_lower",
+    "hierarchy_start": 8,
+    "hierarchy_tolerance": 0.03,
+    "integration_step_selection_policy": "validated_coarse",
+    "mesohops_version": "1.7.0",
+    "noise_covariance_tolerance": 0.005,
+    "pilot_seed_schedule": [
+      1
+    ],
+    "pilot_workers": 1,
+    "propagation_basis": "original_sparse_basis",
+    "requested_dt": 0.01,
+    "workflow_schema": 7
+  }
+}

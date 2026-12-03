@@ -96,6 +96,17 @@ def terminal_memory_failure(state, reason):
     state.update(status='memory_limited', reason=f'memory_issue_after_{reason}')
 
 
+def next_memory_reservation(trial, config, ceiling_mib):
+    """Grow a measured reservation progressively instead of claiming the node."""
+    current = float(trial['budget_mib'])
+    peak = float(trial.get('peak_rss_mib', current))
+    target = max(current * 1.5,
+                 peak * 1.25,
+                 peak + config['worker_overhead_mib'])
+    rounded = int(math.ceil(target / 256.0) * 256)
+    return min(int(ceiling_mib), max(config['minimum_worker_mib'], rounded))
+
+
 def set_candidate(state, candidate, reason, config):
     state.update(candidate=candidate, status='ready', reason=reason)
     if candidate['n_steps'] > config['max_steps']:
@@ -171,7 +182,8 @@ def memory_failure(state, trial, config, ceiling_mib):
         terminal_memory_failure(state, 'retry_budget_exhausted')
         return
     elif trial['budget_mib'] < ceiling_mib:
-        state['requested_mib'] = ceiling_mib
+        state['requested_mib'] = next_memory_reservation(
+            trial, config, ceiling_mib)
         state.update(status='ready', reason='larger_memory_reservation')
         return
     state['memory_evidence'] = {'theta': trial['theta'], 'phase': state['phase'],
@@ -204,7 +216,8 @@ def consume(state, trial, config, ceiling_mib, compare):
         if retry_exhausted(state, config):
             terminal_memory_failure(state, 'retry_budget_exhausted')
         elif trial['budget_mib'] < ceiling_mib:
-            state['requested_mib'] = ceiling_mib
+            state['requested_mib'] = next_memory_reservation(
+                trial, config, ceiling_mib)
             state.update(status='ready', reason='larger_allocation_reservation')
         else:
             memory_failure(state, trial, config, ceiling_mib)
@@ -213,13 +226,9 @@ def consume(state, trial, config, ceiling_mib, compare):
         if retry_exhausted(state, config):
             terminal_memory_failure(state, 'retry_budget_exhausted')
         else:
-            # A timeout is retryable, but it must not remain a low-memory
-            # reservation after the first expensive attempt.
-            state['requested_mib'] = ceiling_mib
             if state['phase'] == 'guess':
                 individual(state, soften(state['seed']), config,
                            'cheaper_parameters_after_guess_timeout')
-                state['requested_mib'] = ceiling_mib
             elif state['wall_seconds'] < config['max_sample_seconds']:
                 state['deadline_retries'] = state.get('deadline_retries', 0) + 1
                 state.update(status='ready', reason='retry_after_trial_deadline')
@@ -234,14 +243,18 @@ def consume(state, trial, config, ceiling_mib, compare):
             if state['status'] == 'ready':
                 state['requested_mib'] = ceiling_mib
         else:
-            state['requested_mib'] = ceiling_mib
+            state['requested_mib'] = next_memory_reservation(
+                trial, config, ceiling_mib)
             state.update(status='ready', reason=f"retry_after_{trial.get('reason', 'numerical_error')}")
         return
 
     # Completed light trials earn smaller future reservations; an OOM earns a
     # larger grant for the *same* tuple before numerical parameters change.
-    state['requested_mib'] = max(config['minimum_worker_mib'],
-                                 math.ceil(trial['peak_rss_mib']*1.5))
+    state['requested_mib'] = min(
+        ceiling_mib,
+        max(config['minimum_worker_mib'],
+            math.ceil(trial['peak_rss_mib'] * 1.75
+                      + config['worker_overhead_mib'])))
     phase = state['phase']
     tol = config['trace_distance_tolerance']
     if phase == 'guess':
@@ -374,6 +387,12 @@ def resume_policy(state, config, ceiling_mib, previous_ceiling=None):
         state['retry_failures'] = 0
         state['retry_failure_trials'] = []
         if state['status'] != 'validated':
+            measured = next((trial for trial in reversed(state.get('history', []))
+                             if trial.get('outcome') in {
+                                 'memory', 'allocation_error'}), None)
+            if measured is not None:
+                state['requested_mib'] = next_memory_reservation(
+                    measured, config, ceiling_mib)
             state.update(status='ready', reason='migrated_retry_policy')
         previous_ceiling = None
     if state['status'] == 'interrupted':
@@ -411,7 +430,4 @@ def resume_policy(state, config, ceiling_mib, previous_ceiling=None):
             state.update(status='ready', reason='recovered_cached_timeout')
     elif state['status'] == 'needs_review':
         terminal_memory_failure(state, 'saved_unresolved_failure')
-    if (state['status'] == 'ready' and state.get('history') and
-            state['history'][-1].get('outcome') != 'computed'):
-        state['requested_mib'] = ceiling_mib
     enforce_budget(state, config)

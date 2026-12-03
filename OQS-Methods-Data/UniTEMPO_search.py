@@ -101,7 +101,8 @@ def set_candidate(state, candidate, reason, config):
     # long t_end/dt is a linear evolution/output cost, not an ADT allocation.
     # Keep n_steps in state/reports but do not reject it at the OQuPy ceiling.
     if candidate['epsrel'] < config['epsrel_floor']:
-        terminal_memory_failure(state, 'precision_guardrail')
+        state.update(status='convergence_limited',
+                     reason='precision_floor_reached_without_convergence')
 
 
 def stage(state, candidate, phase, reason, config, d=None, tend=None):
@@ -191,6 +192,13 @@ def consume(state, trial, config, ceiling_mib, compare):
     """Advance using the immutable trial result and full-trajectory comparisons."""
     outcome = trial['outcome']
     note_failure(state, trial)
+    if trial.get('reason') == 'uniform_memory_cutoff_not_found':
+        # UniformTEMPO has proved that this algebraically decaying bath cannot
+        # meet the requested compression tolerance within its n_c=100000
+        # search domain. Repeating the identical Julia call cannot change it.
+        state.update(status='method_limited',
+                     reason='uniform_memory_cutoff_not_found')
+        return
     if outcome == 'interrupted':
         if retry_exhausted(state, config):
             terminal_memory_failure(state, 'retry_budget_exhausted')
@@ -370,11 +378,20 @@ def resume_policy(state, config, ceiling_mib, previous_ceiling=None):
     # timeout/budget history counted against the new retry allowance. Reopen
     # them once and start a fresh retry epoch.
     if state.get('retry_policy_version') != config['retry_policy_version']:
+        previous_reason = state.get('reason')
         state['retry_policy_version'] = config['retry_policy_version']
         state['retry_failures'] = 0
         state['retry_failure_trials'] = []
         if state['status'] != 'validated':
-            state.update(status='ready', reason='migrated_retry_policy')
+            if previous_reason == 'uniform_memory_cutoff_not_found':
+                state.update(status='method_limited',
+                             reason='uniform_memory_cutoff_not_found')
+            elif previous_reason == 'memory_issue_after_precision_guardrail':
+                state.update(
+                    status='convergence_limited',
+                    reason='precision_floor_reached_without_convergence')
+            else:
+                state.update(status='ready', reason='migrated_retry_policy')
         previous_ceiling = None
     if state['status'] == 'interrupted':
         if retry_exhausted(state, config):
@@ -390,6 +407,10 @@ def resume_policy(state, config, ceiling_mib, previous_ceiling=None):
             state.update(status='ready', reason='larger_hardware_available')
         else:
             return
+    elif state['status'] == 'method_limited':
+        return
+    elif state['status'] == 'convergence_limited':
+        return
     elif state['status'] == 'budget_limited':
         if retry_exhausted(state, config):
             terminal_memory_failure(state, 'retry_budget_exhausted')

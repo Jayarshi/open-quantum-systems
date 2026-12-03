@@ -1,0 +1,2 @@
+launcher cpu=1 grant=14848MiB active_workers=2/18
+id=41 trial=1 memory peak=15073MiB -> ready (larger_memory_reservation)

@@ -1,0 +1,37 @@
+{
+  "affinity": [
+    13
+  ],
+  "budget_mib": 1605,
+  "computational_parameters": {
+    "dt": 0.03624375819245697,
+    "epsrel": 8.223e-06,
+    "memory_steps": 57,
+    "n_steps": 80,
+    "tcut": 2.0658942169700474,
+    "uniform_memory": true
+  },
+  "contract": "a24ba0146adefe034a5f3f3d531c199c6dc5b834ba65239d32ac99bee82e283d",
+  "deadline_seconds": 172800,
+  "hostname": "SNB-XC50-login2",
+  "number": 2,
+  "parent_pid": 3193,
+  "phase": "guess",
+  "physical": {
+    "alpha": 0.5609670086387083,
+    "d": 3,
+    "omega0": 1.0,
+    "omega_c": 4.309850718400563,
+    "s": 1.0,
+    "t_max": 2.899500655396557,
+    "temperature": 0.5489046632759877
+  },
+  "selection_reason": "guessed_refinement_1",
+  "started": "2026-12-02T14:14:56Z",
+  "t_end": 2.899500655396557,
+  "theta": {
+    "epsrel": 8.223e-06,
+    "memory_steps": 57,
+    "n_steps": 80
+  }
+}

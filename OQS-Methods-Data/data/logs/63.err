@@ -1,0 +1,4307 @@
+trial 1:
+
+⠋ building the influence matrix    Time: 0:00:14[K
+          remaining steps: 2046[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠙ building the influence matrix    Time: 0:00:14[K
+          remaining steps: 1046[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠹ building the influence matrix    Time: 0:00:15[K
+          remaining steps: 880[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠸ building the influence matrix    Time: 0:00:15[K
+          remaining steps: 725[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠼ building the influence matrix    Time: 0:00:15[K
+          remaining steps: 570[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠴ building the influence matrix    Time: 0:00:15[K
+          remaining steps: 411[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠦ building the influence matrix    Time: 0:00:15[K
+          remaining steps: 252[K
+   current bond dimension: 3[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠧ building the influence matrix    Time: 0:00:15[K
+          remaining steps: 119[K
+   current bond dimension: 4[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠇ building the influence matrix    Time: 0:00:15[K
+          remaining steps: 21[K
+   current bond dimension: 12[K
+[A
+[A
+
+
+[K[A
+[K[A
+✓ building the influence matrix    Time: 0:00:52[K
+
+performing time evolution...   2%|▎       |  ETA: 0:00:06 (80.93 ms/it)[K
+performing time evolution...  19%|█▌      |  ETA: 0:00:05 (80.14 ms/it)[K
+performing time evolution...  22%|█▊      |  ETA: 0:00:05 (74.63 ms/it)[K
+performing time evolution...  26%|██▏     |  ETA: 0:00:04 (70.20 ms/it)[K
+performing time evolution...  30%|██▍     |  ETA: 0:00:04 (67.03 ms/it)[K
+performing time evolution...  33%|██▋     |  ETA: 0:00:04 (64.93 ms/it)[K
+performing time evolution...  37%|███     |  ETA: 0:00:03 (63.32 ms/it)[K
+performing time evolution...  41%|███▎    |  ETA: 0:00:03 (61.71 ms/it)[K
+performing time evolution...  43%|███▌    |  ETA: 0:00:03 (61.10 ms/it)[K
+performing time evolution...  46%|███▋    |  ETA: 0:00:03 (60.56 ms/it)[K
+performing time evolution...  48%|███▉    |  ETA: 0:00:03 (60.17 ms/it)[K
+performing time evolution...  51%|████    |  ETA: 0:00:02 (60.31 ms/it)[K
+performing time evolution...  53%|████▎   |  ETA: 0:00:02 (60.13 ms/it)[K
+performing time evolution...  56%|████▌   |  ETA: 0:00:02 (59.89 ms/it)[K
+performing time evolution...  58%|████▋   |  ETA: 0:00:02 (59.52 ms/it)[K
+performing time evolution...  60%|████▉   |  ETA: 0:00:02 (59.25 ms/it)[K
+performing time evolution...  63%|█████   |  ETA: 0:00:02 (59.07 ms/it)[K
+performing time evolution...  65%|█████▎  |  ETA: 0:00:02 (58.73 ms/it)[K
+performing time evolution...  69%|█████▌  |  ETA: 0:00:01 (58.10 ms/it)[K
+performing time evolution...  73%|█████▉  |  ETA: 0:00:01 (57.55 ms/it)[K
+performing time evolution...  77%|██████▏ |  ETA: 0:00:01 (57.24 ms/it)[K
+performing time evolution...  80%|██████▍ |  ETA: 0:00:01 (56.81 ms/it)[K
+performing time evolution...  84%|██████▊ |  ETA: 0:00:01 (56.45 ms/it)[K
+performing time evolution...  88%|███████ |  ETA: 0:00:01 (56.01 ms/it)[K
+performing time evolution...  91%|███████▎|  ETA: 0:00:00 (55.72 ms/it)[K
+performing time evolution...  95%|███████▋|  ETA: 0:00:00 (55.23 ms/it)[K
+performing time evolution...  99%|███████▉|  ETA: 0:00:00 (54.82 ms/it)[K
+performing time evolution... 100%|████████| Time: 0:00:04 (54.85 ms/it)[K
+
+trial 2:
+
+⠋ building the influence matrix    Time: 0:00:09[K
+          remaining steps: 16382[K
+   current bond dimension: 1[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠙ building the influence matrix    Time: 0:00:09[K
+          remaining steps: 15382[K
+   current bond dimension: 1[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠹ building the influence matrix    Time: 0:00:09[K
+          remaining steps: 14964[K
+   current bond dimension: 1[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠸ building the influence matrix    Time: 0:00:09[K
+          remaining steps: 14579[K
+   current bond dimension: 1[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠼ building the influence matrix    Time: 0:00:09[K
+          remaining steps: 14258[K
+   current bond dimension: 1[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠴ building the influence matrix    Time: 0:00:09[K
+          remaining steps: 13872[K
+   current bond dimension: 1[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠦ building the influence matrix    Time: 0:00:10[K
+          remaining steps: 13527[K
+   current bond dimension: 1[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠧ building the influence matrix    Time: 0:00:10[K
+          remaining steps: 13186[K
+   current bond dimension: 1[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠇ building the influence matrix    Time: 0:00:10[K
+          remaining steps: 12842[K
+   current bond dimension: 1[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠏ building the influence matrix    Time: 0:00:10[K
+          remaining steps: 12508[K
+   current bond dimension: 1[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠋ building the influence matrix    Time: 0:00:10[K
+          remaining steps: 12194[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠙ building the influence matrix    Time: 0:00:10[K
+          remaining steps: 11922[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠹ building the influence matrix    Time: 0:00:10[K
+          remaining steps: 11650[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠸ building the influence matrix    Time: 0:00:10[K
+          remaining steps: 11405[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠼ building the influence matrix    Time: 0:00:10[K
+          remaining steps: 11161[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠴ building the influence matrix    Time: 0:00:11[K
+          remaining steps: 10874[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠦ building the influence matrix    Time: 0:00:11[K
+          remaining steps: 10595[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠧ building the influence matrix    Time: 0:00:11[K
+          remaining steps: 10347[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠇ building the influence matrix    Time: 0:00:11[K
+          remaining steps: 10077[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠏ building the influence matrix    Time: 0:00:11[K
+          remaining steps: 9824[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠋ building the influence matrix    Time: 0:00:11[K
+          remaining steps: 9561[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠙ building the influence matrix    Time: 0:00:11[K
+          remaining steps: 9303[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠹ building the influence matrix    Time: 0:00:11[K
+          remaining steps: 9023[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠸ building the influence matrix    Time: 0:00:11[K
+          remaining steps: 8746[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠼ building the influence matrix    Time: 0:00:12[K
+          remaining steps: 8468[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠴ building the influence matrix    Time: 0:00:12[K
+          remaining steps: 8190[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠦ building the influence matrix    Time: 0:00:12[K
+          remaining steps: 7915[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠧ building the influence matrix    Time: 0:00:12[K
+          remaining steps: 7641[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠇ building the influence matrix    Time: 0:00:12[K
+          remaining steps: 7392[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠏ building the influence matrix    Time: 0:00:12[K
+          remaining steps: 7109[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠋ building the influence matrix    Time: 0:00:12[K
+          remaining steps: 6841[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠙ building the influence matrix    Time: 0:00:12[K
+          remaining steps: 6558[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠹ building the influence matrix    Time: 0:00:12[K
+          remaining steps: 6275[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠸ building the influence matrix    Time: 0:00:13[K
+          remaining steps: 6012[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠼ building the influence matrix    Time: 0:00:13[K
+          remaining steps: 5755[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠴ building the influence matrix    Time: 0:00:13[K
+          remaining steps: 5498[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠦ building the influence matrix    Time: 0:00:13[K
+          remaining steps: 5242[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠧ building the influence matrix    Time: 0:00:13[K
+          remaining steps: 4967[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠇ building the influence matrix    Time: 0:00:13[K
+          remaining steps: 4693[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠏ building the influence matrix    Time: 0:00:13[K
+          remaining steps: 4410[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠋ building the influence matrix    Time: 0:00:13[K
+          remaining steps: 4128[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠙ building the influence matrix    Time: 0:00:13[K
+          remaining steps: 3850[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠹ building the influence matrix    Time: 0:00:14[K
+          remaining steps: 3573[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠸ building the influence matrix    Time: 0:00:14[K
+          remaining steps: 3340[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠼ building the influence matrix    Time: 0:00:14[K
+          remaining steps: 3148[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠴ building the influence matrix    Time: 0:00:14[K
+          remaining steps: 2957[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠦ building the influence matrix    Time: 0:00:14[K
+          remaining steps: 2700[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠧ building the influence matrix    Time: 0:00:14[K
+          remaining steps: 2435[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠇ building the influence matrix    Time: 0:00:14[K
+          remaining steps: 2172[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠏ building the influence matrix    Time: 0:00:14[K
+          remaining steps: 1897[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠋ building the influence matrix    Time: 0:00:15[K
+          remaining steps: 1624[K
+   current bond dimension: 3[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠙ building the influence matrix    Time: 0:00:15[K
+          remaining steps: 1447[K
+   current bond dimension: 3[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠹ building the influence matrix    Time: 0:00:15[K
+          remaining steps: 1260[K
+   current bond dimension: 3[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠸ building the influence matrix    Time: 0:00:15[K
+          remaining steps: 1084[K
+   current bond dimension: 3[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠼ building the influence matrix    Time: 0:00:15[K
+          remaining steps: 895[K
+   current bond dimension: 3[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠴ building the influence matrix    Time: 0:00:15[K
+          remaining steps: 707[K
+   current bond dimension: 3[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠦ building the influence matrix    Time: 0:00:15[K
+          remaining steps: 529[K
+   current bond dimension: 4[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠧ building the influence matrix    Time: 0:00:15[K
+          remaining steps: 365[K
+   current bond dimension: 5[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠇ building the influence matrix    Time: 0:00:15[K
+          remaining steps: 280[K
+   current bond dimension: 5[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠏ building the influence matrix    Time: 0:00:16[K
+          remaining steps: 199[K
+   current bond dimension: 5[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠋ building the influence matrix    Time: 0:00:16[K
+          remaining steps: 132[K
+   current bond dimension: 7[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠙ building the influence matrix    Time: 0:00:16[K
+          remaining steps: 79[K
+   current bond dimension: 10[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠹ building the influence matrix    Time: 0:00:16[K
+          remaining steps: 55[K
+   current bond dimension: 13[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠸ building the influence matrix    Time: 0:00:16[K
+          remaining steps: 44[K
+   current bond dimension: 15[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠼ building the influence matrix    Time: 0:00:16[K
+          remaining steps: 36[K
+   current bond dimension: 19[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠴ building the influence matrix    Time: 0:00:17[K
+          remaining steps: 31[K
+   current bond dimension: 21[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠦ building the influence matrix    Time: 0:00:17[K
+          remaining steps: 28[K
+   current bond dimension: 23[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠧ building the influence matrix    Time: 0:00:17[K
+          remaining steps: 25[K
+   current bond dimension: 25[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠇ building the influence matrix    Time: 0:00:17[K
+          remaining steps: 23[K
+   current bond dimension: 27[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠏ building the influence matrix    Time: 0:00:17[K
+          remaining steps: 21[K
+   current bond dimension: 31[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠋ building the influence matrix    Time: 0:00:17[K
+          remaining steps: 20[K
+   current bond dimension: 33[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠙ building the influence matrix    Time: 0:00:17[K
+          remaining steps: 19[K
+   current bond dimension: 35[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠹ building the influence matrix    Time: 0:00:18[K
+          remaining steps: 18[K
+   current bond dimension: 37[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠸ building the influence matrix    Time: 0:00:18[K
+          remaining steps: 17[K
+   current bond dimension: 39[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠼ building the influence matrix    Time: 0:00:18[K
+          remaining steps: 16[K
+   current bond dimension: 41[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠴ building the influence matrix    Time: 0:00:18[K
+          remaining steps: 15[K
+   current bond dimension: 45[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠦ building the influence matrix    Time: 0:00:18[K
+          remaining steps: 14[K
+   current bond dimension: 49[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠧ building the influence matrix    Time: 0:00:19[K
+          remaining steps: 13[K
+   current bond dimension: 53[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠇ building the influence matrix    Time: 0:00:19[K
+          remaining steps: 12[K
+   current bond dimension: 58[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠏ building the influence matrix    Time: 0:00:20[K
+          remaining steps: 11[K
+   current bond dimension: 64[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠋ building the influence matrix    Time: 0:00:21[K
+          remaining steps: 10[K
+   current bond dimension: 71[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠙ building the influence matrix    Time: 0:00:21[K
+          remaining steps: 9[K
+   current bond dimension: 79[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠹ building the influence matrix    Time: 0:00:23[K
+          remaining steps: 8[K
+   current bond dimension: 90[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠸ building the influence matrix    Time: 0:00:25[K
+          remaining steps: 7[K
+   current bond dimension: 104[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠼ building the influence matrix    Time: 0:00:28[K
+          remaining steps: 6[K
+   current bond dimension: 123[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠴ building the influence matrix    Time: 0:00:33[K
+          remaining steps: 5[K
+   current bond dimension: 148[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠦ building the influence matrix    Time: 0:00:42[K
+          remaining steps: 4[K
+   current bond dimension: 183[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠧ building the influence matrix    Time: 0:01:00[K
+          remaining steps: 3[K
+   current bond dimension: 230[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠇ building the influence matrix    Time: 0:01:39[K
+          remaining steps: 2[K
+   current bond dimension: 292[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠏ building the influence matrix    Time: 0:02:50[K
+          remaining steps: 1[K
+   current bond dimension: 378[K
+[A
+[A
+
+
+[K[A
+[K[A
+✓ building the influence matrix    Time: 0:02:50[K
+
+performing time evolution...   1%|▏       |  ETA: 0:00:18 ( 0.12  s/it)[K
+performing time evolution...   7%|▌       |  ETA: 0:00:17 ( 0.11  s/it)[K
+performing time evolution...   9%|▊       |  ETA: 0:00:16 ( 0.10  s/it)[K
+performing time evolution...  10%|▊       |  ETA: 0:00:15 ( 0.10  s/it)[K
+performing time evolution...  11%|▉       |  ETA: 0:00:14 (98.27 ms/it)[K
+performing time evolution...  12%|█       |  ETA: 0:00:14 (96.83 ms/it)[K
+performing time evolution...  14%|█▏      |  ETA: 0:00:13 (95.10 ms/it)[K
+performing time evolution...  15%|█▏      |  ETA: 0:00:13 (93.57 ms/it)[K
+performing time evolution...  16%|█▎      |  ETA: 0:00:13 (92.02 ms/it)[K
+performing time evolution...  17%|█▍      |  ETA: 0:00:12 (90.21 ms/it)[K
+performing time evolution...  19%|█▌      |  ETA: 0:00:12 (88.69 ms/it)[K
+performing time evolution...  20%|█▋      |  ETA: 0:00:11 (87.59 ms/it)[K
+performing time evolution...  21%|█▋      |  ETA: 0:00:11 (86.09 ms/it)[K
+performing time evolution...  22%|█▊      |  ETA: 0:00:11 (84.80 ms/it)[K
+performing time evolution...  23%|█▉      |  ETA: 0:00:10 (83.49 ms/it)[K
+performing time evolution...  25%|██      |  ETA: 0:00:10 (82.30 ms/it)[K
+performing time evolution...  26%|██▏     |  ETA: 0:00:10 (81.34 ms/it)[K
+performing time evolution...  27%|██▏     |  ETA: 0:00:10 (80.57 ms/it)[K
+performing time evolution...  28%|██▎     |  ETA: 0:00:09 (80.14 ms/it)[K
+performing time evolution...  30%|██▍     |  ETA: 0:00:09 (79.53 ms/it)[K
+performing time evolution...  31%|██▌     |  ETA: 0:00:09 (79.04 ms/it)[K
+performing time evolution...  32%|██▋     |  ETA: 0:00:09 (78.61 ms/it)[K
+performing time evolution...  33%|██▋     |  ETA: 0:00:08 (78.16 ms/it)[K
+performing time evolution...  35%|██▊     |  ETA: 0:00:08 (77.51 ms/it)[K
+performing time evolution...  36%|██▉     |  ETA: 0:00:08 (76.91 ms/it)[K
+performing time evolution...  37%|███     |  ETA: 0:00:08 (76.33 ms/it)[K
+performing time evolution...  38%|███     |  ETA: 0:00:08 (75.86 ms/it)[K
+performing time evolution...  40%|███▏    |  ETA: 0:00:07 (75.36 ms/it)[K
+performing time evolution...  41%|███▎    |  ETA: 0:00:07 (74.99 ms/it)[K
+performing time evolution...  42%|███▍    |  ETA: 0:00:07 (74.58 ms/it)[K
+performing time evolution...  43%|███▌    |  ETA: 0:00:07 (74.19 ms/it)[K
+performing time evolution...  44%|███▌    |  ETA: 0:00:07 (73.75 ms/it)[K
+performing time evolution...  46%|███▋    |  ETA: 0:00:06 (73.43 ms/it)[K
+performing time evolution...  47%|███▊    |  ETA: 0:00:06 (73.38 ms/it)[K
+performing time evolution...  48%|███▉    |  ETA: 0:00:06 (73.26 ms/it)[K
+performing time evolution...  49%|████    |  ETA: 0:00:06 (73.10 ms/it)[K
+performing time evolution...  51%|████    |  ETA: 0:00:06 (73.08 ms/it)[K
+performing time evolution...  52%|████▏   |  ETA: 0:00:06 (73.03 ms/it)[K
+performing time evolution...  53%|████▎   |  ETA: 0:00:06 (72.95 ms/it)[K
+performing time evolution...  54%|████▍   |  ETA: 0:00:05 (72.68 ms/it)[K
+performing time evolution...  56%|████▌   |  ETA: 0:00:05 (72.45 ms/it)[K
+performing time evolution...  57%|████▌   |  ETA: 0:00:05 (72.22 ms/it)[K
+performing time evolution...  58%|████▋   |  ETA: 0:00:05 (72.01 ms/it)[K
+performing time evolution...  59%|████▊   |  ETA: 0:00:05 (71.76 ms/it)[K
+performing time evolution...  60%|████▉   |  ETA: 0:00:05 (71.55 ms/it)[K
+performing time evolution...  62%|█████   |  ETA: 0:00:04 (71.34 ms/it)[K
+performing time evolution...  63%|█████   |  ETA: 0:00:04 (71.12 ms/it)[K
+performing time evolution...  64%|█████▏  |  ETA: 0:00:04 (71.00 ms/it)[K
+performing time evolution...  65%|█████▎  |  ETA: 0:00:04 (70.93 ms/it)[K
+performing time evolution...  67%|█████▍  |  ETA: 0:00:04 (70.86 ms/it)[K
+performing time evolution...  68%|█████▍  |  ETA: 0:00:04 (70.76 ms/it)[K
+performing time evolution...  69%|█████▌  |  ETA: 0:00:04 (70.61 ms/it)[K
+performing time evolution...  70%|█████▋  |  ETA: 0:00:03 (70.46 ms/it)[K
+performing time evolution...  72%|█████▊  |  ETA: 0:00:03 (70.27 ms/it)[K
+performing time evolution...  73%|█████▉  |  ETA: 0:00:03 (70.07 ms/it)[K
+performing time evolution...  74%|█████▉  |  ETA: 0:00:03 (69.87 ms/it)[K
+performing time evolution...  75%|██████  |  ETA: 0:00:03 (69.68 ms/it)[K
+performing time evolution...  77%|██████▏ |  ETA: 0:00:03 (69.49 ms/it)[K
+performing time evolution...  78%|██████▎ |  ETA: 0:00:02 (69.31 ms/it)[K
+performing time evolution...  79%|██████▍ |  ETA: 0:00:02 (69.13 ms/it)[K
+performing time evolution...  80%|██████▍ |  ETA: 0:00:02 (68.95 ms/it)[K
+performing time evolution...  81%|██████▌ |  ETA: 0:00:02 (68.82 ms/it)[K
+performing time evolution...  83%|██████▋ |  ETA: 0:00:02 (68.66 ms/it)[K
+performing time evolution...  84%|██████▊ |  ETA: 0:00:02 (68.55 ms/it)[K
+performing time evolution...  85%|██████▉ |  ETA: 0:00:02 (68.44 ms/it)[K
+performing time evolution...  86%|██████▉ |  ETA: 0:00:02 (68.33 ms/it)[K
+performing time evolution...  88%|███████ |  ETA: 0:00:01 (68.22 ms/it)[K
+performing time evolution...  89%|███████▏|  ETA: 0:00:01 (68.12 ms/it)[K
+performing time evolution...  90%|███████▎|  ETA: 0:00:01 (68.05 ms/it)[K
+performing time evolution...  91%|███████▎|  ETA: 0:00:01 (67.94 ms/it)[K
+performing time evolution...  93%|███████▍|  ETA: 0:00:01 (67.86 ms/it)[K
+performing time evolution...  94%|███████▌|  ETA: 0:00:01 (67.81 ms/it)[K
+performing time evolution...  95%|███████▋|  ETA: 0:00:01 (67.82 ms/it)[K
+performing time evolution...  96%|███████▊|  ETA: 0:00:00 (67.87 ms/it)[K
+performing time evolution...  98%|███████▊|  ETA: 0:00:00 (67.92 ms/it)[K
+performing time evolution...  99%|███████▉|  ETA: 0:00:00 (67.94 ms/it)[K
+performing time evolution... 100%|████████| Time: 0:00:11 (68.01 ms/it)[K
+
+trial 3:
+
+⠋ building the influence matrix    Time: 0:00:09[K
+          remaining steps: 65534[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠙ building the influence matrix    Time: 0:00:09[K
+          remaining steps: 64534[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠹ building the influence matrix    Time: 0:00:09[K
+          remaining steps: 64260[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠸ building the influence matrix    Time: 0:00:09[K
+          remaining steps: 63991[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠼ building the influence matrix    Time: 0:00:09[K
+          remaining steps: 63710[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠴ building the influence matrix    Time: 0:00:10[K
+          remaining steps: 63431[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠦ building the influence matrix    Time: 0:00:10[K
+          remaining steps: 63147[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠧ building the influence matrix    Time: 0:00:10[K
+          remaining steps: 62865[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠇ building the influence matrix    Time: 0:00:10[K
+          remaining steps: 62585[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠏ building the influence matrix    Time: 0:00:10[K
+          remaining steps: 62305[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠋ building the influence matrix    Time: 0:00:10[K
+          remaining steps: 62047[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠙ building the influence matrix    Time: 0:00:10[K
+          remaining steps: 61783[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠹ building the influence matrix    Time: 0:00:10[K
+          remaining steps: 61494[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠸ building the influence matrix    Time: 0:00:10[K
+          remaining steps: 61205[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠼ building the influence matrix    Time: 0:00:10[K
+          remaining steps: 60923[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠴ building the influence matrix    Time: 0:00:11[K
+          remaining steps: 60642[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠦ building the influence matrix    Time: 0:00:11[K
+          remaining steps: 60365[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠧ building the influence matrix    Time: 0:00:11[K
+          remaining steps: 60088[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠇ building the influence matrix    Time: 0:00:11[K
+          remaining steps: 59808[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠏ building the influence matrix    Time: 0:00:11[K
+          remaining steps: 59530[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠋ building the influence matrix    Time: 0:00:11[K
+          remaining steps: 59280[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠙ building the influence matrix    Time: 0:00:11[K
+          remaining steps: 59041[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠹ building the influence matrix    Time: 0:00:11[K
+          remaining steps: 58765[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠸ building the influence matrix    Time: 0:00:11[K
+          remaining steps: 58489[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠼ building the influence matrix    Time: 0:00:12[K
+          remaining steps: 58208[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠴ building the influence matrix    Time: 0:00:12[K
+          remaining steps: 57928[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠦ building the influence matrix    Time: 0:00:12[K
+          remaining steps: 57642[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠧ building the influence matrix    Time: 0:00:12[K
+          remaining steps: 57358[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠇ building the influence matrix    Time: 0:00:12[K
+          remaining steps: 57075[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠏ building the influence matrix    Time: 0:00:12[K
+          remaining steps: 56793[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠋ building the influence matrix    Time: 0:00:12[K
+          remaining steps: 56533[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠙ building the influence matrix    Time: 0:00:12[K
+          remaining steps: 56271[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠹ building the influence matrix    Time: 0:00:12[K
+          remaining steps: 55989[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠸ building the influence matrix    Time: 0:00:13[K
+          remaining steps: 55709[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠼ building the influence matrix    Time: 0:00:13[K
+          remaining steps: 55429[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠴ building the influence matrix    Time: 0:00:13[K
+          remaining steps: 55150[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠦ building the influence matrix    Time: 0:00:13[K
+          remaining steps: 54879[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠧ building the influence matrix    Time: 0:00:13[K
+          remaining steps: 54610[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠇ building the influence matrix    Time: 0:00:13[K
+          remaining steps: 54339[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠏ building the influence matrix    Time: 0:00:13[K
+          remaining steps: 54068[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠋ building the influence matrix    Time: 0:00:13[K
+          remaining steps: 53837[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠙ building the influence matrix    Time: 0:00:13[K
+          remaining steps: 53604[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠹ building the influence matrix    Time: 0:00:13[K
+          remaining steps: 53336[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠸ building the influence matrix    Time: 0:00:14[K
+          remaining steps: 53068[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠼ building the influence matrix    Time: 0:00:14[K
+          remaining steps: 52800[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠴ building the influence matrix    Time: 0:00:14[K
+          remaining steps: 52532[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠦ building the influence matrix    Time: 0:00:14[K
+          remaining steps: 52254[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠧ building the influence matrix    Time: 0:00:14[K
+          remaining steps: 51976[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠇ building the influence matrix    Time: 0:00:14[K
+          remaining steps: 51696[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠏ building the influence matrix    Time: 0:00:14[K
+          remaining steps: 51418[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠋ building the influence matrix    Time: 0:00:14[K
+          remaining steps: 51155[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠙ building the influence matrix    Time: 0:00:14[K
+          remaining steps: 50874[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠹ building the influence matrix    Time: 0:00:15[K
+          remaining steps: 50587[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠸ building the influence matrix    Time: 0:00:15[K
+          remaining steps: 50301[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠼ building the influence matrix    Time: 0:00:15[K
+          remaining steps: 50021[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠴ building the influence matrix    Time: 0:00:15[K
+          remaining steps: 49743[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠦ building the influence matrix    Time: 0:00:15[K
+          remaining steps: 49457[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠧ building the influence matrix    Time: 0:00:15[K
+          remaining steps: 49174[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠇ building the influence matrix    Time: 0:00:15[K
+          remaining steps: 48889[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠏ building the influence matrix    Time: 0:00:15[K
+          remaining steps: 48604[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠋ building the influence matrix    Time: 0:00:15[K
+          remaining steps: 48337[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠙ building the influence matrix    Time: 0:00:16[K
+          remaining steps: 48091[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠹ building the influence matrix    Time: 0:00:16[K
+          remaining steps: 47802[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠸ building the influence matrix    Time: 0:00:16[K
+          remaining steps: 47515[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠼ building the influence matrix    Time: 0:00:16[K
+          remaining steps: 47233[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠴ building the influence matrix    Time: 0:00:16[K
+          remaining steps: 46951[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠦ building the influence matrix    Time: 0:00:16[K
+          remaining steps: 46682[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠧ building the influence matrix    Time: 0:00:16[K
+          remaining steps: 46391[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠇ building the influence matrix    Time: 0:00:16[K
+          remaining steps: 46098[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠏ building the influence matrix    Time: 0:00:16[K
+          remaining steps: 45805[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠋ building the influence matrix    Time: 0:00:16[K
+          remaining steps: 45512[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠙ building the influence matrix    Time: 0:00:17[K
+          remaining steps: 45219[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠹ building the influence matrix    Time: 0:00:17[K
+          remaining steps: 44928[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠸ building the influence matrix    Time: 0:00:17[K
+          remaining steps: 44637[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠼ building the influence matrix    Time: 0:00:17[K
+          remaining steps: 44346[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠴ building the influence matrix    Time: 0:00:17[K
+          remaining steps: 44055[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠦ building the influence matrix    Time: 0:00:17[K
+          remaining steps: 43788[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠧ building the influence matrix    Time: 0:00:17[K
+          remaining steps: 43523[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠇ building the influence matrix    Time: 0:00:17[K
+          remaining steps: 43236[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠏ building the influence matrix    Time: 0:00:17[K
+          remaining steps: 42949[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠋ building the influence matrix    Time: 0:00:18[K
+          remaining steps: 42664[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠙ building the influence matrix    Time: 0:00:18[K
+          remaining steps: 42379[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠹ building the influence matrix    Time: 0:00:18[K
+          remaining steps: 42099[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠸ building the influence matrix    Time: 0:00:18[K
+          remaining steps: 41821[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠼ building the influence matrix    Time: 0:00:18[K
+          remaining steps: 41541[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠴ building the influence matrix    Time: 0:00:18[K
+          remaining steps: 41261[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠦ building the influence matrix    Time: 0:00:18[K
+          remaining steps: 40979[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠧ building the influence matrix    Time: 0:00:18[K
+          remaining steps: 40698[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠇ building the influence matrix    Time: 0:00:18[K
+          remaining steps: 40416[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠏ building the influence matrix    Time: 0:00:19[K
+          remaining steps: 40135[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠋ building the influence matrix    Time: 0:00:19[K
+          remaining steps: 39848[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠙ building the influence matrix    Time: 0:00:19[K
+          remaining steps: 39564[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠹ building the influence matrix    Time: 0:00:19[K
+          remaining steps: 39295[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠸ building the influence matrix    Time: 0:00:19[K
+          remaining steps: 39026[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠼ building the influence matrix    Time: 0:00:19[K
+          remaining steps: 38747[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠴ building the influence matrix    Time: 0:00:19[K
+          remaining steps: 38470[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠦ building the influence matrix    Time: 0:00:19[K
+          remaining steps: 38190[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠧ building the influence matrix    Time: 0:00:19[K
+          remaining steps: 37912[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠇ building the influence matrix    Time: 0:00:19[K
+          remaining steps: 37632[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠏ building the influence matrix    Time: 0:00:20[K
+          remaining steps: 37352[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠋ building the influence matrix    Time: 0:00:20[K
+          remaining steps: 37069[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠙ building the influence matrix    Time: 0:00:20[K
+          remaining steps: 36788[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠹ building the influence matrix    Time: 0:00:20[K
+          remaining steps: 36504[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠸ building the influence matrix    Time: 0:00:20[K
+          remaining steps: 36222[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠼ building the influence matrix    Time: 0:00:20[K
+          remaining steps: 35932[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠴ building the influence matrix    Time: 0:00:20[K
+          remaining steps: 35644[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠦ building the influence matrix    Time: 0:00:20[K
+          remaining steps: 35352[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠧ building the influence matrix    Time: 0:00:20[K
+          remaining steps: 35062[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠇ building the influence matrix    Time: 0:00:20[K
+          remaining steps: 34777[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠏ building the influence matrix    Time: 0:00:21[K
+          remaining steps: 34493[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠋ building the influence matrix    Time: 0:00:21[K
+          remaining steps: 34203[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠙ building the influence matrix    Time: 0:00:21[K
+          remaining steps: 33913[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠹ building the influence matrix    Time: 0:00:21[K
+          remaining steps: 33625[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠸ building the influence matrix    Time: 0:00:21[K
+          remaining steps: 33354[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠼ building the influence matrix    Time: 0:00:21[K
+          remaining steps: 33086[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠴ building the influence matrix    Time: 0:00:21[K
+          remaining steps: 32808[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠦ building the influence matrix    Time: 0:00:21[K
+          remaining steps: 32532[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠧ building the influence matrix    Time: 0:00:21[K
+          remaining steps: 32244[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠇ building the influence matrix    Time: 0:00:22[K
+          remaining steps: 31956[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠏ building the influence matrix    Time: 0:00:22[K
+          remaining steps: 31688[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠋ building the influence matrix    Time: 0:00:22[K
+          remaining steps: 31405[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠙ building the influence matrix    Time: 0:00:22[K
+          remaining steps: 31114[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠹ building the influence matrix    Time: 0:00:22[K
+          remaining steps: 30823[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠸ building the influence matrix    Time: 0:00:22[K
+          remaining steps: 30541[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠼ building the influence matrix    Time: 0:00:22[K
+          remaining steps: 30259[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠴ building the influence matrix    Time: 0:00:22[K
+          remaining steps: 29969[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠦ building the influence matrix    Time: 0:00:22[K
+          remaining steps: 29680[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠧ building the influence matrix    Time: 0:00:23[K
+          remaining steps: 29389[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠇ building the influence matrix    Time: 0:00:23[K
+          remaining steps: 29099[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠏ building the influence matrix    Time: 0:00:23[K
+          remaining steps: 28837[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠋ building the influence matrix    Time: 0:00:23[K
+          remaining steps: 28574[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠙ building the influence matrix    Time: 0:00:23[K
+          remaining steps: 28286[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠹ building the influence matrix    Time: 0:00:23[K
+          remaining steps: 27998[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠸ building the influence matrix    Time: 0:00:23[K
+          remaining steps: 27712[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠼ building the influence matrix    Time: 0:00:23[K
+          remaining steps: 27427[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠴ building the influence matrix    Time: 0:00:23[K
+          remaining steps: 27137[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠦ building the influence matrix    Time: 0:00:24[K
+          remaining steps: 26847[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠧ building the influence matrix    Time: 0:00:24[K
+          remaining steps: 26556[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠇ building the influence matrix    Time: 0:00:24[K
+          remaining steps: 26266[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠏ building the influence matrix    Time: 0:00:24[K
+          remaining steps: 26003[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠋ building the influence matrix    Time: 0:00:24[K
+          remaining steps: 25731[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠙ building the influence matrix    Time: 0:00:24[K
+          remaining steps: 25438[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠹ building the influence matrix    Time: 0:00:24[K
+          remaining steps: 25145[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠸ building the influence matrix    Time: 0:00:24[K
+          remaining steps: 24852[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠼ building the influence matrix    Time: 0:00:24[K
+          remaining steps: 24560[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠴ building the influence matrix    Time: 0:00:24[K
+          remaining steps: 24271[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠦ building the influence matrix    Time: 0:00:25[K
+          remaining steps: 23982[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠧ building the influence matrix    Time: 0:00:25[K
+          remaining steps: 23693[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠇ building the influence matrix    Time: 0:00:25[K
+          remaining steps: 23404[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠏ building the influence matrix    Time: 0:00:25[K
+          remaining steps: 23132[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠋ building the influence matrix    Time: 0:00:25[K
+          remaining steps: 22860[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠙ building the influence matrix    Time: 0:00:25[K
+          remaining steps: 22570[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠹ building the influence matrix    Time: 0:00:25[K
+          remaining steps: 22280[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠸ building the influence matrix    Time: 0:00:25[K
+          remaining steps: 21993[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠼ building the influence matrix    Time: 0:00:25[K
+          remaining steps: 21706[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠴ building the influence matrix    Time: 0:00:26[K
+          remaining steps: 21440[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠦ building the influence matrix    Time: 0:00:26[K
+          remaining steps: 21174[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠧ building the influence matrix    Time: 0:00:26[K
+          remaining steps: 20884[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠇ building the influence matrix    Time: 0:00:26[K
+          remaining steps: 20594[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠏ building the influence matrix    Time: 0:00:26[K
+          remaining steps: 20303[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠋ building the influence matrix    Time: 0:00:26[K
+          remaining steps: 20037[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠙ building the influence matrix    Time: 0:00:26[K
+          remaining steps: 19745[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠹ building the influence matrix    Time: 0:00:26[K
+          remaining steps: 19452[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠸ building the influence matrix    Time: 0:00:26[K
+          remaining steps: 19161[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠼ building the influence matrix    Time: 0:00:26[K
+          remaining steps: 18869[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠴ building the influence matrix    Time: 0:00:27[K
+          remaining steps: 18579[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠦ building the influence matrix    Time: 0:00:27[K
+          remaining steps: 18287[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠧ building the influence matrix    Time: 0:00:27[K
+          remaining steps: 17995[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠇ building the influence matrix    Time: 0:00:27[K
+          remaining steps: 17707[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠏ building the influence matrix    Time: 0:00:27[K
+          remaining steps: 17419[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠋ building the influence matrix    Time: 0:00:27[K
+          remaining steps: 17156[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠙ building the influence matrix    Time: 0:00:27[K
+          remaining steps: 16894[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠹ building the influence matrix    Time: 0:00:27[K
+          remaining steps: 16601[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠸ building the influence matrix    Time: 0:00:27[K
+          remaining steps: 16310[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠼ building the influence matrix    Time: 0:00:28[K
+          remaining steps: 16018[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠴ building the influence matrix    Time: 0:00:28[K
+          remaining steps: 15726[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠦ building the influence matrix    Time: 0:00:28[K
+          remaining steps: 15432[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠧ building the influence matrix    Time: 0:00:28[K
+          remaining steps: 15138[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠇ building the influence matrix    Time: 0:00:28[K
+          remaining steps: 14843[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠏ building the influence matrix    Time: 0:00:28[K
+          remaining steps: 14549[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠋ building the influence matrix    Time: 0:00:28[K
+          remaining steps: 14276[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠙ building the influence matrix    Time: 0:00:28[K
+          remaining steps: 14007[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠹ building the influence matrix    Time: 0:00:28[K
+          remaining steps: 13714[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠸ building the influence matrix    Time: 0:00:29[K
+          remaining steps: 13423[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠼ building the influence matrix    Time: 0:00:29[K
+          remaining steps: 13143[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠴ building the influence matrix    Time: 0:00:29[K
+          remaining steps: 12863[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠦ building the influence matrix    Time: 0:00:29[K
+          remaining steps: 12587[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠧ building the influence matrix    Time: 0:00:29[K
+          remaining steps: 12314[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠇ building the influence matrix    Time: 0:00:29[K
+          remaining steps: 12032[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠏ building the influence matrix    Time: 0:00:29[K
+          remaining steps: 11752[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠋ building the influence matrix    Time: 0:00:29[K
+          remaining steps: 11500[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠙ building the influence matrix    Time: 0:00:29[K
+          remaining steps: 11255[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠹ building the influence matrix    Time: 0:00:30[K
+          remaining steps: 10985[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠸ building the influence matrix    Time: 0:00:30[K
+          remaining steps: 10715[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠼ building the influence matrix    Time: 0:00:30[K
+          remaining steps: 10430[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠴ building the influence matrix    Time: 0:00:30[K
+          remaining steps: 10147[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠦ building the influence matrix    Time: 0:00:30[K
+          remaining steps: 9860[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠧ building the influence matrix    Time: 0:00:30[K
+          remaining steps: 9573[K
+   current bond dimension: 2[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠇ building the influence matrix    Time: 0:00:30[K
+          remaining steps: 9309[K
+   current bond dimension: 3[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠏ building the influence matrix    Time: 0:00:30[K
+          remaining steps: 9057[K
+   current bond dimension: 3[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠋ building the influence matrix    Time: 0:00:30[K
+          remaining steps: 8878[K
+   current bond dimension: 3[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠙ building the influence matrix    Time: 0:00:31[K
+          remaining steps: 8683[K
+   current bond dimension: 3[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠹ building the influence matrix    Time: 0:00:31[K
+          remaining steps: 8490[K
+   current bond dimension: 3[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠸ building the influence matrix    Time: 0:00:31[K
+          remaining steps: 8309[K
+   current bond dimension: 3[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠼ building the influence matrix    Time: 0:00:31[K
+          remaining steps: 8119[K
+   current bond dimension: 3[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠴ building the influence matrix    Time: 0:00:31[K
+          remaining steps: 7930[K
+   current bond dimension: 3[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠦ building the influence matrix    Time: 0:00:31[K
+          remaining steps: 7746[K
+   current bond dimension: 3[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠧ building the influence matrix    Time: 0:00:31[K
+          remaining steps: 7562[K
+   current bond dimension: 3[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠇ building the influence matrix    Time: 0:00:31[K
+          remaining steps: 7384[K
+   current bond dimension: 3[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠏ building the influence matrix    Time: 0:00:31[K
+          remaining steps: 7195[K
+   current bond dimension: 3[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠋ building the influence matrix    Time: 0:00:32[K
+          remaining steps: 7007[K
+   current bond dimension: 3[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠙ building the influence matrix    Time: 0:00:32[K
+          remaining steps: 6819[K
+   current bond dimension: 3[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠹ building the influence matrix    Time: 0:00:32[K
+          remaining steps: 6633[K
+   current bond dimension: 3[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠸ building the influence matrix    Time: 0:00:32[K
+          remaining steps: 6459[K
+   current bond dimension: 3[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠼ building the influence matrix    Time: 0:00:32[K
+          remaining steps: 6271[K
+   current bond dimension: 3[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠴ building the influence matrix    Time: 0:00:32[K
+          remaining steps: 6085[K
+   current bond dimension: 3[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠦ building the influence matrix    Time: 0:00:32[K
+          remaining steps: 5898[K
+   current bond dimension: 3[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠧ building the influence matrix    Time: 0:00:32[K
+          remaining steps: 5711[K
+   current bond dimension: 3[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠇ building the influence matrix    Time: 0:00:32[K
+          remaining steps: 5530[K
+   current bond dimension: 3[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠏ building the influence matrix    Time: 0:00:32[K
+          remaining steps: 5352[K
+   current bond dimension: 3[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠋ building the influence matrix    Time: 0:00:33[K
+          remaining steps: 5174[K
+   current bond dimension: 3[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠙ building the influence matrix    Time: 0:00:33[K
+          remaining steps: 4997[K
+   current bond dimension: 3[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠹ building the influence matrix    Time: 0:00:33[K
+          remaining steps: 4821[K
+   current bond dimension: 3[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠸ building the influence matrix    Time: 0:00:33[K
+          remaining steps: 4643[K
+   current bond dimension: 3[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠼ building the influence matrix    Time: 0:00:33[K
+          remaining steps: 4467[K
+   current bond dimension: 3[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠴ building the influence matrix    Time: 0:00:33[K
+          remaining steps: 4303[K
+   current bond dimension: 3[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠦ building the influence matrix    Time: 0:00:33[K
+          remaining steps: 4151[K
+   current bond dimension: 3[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠧ building the influence matrix    Time: 0:00:33[K
+          remaining steps: 3969[K
+   current bond dimension: 3[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠇ building the influence matrix    Time: 0:00:33[K
+          remaining steps: 3789[K
+   current bond dimension: 3[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠏ building the influence matrix    Time: 0:00:34[K
+          remaining steps: 3618[K
+   current bond dimension: 3[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠋ building the influence matrix    Time: 0:00:34[K
+          remaining steps: 3433[K
+   current bond dimension: 3[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠙ building the influence matrix    Time: 0:00:34[K
+          remaining steps: 3255[K
+   current bond dimension: 3[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠹ building the influence matrix    Time: 0:00:34[K
+          remaining steps: 3068[K
+   current bond dimension: 3[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠸ building the influence matrix    Time: 0:00:34[K
+          remaining steps: 2883[K
+   current bond dimension: 3[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠼ building the influence matrix    Time: 0:00:34[K
+          remaining steps: 2705[K
+   current bond dimension: 3[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠴ building the influence matrix    Time: 0:00:34[K
+          remaining steps: 2529[K
+   current bond dimension: 4[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠦ building the influence matrix    Time: 0:00:34[K
+          remaining steps: 2390[K
+   current bond dimension: 4[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠧ building the influence matrix    Time: 0:00:34[K
+          remaining steps: 2264[K
+   current bond dimension: 4[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠇ building the influence matrix    Time: 0:00:35[K
+          remaining steps: 2138[K
+   current bond dimension: 5[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠏ building the influence matrix    Time: 0:00:35[K
+          remaining steps: 2048[K
+   current bond dimension: 5[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠋ building the influence matrix    Time: 0:00:35[K
+          remaining steps: 1965[K
+   current bond dimension: 5[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠙ building the influence matrix    Time: 0:00:35[K
+          remaining steps: 1879[K
+   current bond dimension: 5[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠹ building the influence matrix    Time: 0:00:35[K
+          remaining steps: 1795[K
+   current bond dimension: 5[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠸ building the influence matrix    Time: 0:00:35[K
+          remaining steps: 1712[K
+   current bond dimension: 5[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠼ building the influence matrix    Time: 0:00:35[K
+          remaining steps: 1629[K
+   current bond dimension: 5[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠴ building the influence matrix    Time: 0:00:35[K
+          remaining steps: 1546[K
+   current bond dimension: 5[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠦ building the influence matrix    Time: 0:00:35[K
+          remaining steps: 1466[K
+   current bond dimension: 5[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠧ building the influence matrix    Time: 0:00:36[K
+          remaining steps: 1382[K
+   current bond dimension: 5[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠇ building the influence matrix    Time: 0:00:36[K
+          remaining steps: 1300[K
+   current bond dimension: 5[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠏ building the influence matrix    Time: 0:00:36[K
+          remaining steps: 1218[K
+   current bond dimension: 5[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠋ building the influence matrix    Time: 0:00:36[K
+          remaining steps: 1136[K
+   current bond dimension: 5[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠙ building the influence matrix    Time: 0:00:36[K
+          remaining steps: 1055[K
+   current bond dimension: 5[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠹ building the influence matrix    Time: 0:00:36[K
+          remaining steps: 969[K
+   current bond dimension: 5[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠸ building the influence matrix    Time: 0:00:36[K
+          remaining steps: 883[K
+   current bond dimension: 5[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠼ building the influence matrix    Time: 0:00:36[K
+          remaining steps: 799[K
+   current bond dimension: 5[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠴ building the influence matrix    Time: 0:00:36[K
+          remaining steps: 717[K
+   current bond dimension: 6[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠦ building the influence matrix    Time: 0:00:37[K
+          remaining steps: 654[K
+   current bond dimension: 6[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠧ building the influence matrix    Time: 0:00:37[K
+          remaining steps: 596[K
+   current bond dimension: 6[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠇ building the influence matrix    Time: 0:00:37[K
+          remaining steps: 539[K
+   current bond dimension: 6[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠏ building the influence matrix    Time: 0:00:37[K
+          remaining steps: 483[K
+   current bond dimension: 7[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠋ building the influence matrix    Time: 0:00:37[K
+          remaining steps: 432[K
+   current bond dimension: 7[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠙ building the influence matrix    Time: 0:00:37[K
+          remaining steps: 394[K
+   current bond dimension: 8[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠹ building the influence matrix    Time: 0:00:37[K
+          remaining steps: 362[K
+   current bond dimension: 9[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠸ building the influence matrix    Time: 0:00:37[K
+          remaining steps: 343[K
+   current bond dimension: 9[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠼ building the influence matrix    Time: 0:00:37[K
+          remaining steps: 321[K
+   current bond dimension: 9[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠴ building the influence matrix    Time: 0:00:38[K
+          remaining steps: 297[K
+   current bond dimension: 9[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠦ building the influence matrix    Time: 0:00:38[K
+          remaining steps: 273[K
+   current bond dimension: 9[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠧ building the influence matrix    Time: 0:00:38[K
+          remaining steps: 249[K
+   current bond dimension: 9[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠇ building the influence matrix    Time: 0:00:38[K
+          remaining steps: 227[K
+   current bond dimension: 10[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠏ building the influence matrix    Time: 0:00:38[K
+          remaining steps: 208[K
+   current bond dimension: 11[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠋ building the influence matrix    Time: 0:00:38[K
+          remaining steps: 192[K
+   current bond dimension: 12[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠙ building the influence matrix    Time: 0:00:38[K
+          remaining steps: 178[K
+   current bond dimension: 12[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠹ building the influence matrix    Time: 0:00:38[K
+          remaining steps: 166[K
+   current bond dimension: 12[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠸ building the influence matrix    Time: 0:00:38[K
+          remaining steps: 154[K
+   current bond dimension: 13[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠼ building the influence matrix    Time: 0:00:39[K
+          remaining steps: 144[K
+   current bond dimension: 14[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠴ building the influence matrix    Time: 0:00:39[K
+          remaining steps: 135[K
+   current bond dimension: 14[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠦ building the influence matrix    Time: 0:00:39[K
+          remaining steps: 127[K
+   current bond dimension: 14[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠧ building the influence matrix    Time: 0:00:39[K
+          remaining steps: 120[K
+   current bond dimension: 15[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠇ building the influence matrix    Time: 0:00:39[K
+          remaining steps: 113[K
+   current bond dimension: 15[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠏ building the influence matrix    Time: 0:00:39[K
+          remaining steps: 106[K
+   current bond dimension: 16[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠋ building the influence matrix    Time: 0:00:39[K
+          remaining steps: 101[K
+   current bond dimension: 16[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠙ building the influence matrix    Time: 0:00:39[K
+          remaining steps: 96[K
+   current bond dimension: 17[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠹ building the influence matrix    Time: 0:00:40[K
+          remaining steps: 91[K
+   current bond dimension: 18[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠸ building the influence matrix    Time: 0:00:40[K
+          remaining steps: 86[K
+   current bond dimension: 19[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠼ building the influence matrix    Time: 0:00:40[K
+          remaining steps: 82[K
+   current bond dimension: 20[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠴ building the influence matrix    Time: 0:00:40[K
+          remaining steps: 78[K
+   current bond dimension: 21[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠦ building the influence matrix    Time: 0:00:40[K
+          remaining steps: 75[K
+   current bond dimension: 22[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠧ building the influence matrix    Time: 0:00:40[K
+          remaining steps: 72[K
+   current bond dimension: 23[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠇ building the influence matrix    Time: 0:00:40[K
+          remaining steps: 69[K
+   current bond dimension: 23[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠏ building the influence matrix    Time: 0:00:40[K
+          remaining steps: 66[K
+   current bond dimension: 24[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠋ building the influence matrix    Time: 0:00:41[K
+          remaining steps: 63[K
+   current bond dimension: 25[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠙ building the influence matrix    Time: 0:00:41[K
+          remaining steps: 61[K
+   current bond dimension: 26[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠹ building the influence matrix    Time: 0:00:41[K
+          remaining steps: 59[K
+   current bond dimension: 26[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠸ building the influence matrix    Time: 0:00:41[K
+          remaining steps: 57[K
+   current bond dimension: 27[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠼ building the influence matrix    Time: 0:00:41[K
+          remaining steps: 55[K
+   current bond dimension: 28[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠴ building the influence matrix    Time: 0:00:41[K
+          remaining steps: 54[K
+   current bond dimension: 28[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠦ building the influence matrix    Time: 0:00:41[K
+          remaining steps: 52[K
+   current bond dimension: 28[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠧ building the influence matrix    Time: 0:00:41[K
+          remaining steps: 50[K
+   current bond dimension: 29[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠇ building the influence matrix    Time: 0:00:42[K
+          remaining steps: 48[K
+   current bond dimension: 31[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠏ building the influence matrix    Time: 0:00:42[K
+          remaining steps: 46[K
+   current bond dimension: 32[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠋ building the influence matrix    Time: 0:00:42[K
+          remaining steps: 45[K
+   current bond dimension: 33[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠙ building the influence matrix    Time: 0:00:42[K
+          remaining steps: 44[K
+   current bond dimension: 33[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠹ building the influence matrix    Time: 0:00:42[K
+          remaining steps: 43[K
+   current bond dimension: 34[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠸ building the influence matrix    Time: 0:00:42[K
+          remaining steps: 42[K
+   current bond dimension: 35[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠼ building the influence matrix    Time: 0:00:42[K
+          remaining steps: 41[K
+   current bond dimension: 35[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠴ building the influence matrix    Time: 0:00:43[K
+          remaining steps: 40[K
+   current bond dimension: 36[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠦ building the influence matrix    Time: 0:00:43[K
+          remaining steps: 39[K
+   current bond dimension: 37[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠧ building the influence matrix    Time: 0:00:43[K
+          remaining steps: 38[K
+   current bond dimension: 38[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠇ building the influence matrix    Time: 0:00:43[K
+          remaining steps: 37[K
+   current bond dimension: 39[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠏ building the influence matrix    Time: 0:00:43[K
+          remaining steps: 36[K
+   current bond dimension: 40[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠋ building the influence matrix    Time: 0:00:43[K
+          remaining steps: 35[K
+   current bond dimension: 41[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠙ building the influence matrix    Time: 0:00:44[K
+          remaining steps: 34[K
+   current bond dimension: 43[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠹ building the influence matrix    Time: 0:00:44[K
+          remaining steps: 33[K
+   current bond dimension: 45[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠸ building the influence matrix    Time: 0:00:44[K
+          remaining steps: 32[K
+   current bond dimension: 47[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠼ building the influence matrix    Time: 0:00:44[K
+          remaining steps: 31[K
+   current bond dimension: 48[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠴ building the influence matrix    Time: 0:00:45[K
+          remaining steps: 30[K
+   current bond dimension: 49[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠦ building the influence matrix    Time: 0:00:45[K
+          remaining steps: 29[K
+   current bond dimension: 51[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠧ building the influence matrix    Time: 0:00:45[K
+          remaining steps: 28[K
+   current bond dimension: 53[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠇ building the influence matrix    Time: 0:00:46[K
+          remaining steps: 27[K
+   current bond dimension: 55[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠏ building the influence matrix    Time: 0:00:46[K
+          remaining steps: 26[K
+   current bond dimension: 57[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠋ building the influence matrix    Time: 0:00:46[K
+          remaining steps: 25[K
+   current bond dimension: 59[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠙ building the influence matrix    Time: 0:00:47[K
+          remaining steps: 24[K
+   current bond dimension: 61[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠹ building the influence matrix    Time: 0:00:48[K
+          remaining steps: 23[K
+   current bond dimension: 63[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠸ building the influence matrix    Time: 0:00:48[K
+          remaining steps: 22[K
+   current bond dimension: 66[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠼ building the influence matrix    Time: 0:00:49[K
+          remaining steps: 21[K
+   current bond dimension: 70[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠴ building the influence matrix    Time: 0:00:50[K
+          remaining steps: 20[K
+   current bond dimension: 74[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠦ building the influence matrix    Time: 0:00:51[K
+          remaining steps: 19[K
+   current bond dimension: 78[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠧ building the influence matrix    Time: 0:00:52[K
+          remaining steps: 18[K
+   current bond dimension: 83[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠇ building the influence matrix    Time: 0:00:53[K
+          remaining steps: 17[K
+   current bond dimension: 88[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠏ building the influence matrix    Time: 0:00:55[K
+          remaining steps: 16[K
+   current bond dimension: 93[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠋ building the influence matrix    Time: 0:00:57[K
+          remaining steps: 15[K
+   current bond dimension: 97[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠙ building the influence matrix    Time: 0:00:59[K
+          remaining steps: 14[K
+   current bond dimension: 102[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠹ building the influence matrix    Time: 0:01:02[K
+          remaining steps: 13[K
+   current bond dimension: 109[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠸ building the influence matrix    Time: 0:01:06[K
+          remaining steps: 12[K
+   current bond dimension: 117[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠼ building the influence matrix    Time: 0:01:11[K
+          remaining steps: 11[K
+   current bond dimension: 128[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠴ building the influence matrix    Time: 0:01:18[K
+          remaining steps: 10[K
+   current bond dimension: 141[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠦ building the influence matrix    Time: 0:01:25[K
+          remaining steps: 9[K
+   current bond dimension: 155[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠧ building the influence matrix    Time: 0:01:36[K
+          remaining steps: 8[K
+   current bond dimension: 171[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠇ building the influence matrix    Time: 0:01:51[K
+          remaining steps: 7[K
+   current bond dimension: 189[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠏ building the influence matrix    Time: 0:02:09[K
+          remaining steps: 6[K
+   current bond dimension: 208[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠋ building the influence matrix    Time: 0:02:35[K
+          remaining steps: 5[K
+   current bond dimension: 230[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠙ building the influence matrix    Time: 0:03:09[K
+          remaining steps: 4[K
+   current bond dimension: 255[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠹ building the influence matrix    Time: 0:03:59[K
+          remaining steps: 3[K
+   current bond dimension: 285[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠸ building the influence matrix    Time: 0:05:09[K
+          remaining steps: 2[K
+   current bond dimension: 320[K
+[A
+[A
+
+
+[K[A
+[K[A
+⠼ building the influence matrix    Time: 0:06:43[K
+          remaining steps: 1[K
+   current bond dimension: 361[K
+[A
+[A
+
+
+[K[A
+[K[A
+✓ building the influence matrix    Time: 0:06:43[K
+
+performing time evolution...   1%|        |  ETA: 0:00:39 ( 0.12  s/it)[K
+performing time evolution...   4%|▎       |  ETA: 0:00:40 ( 0.13  s/it)[K
+performing time evolution...   4%|▍       |  ETA: 0:00:37 ( 0.12  s/it)[K
+performing time evolution...   5%|▍       |  ETA: 0:00:35 ( 0.11  s/it)[K
+performing time evolution...   6%|▌       |  ETA: 0:00:33 ( 0.11  s/it)[K
+performing time evolution...   6%|▌       |  ETA: 0:00:31 ( 0.10  s/it)[K
+performing time evolution...   7%|▌       |  ETA: 0:00:30 (99.03 ms/it)[K
+performing time evolution...   7%|▋       |  ETA: 0:00:29 (96.15 ms/it)[K
+performing time evolution...   8%|▋       |  ETA: 0:00:28 (93.73 ms/it)[K
+performing time evolution...   9%|▊       |  ETA: 0:00:27 (92.05 ms/it)[K
+performing time evolution...   9%|▊       |  ETA: 0:00:27 (90.75 ms/it)[K
+performing time evolution...  10%|▊       |  ETA: 0:00:26 (89.50 ms/it)[K
+performing time evolution...  10%|▉       |  ETA: 0:00:26 (88.12 ms/it)[K
+performing time evolution...  11%|▉       |  ETA: 0:00:25 (86.94 ms/it)[K
+performing time evolution...  12%|█       |  ETA: 0:00:24 (85.56 ms/it)[K
+performing time evolution...  12%|█       |  ETA: 0:00:24 (84.22 ms/it)[K
+performing time evolution...  13%|█       |  ETA: 0:00:23 (83.07 ms/it)[K
+performing time evolution...  14%|█▏      |  ETA: 0:00:23 (82.02 ms/it)[K
+performing time evolution...  14%|█▏      |  ETA: 0:00:23 (81.11 ms/it)[K
+performing time evolution...  15%|█▏      |  ETA: 0:00:22 (80.36 ms/it)[K
+performing time evolution...  15%|█▎      |  ETA: 0:00:22 (79.60 ms/it)[K
+performing time evolution...  16%|█▎      |  ETA: 0:00:22 (79.15 ms/it)[K
+performing time evolution...  17%|█▍      |  ETA: 0:00:21 (78.77 ms/it)[K
+performing time evolution...  17%|█▍      |  ETA: 0:00:21 (78.43 ms/it)[K
+performing time evolution...  18%|█▍      |  ETA: 0:00:21 (78.18 ms/it)[K
+performing time evolution...  19%|█▌      |  ETA: 0:00:21 (78.24 ms/it)[K
+performing time evolution...  19%|█▌      |  ETA: 0:00:20 (78.22 ms/it)[K
+performing time evolution...  20%|█▋      |  ETA: 0:00:20 (78.13 ms/it)[K
+performing time evolution...  20%|█▋      |  ETA: 0:00:20 (77.95 ms/it)[K
+performing time evolution...  21%|█▋      |  ETA: 0:00:20 (77.79 ms/it)[K
+performing time evolution...  22%|█▊      |  ETA: 0:00:20 (77.47 ms/it)[K
+performing time evolution...  22%|█▊      |  ETA: 0:00:19 (76.96 ms/it)[K
+performing time evolution...  23%|█▉      |  ETA: 0:00:19 (76.46 ms/it)[K
+performing time evolution...  23%|█▉      |  ETA: 0:00:19 (75.99 ms/it)[K
+performing time evolution...  24%|█▉      |  ETA: 0:00:19 (75.53 ms/it)[K
+performing time evolution...  25%|██      |  ETA: 0:00:18 (75.07 ms/it)[K
+performing time evolution...  25%|██      |  ETA: 0:00:18 (74.64 ms/it)[K
+performing time evolution...  26%|██▏     |  ETA: 0:00:18 (74.33 ms/it)[K
+performing time evolution...  27%|██▏     |  ETA: 0:00:18 (74.06 ms/it)[K
+performing time evolution...  27%|██▏     |  ETA: 0:00:17 (73.87 ms/it)[K
+performing time evolution...  28%|██▎     |  ETA: 0:00:17 (73.67 ms/it)[K
+performing time evolution...  28%|██▎     |  ETA: 0:00:17 (73.51 ms/it)[K
+performing time evolution...  29%|██▍     |  ETA: 0:00:17 (73.45 ms/it)[K
+performing time evolution...  30%|██▍     |  ETA: 0:00:17 (73.35 ms/it)[K
+performing time evolution...  30%|██▍     |  ETA: 0:00:17 (73.19 ms/it)[K
+performing time evolution...  31%|██▌     |  ETA: 0:00:16 (72.97 ms/it)[K
+performing time evolution...  31%|██▌     |  ETA: 0:00:16 (72.75 ms/it)[K
+performing time evolution...  32%|██▋     |  ETA: 0:00:16 (72.49 ms/it)[K
+performing time evolution...  33%|██▋     |  ETA: 0:00:16 (72.19 ms/it)[K
+performing time evolution...  33%|██▋     |  ETA: 0:00:16 (71.90 ms/it)[K
+performing time evolution...  34%|██▊     |  ETA: 0:00:15 (71.61 ms/it)[K
+performing time evolution...  35%|██▊     |  ETA: 0:00:15 (71.39 ms/it)[K
+performing time evolution...  35%|██▉     |  ETA: 0:00:15 (71.19 ms/it)[K
+performing time evolution...  36%|██▉     |  ETA: 0:00:15 (71.00 ms/it)[K
+performing time evolution...  36%|██▉     |  ETA: 0:00:15 (70.84 ms/it)[K
+performing time evolution...  37%|███     |  ETA: 0:00:14 (70.70 ms/it)[K
+performing time evolution...  38%|███     |  ETA: 0:00:14 (70.58 ms/it)[K
+performing time evolution...  38%|███     |  ETA: 0:00:14 (70.48 ms/it)[K
+performing time evolution...  39%|███▏    |  ETA: 0:00:14 (70.40 ms/it)[K
+performing time evolution...  40%|███▏    |  ETA: 0:00:14 (70.32 ms/it)[K
+performing time evolution...  40%|███▎    |  ETA: 0:00:14 (70.16 ms/it)[K
+performing time evolution...  41%|███▎    |  ETA: 0:00:13 (70.03 ms/it)[K
+performing time evolution...  41%|███▎    |  ETA: 0:00:13 (69.95 ms/it)[K
+performing time evolution...  42%|███▍    |  ETA: 0:00:13 (69.85 ms/it)[K
+performing time evolution...  43%|███▍    |  ETA: 0:00:13 (69.75 ms/it)[K
+performing time evolution...  43%|███▌    |  ETA: 0:00:13 (69.62 ms/it)[K
+performing time evolution...  44%|███▌    |  ETA: 0:00:13 (69.44 ms/it)[K
+performing time evolution...  44%|███▌    |  ETA: 0:00:12 (69.25 ms/it)[K
+performing time evolution...  45%|███▋    |  ETA: 0:00:12 (69.05 ms/it)[K
+performing time evolution...  46%|███▋    |  ETA: 0:00:12 (68.85 ms/it)[K
+performing time evolution...  46%|███▊    |  ETA: 0:00:12 (68.69 ms/it)[K
+performing time evolution...  47%|███▊    |  ETA: 0:00:12 (68.54 ms/it)[K
+performing time evolution...  48%|███▊    |  ETA: 0:00:12 (68.37 ms/it)[K
+performing time evolution...  48%|███▉    |  ETA: 0:00:11 (68.20 ms/it)[K
+performing time evolution...  49%|███▉    |  ETA: 0:00:11 (68.05 ms/it)[K
+performing time evolution...  49%|████    |  ETA: 0:00:11 (67.94 ms/it)[K
+performing time evolution...  50%|████    |  ETA: 0:00:11 (67.83 ms/it)[K
+performing time evolution...  51%|████    |  ETA: 0:00:11 (67.69 ms/it)[K
+performing time evolution...  51%|████▏   |  ETA: 0:00:11 (67.58 ms/it)[K
+performing time evolution...  52%|████▏   |  ETA: 0:00:11 (67.47 ms/it)[K
+performing time evolution...  52%|████▎   |  ETA: 0:00:10 (67.36 ms/it)[K
+performing time evolution...  53%|████▎   |  ETA: 0:00:10 (67.29 ms/it)[K
+performing time evolution...  54%|████▎   |  ETA: 0:00:10 (67.18 ms/it)[K
+performing time evolution...  54%|████▍   |  ETA: 0:00:10 (67.04 ms/it)[K
+performing time evolution...  55%|████▍   |  ETA: 0:00:10 (66.92 ms/it)[K
+performing time evolution...  56%|████▌   |  ETA: 0:00:10 (66.79 ms/it)[K
+performing time evolution...  56%|████▌   |  ETA: 0:00:09 (66.68 ms/it)[K
+performing time evolution...  57%|████▌   |  ETA: 0:00:09 (66.60 ms/it)[K
+performing time evolution...  57%|████▋   |  ETA: 0:00:09 (66.55 ms/it)[K
+performing time evolution...  58%|████▋   |  ETA: 0:00:09 (66.44 ms/it)[K
+performing time evolution...  59%|████▊   |  ETA: 0:00:09 (66.32 ms/it)[K
+performing time evolution...  59%|████▊   |  ETA: 0:00:09 (66.21 ms/it)[K
+performing time evolution...  60%|████▊   |  ETA: 0:00:09 (66.12 ms/it)[K
+performing time evolution...  60%|████▉   |  ETA: 0:00:08 (66.07 ms/it)[K
+performing time evolution...  61%|████▉   |  ETA: 0:00:08 (66.01 ms/it)[K
+performing time evolution...  62%|█████   |  ETA: 0:00:08 (65.94 ms/it)[K
+performing time evolution...  62%|█████   |  ETA: 0:00:08 (65.87 ms/it)[K
+performing time evolution...  63%|█████   |  ETA: 0:00:08 (65.83 ms/it)[K
+performing time evolution...  64%|█████▏  |  ETA: 0:00:08 (65.80 ms/it)[K
+performing time evolution...  64%|█████▏  |  ETA: 0:00:08 (65.71 ms/it)[K
+performing time evolution...  65%|█████▏  |  ETA: 0:00:07 (65.61 ms/it)[K
+performing time evolution...  65%|█████▎  |  ETA: 0:00:07 (65.52 ms/it)[K
+performing time evolution...  66%|█████▎  |  ETA: 0:00:07 (65.44 ms/it)[K
+performing time evolution...  67%|█████▍  |  ETA: 0:00:07 (65.37 ms/it)[K
+performing time evolution...  67%|█████▍  |  ETA: 0:00:07 (65.36 ms/it)[K
+performing time evolution...  68%|█████▍  |  ETA: 0:00:07 (65.35 ms/it)[K
+performing time evolution...  69%|█████▌  |  ETA: 0:00:07 (65.32 ms/it)[K
+performing time evolution...  69%|█████▌  |  ETA: 0:00:07 (65.27 ms/it)[K
+performing time evolution...  70%|█████▋  |  ETA: 0:00:06 (65.24 ms/it)[K
+performing time evolution...  70%|█████▋  |  ETA: 0:00:06 (65.25 ms/it)[K
+performing time evolution...  71%|█████▋  |  ETA: 0:00:06 (65.26 ms/it)[K
+performing time evolution...  72%|█████▊  |  ETA: 0:00:06 (65.26 ms/it)[K
+performing time evolution...  72%|█████▊  |  ETA: 0:00:06 (65.27 ms/it)[K
+performing time evolution...  73%|█████▉  |  ETA: 0:00:06 (65.28 ms/it)[K
+performing time evolution...  73%|█████▉  |  ETA: 0:00:06 (65.29 ms/it)[K
+performing time evolution...  74%|█████▉  |  ETA: 0:00:05 (65.31 ms/it)[K
+performing time evolution...  75%|██████  |  ETA: 0:00:05 (65.28 ms/it)[K
+performing time evolution...  75%|██████  |  ETA: 0:00:05 (65.26 ms/it)[K
+performing time evolution...  76%|██████▏ |  ETA: 0:00:05 (65.24 ms/it)[K
+performing time evolution...  77%|██████▏ |  ETA: 0:00:05 (65.22 ms/it)[K
+performing time evolution...  77%|██████▏ |  ETA: 0:00:05 (65.23 ms/it)[K
+performing time evolution...  78%|██████▎ |  ETA: 0:00:05 (65.25 ms/it)[K
+performing time evolution...  78%|██████▎ |  ETA: 0:00:05 (65.24 ms/it)[K
+performing time evolution...  79%|██████▍ |  ETA: 0:00:04 (65.24 ms/it)[K
+performing time evolution...  80%|██████▍ |  ETA: 0:00:04 (65.24 ms/it)[K
+performing time evolution...  80%|██████▍ |  ETA: 0:00:04 (65.26 ms/it)[K
+performing time evolution...  81%|██████▌ |  ETA: 0:00:04 (65.28 ms/it)[K
+performing time evolution...  81%|██████▌ |  ETA: 0:00:04 (65.28 ms/it)[K
+performing time evolution...  82%|██████▋ |  ETA: 0:00:04 (65.33 ms/it)[K
+performing time evolution...  83%|██████▋ |  ETA: 0:00:04 (65.38 ms/it)[K
+performing time evolution...  83%|██████▋ |  ETA: 0:00:04 (65.48 ms/it)[K
+performing time evolution...  84%|██████▊ |  ETA: 0:00:03 (65.57 ms/it)[K
+performing time evolution...  85%|██████▊ |  ETA: 0:00:03 (65.66 ms/it)[K
+performing time evolution...  85%|██████▉ |  ETA: 0:00:03 (65.71 ms/it)[K
+performing time evolution...  86%|██████▉ |  ETA: 0:00:03 (65.79 ms/it)[K
+performing time evolution...  86%|██████▉ |  ETA: 0:00:03 (65.87 ms/it)[K
+performing time evolution...  87%|███████ |  ETA: 0:00:03 (65.94 ms/it)[K
+performing time evolution...  88%|███████ |  ETA: 0:00:03 (66.03 ms/it)[K
+performing time evolution...  88%|███████ |  ETA: 0:00:03 (66.14 ms/it)[K
+performing time evolution...  89%|███████▏|  ETA: 0:00:02 (66.25 ms/it)[K
+performing time evolution...  90%|███████▏|  ETA: 0:00:02 (66.37 ms/it)[K
+performing time evolution...  90%|███████▎|  ETA: 0:00:02 (66.41 ms/it)[K
+performing time evolution...  91%|███████▎|  ETA: 0:00:02 (66.46 ms/it)[K
+performing time evolution...  91%|███████▎|  ETA: 0:00:02 (66.49 ms/it)[K
+performing time evolution...  92%|███████▍|  ETA: 0:00:02 (66.51 ms/it)[K
+performing time evolution...  93%|███████▍|  ETA: 0:00:02 (66.51 ms/it)[K
+performing time evolution...  93%|███████▌|  ETA: 0:00:01 (66.49 ms/it)[K
+performing time evolution...  94%|███████▌|  ETA: 0:00:01 (66.46 ms/it)[K
+performing time evolution...  94%|███████▌|  ETA: 0:00:01 (66.42 ms/it)[K
+performing time evolution...  95%|███████▋|  ETA: 0:00:01 (66.41 ms/it)[K
+performing time evolution...  96%|███████▋|  ETA: 0:00:01 (66.40 ms/it)[K
+performing time evolution...  96%|███████▊|  ETA: 0:00:01 (66.43 ms/it)[K
+performing time evolution...  97%|███████▊|  ETA: 0:00:01 (66.43 ms/it)[K
+performing time evolution...  98%|███████▊|  ETA: 0:00:01 (66.45 ms/it)[K
+performing time evolution...  98%|███████▉|  ETA: 0:00:00 (66.44 ms/it)[K
+performing time evolution...  99%|███████▉|  ETA: 0:00:00 (66.42 ms/it)[K
+performing time evolution...  99%|████████|  ETA: 0:00:00 (66.42 ms/it)[K
+performing time evolution... 100%|████████| Time: 0:00:21 (66.47 ms/it)[K
+
+trial 4:
+ERROR: LoadError: Could not find a memory cutoff within the maximum limit 100000. Consider increasing n_c or lowering the tolerance. Your bath correlation function may decay too slowly.
+Stacktrace:
+ [1] find_nc(bcf::UniformTEMPO.var"#68#69"{var"#2#4"{Float64, Float64, Float64, Float64, Float64}}, tol::Float64, delta_t::Float64, s_vals::Vector{Vector{Float64}}, s_diff_red::Vector{Vector{Float64}}; n_c::Int64, step::Int64, n0::Int64, truncation::Symbol, ftype::DataType)
+   @ UniformTEMPO ~/.julia/packages/UniformTEMPO/xBNww/src/unitempo_base.jl:272
+ [2] uniTEMPO(s::Matrix{ComplexF64}, delta_t::Float64, bcf::var"#2#4"{Float64, Float64, Float64, Float64, Float64}, tol::Float64; auto_nc::Bool, n_c::Int64, truncation::Symbol, cap_rank::Int64, low_rank_svd::Bool, svd_filtering_tol::Int64, ftype::DataType, max_rank::Int64)
+   @ UniformTEMPO ~/.julia/packages/UniformTEMPO/xBNww/src/unitempo_base.jl:326
+ [3] top-level scope
+   @ /lustrefs0/sc/sc1/Dibyendu/Jayarshi/Project-Pilot20/UniTEMPO_trial.jl:81
+in expression starting at /lustrefs0/sc/sc1/Dibyendu/Jayarshi/Project-Pilot20/UniTEMPO_trial.jl:81
+
+trial 5:
+ERROR: LoadError: Could not find a memory cutoff within the maximum limit 100000. Consider increasing n_c or lowering the tolerance. Your bath correlation function may decay too slowly.
+Stacktrace:
+ [1] find_nc(bcf::UniformTEMPO.var"#68#69"{var"#2#4"{Float64, Float64, Float64, Float64, Float64}}, tol::Float64, delta_t::Float64, s_vals::Vector{Vector{Float64}}, s_diff_red::Vector{Vector{Float64}}; n_c::Int64, step::Int64, n0::Int64, truncation::Symbol, ftype::DataType)
+   @ UniformTEMPO ~/.julia/packages/UniformTEMPO/xBNww/src/unitempo_base.jl:272
+ [2] uniTEMPO(s::Matrix{ComplexF64}, delta_t::Float64, bcf::var"#2#4"{Float64, Float64, Float64, Float64, Float64}, tol::Float64; auto_nc::Bool, n_c::Int64, truncation::Symbol, cap_rank::Int64, low_rank_svd::Bool, svd_filtering_tol::Int64, ftype::DataType, max_rank::Int64)
+   @ UniformTEMPO ~/.julia/packages/UniformTEMPO/xBNww/src/unitempo_base.jl:326
+ [3] top-level scope
+   @ /lustrefs0/sc/sc1/Dibyendu/Jayarshi/Project-Pilot20/UniTEMPO_trial.jl:81
+in expression starting at /lustrefs0/sc/sc1/Dibyendu/Jayarshi/Project-Pilot20/UniTEMPO_trial.jl:81
+
+trial 6:
+ERROR: LoadError: Could not find a memory cutoff within the maximum limit 100000. Consider increasing n_c or lowering the tolerance. Your bath correlation function may decay too slowly.
+Stacktrace:
+ [1] find_nc(bcf::UniformTEMPO.var"#68#69"{var"#2#4"{Float64, Float64, Float64, Float64, Float64}}, tol::Float64, delta_t::Float64, s_vals::Vector{Vector{Float64}}, s_diff_red::Vector{Vector{Float64}}; n_c::Int64, step::Int64, n0::Int64, truncation::Symbol, ftype::DataType)
+   @ UniformTEMPO ~/.julia/packages/UniformTEMPO/xBNww/src/unitempo_base.jl:272
+ [2] uniTEMPO(s::Matrix{ComplexF64}, delta_t::Float64, bcf::var"#2#4"{Float64, Float64, Float64, Float64, Float64}, tol::Float64; auto_nc::Bool, n_c::Int64, truncation::Symbol, cap_rank::Int64, low_rank_svd::Bool, svd_filtering_tol::Int64, ftype::DataType, max_rank::Int64)
+   @ UniformTEMPO ~/.julia/packages/UniformTEMPO/xBNww/src/unitempo_base.jl:326
+ [3] top-level scope
+   @ /lustrefs0/sc/sc1/Dibyendu/Jayarshi/Project-Pilot20/UniTEMPO_trial.jl:81
+in expression starting at /lustrefs0/sc/sc1/Dibyendu/Jayarshi/Project-Pilot20/UniTEMPO_trial.jl:81
+

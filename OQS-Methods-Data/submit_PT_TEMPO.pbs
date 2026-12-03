@@ -9,7 +9,7 @@
 ## join PBS output and error to a single file
 #PBS -j oe
 ## Name of the JOB
-#PBS -N PT-TEMPO
+#PBS -N OQS_PT_TEMPO
 
 ## Export the User Environment Variables to the PBS job.
 #PBS -V
@@ -24,6 +24,9 @@ cd "$PBS_O_WORKDIR"
 ## Set according your Job
 ## Comment it for MPI only jobs.
 export OMP_NUM_THREADS=1
+# Ten concurrent single-core samples leave roughly 16--18 GiB per solver on
+# the 192 GiB node. The launcher may admit fewer when measured demand is higher.
+export TEMPO_MAX_PARALLEL_WORKERS=${TEMPO_MAX_PARALLEL_WORKERS:-10}
 
 ##PATH to your VASP executable
 #EXE=/lustrefs0/apps/gromacs/2018/gcc/7.3.0/bin/mdrun_mpi_d
@@ -42,5 +45,5 @@ export OMP_NUM_THREADS=1
 source /cray_home/sc1/anaconda3/etc/profile.d/conda.sh
 conda activate oqs
 python -c 'import numpy, scipy, oqupy, tensornetwork; print("PT-TEMPO Python dependencies OK")'
-bash run_PT_TEMPO.sh
-wait
+exec aprun -n 1 -N 1 -d 40 bash -c \
+  'echo "Compute host: $(hostname)"; exec bash run_PT_TEMPO.sh'

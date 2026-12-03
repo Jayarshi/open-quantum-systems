@@ -1,0 +1,24 @@
+Host: SNB-XC50-login2
+Working directory: /lustrefs0/sc/sc1/Dibyendu/Jayarshi/Project-Pilot20_v2
+Python: /cray_home/sc1/anaconda3/envs/oqs/bin/python
+Python 3.11.15
+Julia: /cray_home/sc1/.julia/juliaup/julia-1.10.13+0.x64.linux.gnu/bin/julia
+julia version 1.10.13
+Python dependencies OK
+Julia dependencies OK
+Detected: 18 usable physical cores; RAM 64320MiB, available 52169MiB.
+Occupied by system/other processes 12151MiB; safety reserve 4096MiB.
+uniTEMPO usable 48073MiB; session worker ceiling 47881MiB; output /lustrefs0/sc/sc1/Dibyendu/Jayarshi/Project-Pilot20_v2/data
+Traceback (most recent call last):
+  File "/lustrefs0/sc/sc1/Dibyendu/Jayarshi/Project-Pilot20_v2/UniTEMPO_controller.py", line 692, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/lustrefs0/sc/sc1/Dibyendu/Jayarshi/Project-Pilot20_v2/UniTEMPO_controller.py", line 643, in main
+    prepare(args, cfg)
+  File "/lustrefs0/sc/sc1/Dibyendu/Jayarshi/Project-Pilot20_v2/UniTEMPO_controller.py", line 327, in prepare
+    p = physical_parameters(row, cfg['omega0'])
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/lustrefs0/sc/sc1/Dibyendu/Jayarshi/Project-Pilot20_v2/UniTEMPO_core.py", line 41, in physical_parameters
+    "t_max": float(row["t_max"])}
+                   ~~~^^^^^^^^^
+KeyError: 't_max'

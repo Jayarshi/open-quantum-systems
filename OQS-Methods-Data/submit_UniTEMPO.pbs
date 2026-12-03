@@ -27,7 +27,7 @@ export OMP_NUM_THREADS=1
 export OPENBLAS_NUM_THREADS=1
 export MKL_NUM_THREADS=1
 
-echo "Host: $(hostname)"
+echo "PBS launch host: $(hostname)"
 echo "Working directory: $PWD"
 echo "Python: $TEMPO_PYTHON"
 "$TEMPO_PYTHON" --version
@@ -38,4 +38,5 @@ echo "Julia: $TEMPO_JULIA"
 "$TEMPO_JULIA" --startup-file=no --project="$PBS_O_WORKDIR" \
     -e 'using UniformTEMPO, NPZ, SpecialFunctions; println("Julia dependencies OK")'
 
-exec bash run_UniTEMPO.sh --data-root "$PWD/data"
+exec aprun -n 1 -N 1 -d 40 bash -c \
+  'echo "Compute host: $(hostname)"; exec bash run_UniTEMPO.sh --data-root "$PWD/data"'

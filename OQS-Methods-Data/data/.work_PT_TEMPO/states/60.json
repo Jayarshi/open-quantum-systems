@@ -1,0 +1,120 @@
+{
+  "anchor": null,
+  "calibrated": {},
+  "candidate": {
+    "epsrel": 0.0004465,
+    "memory_steps": 14,
+    "n_steps": 641
+  },
+  "checks": {},
+  "comparison_history": [],
+  "contract": "8c5539e05152eaf595a6fd8fc23e267aa536d8ff122e6596e6c2cef399da8dd8",
+  "deadline_retries": 0,
+  "guess": {
+    "aligned": {
+      "dt": 0.02654878992999724,
+      "epsrel": 4.465e-05,
+      "memory_steps": 27,
+      "n_steps": 641,
+      "tcut": 0.7168173281099255
+    },
+    "correlation_evaluator": "oqupy_finite_temperature",
+    "dkmax": 26,
+    "dt": 0.02659,
+    "epsrel": 4.465e-05,
+    "method": "oqupy.guess_tempo_parameters",
+    "tolerance": 0.01
+  },
+  "guess_results": [],
+  "history": [
+    {
+      "affinity": [
+        2
+      ],
+      "budget_mib": 9216,
+      "candidate_path": "trials/60/00001/candidate.npz",
+      "computational_parameters": {
+        "dt": 0.02654878992999724,
+        "epsrel": 4.465e-05,
+        "memory_steps": 27,
+        "n_steps": 641,
+        "tcut": 0.7168173281099255
+      },
+      "contract": "8c5539e05152eaf595a6fd8fc23e267aa536d8ff122e6596e6c2cef399da8dd8",
+      "deadline_seconds": 172800,
+      "finished": "2026-12-02T15:54:53Z",
+      "hostname": "SNB-XC50-login2",
+      "number": 1,
+      "outcome": "memory",
+      "peak_rss_mib": 9231.9453125,
+      "peak_virtual_mib": 10436.85546875,
+      "phase": "guess",
+      "physical": {
+        "alpha": 0.3022173222011191,
+        "d": 7,
+        "omega0": 1.0,
+        "omega_c": 5.216450630971811,
+        "s": 2.0590513364171574,
+        "t_max": 17.01777434512823,
+        "temperature": 0.0935227720524203
+      },
+      "reason": "measured_rss_exceeded_reservation",
+      "returncode": -15,
+      "selection_reason": "guessed_parameters",
+      "t_end": 17.01777434512823,
+      "theta": {
+        "epsrel": 4.465e-05,
+        "memory_steps": 27,
+        "n_steps": 641
+      },
+      "wall_seconds": 1187.791647143662
+    }
+  ],
+  "last_scheduled": 1796225705.6614528,
+  "memory_ceiling_mib": 29039,
+  "memory_evidence": {
+    "budget_mib": 9216,
+    "peak_rss_mib": 9231.9453125,
+    "phase": "guess",
+    "theta": {
+      "epsrel": 4.465e-05,
+      "memory_steps": 27,
+      "n_steps": 641
+    }
+  },
+  "memory_relaxations": 1,
+  "original_t_end": 17.01777434512823,
+  "phase": "bath_seed",
+  "physical": {
+    "alpha": 0.3022173222011191,
+    "d": 7,
+    "omega0": 1.0,
+    "omega_c": 5.216450630971811,
+    "s": 2.0590513364171574,
+    "t_max": 17.01777434512823,
+    "temperature": 0.0935227720524203
+  },
+  "reason": "cheaper_parameters_after_memory",
+  "requested_mib": 46270,
+  "retry_failure_trials": [
+    1
+  ],
+  "retry_failures": 1,
+  "retry_policy_version": 2,
+  "route": "individual",
+  "sample_id": "60",
+  "schema": 3,
+  "seed": {
+    "epsrel": 0.0004465,
+    "memory_steps": 14,
+    "n_steps": 641
+  },
+  "seed_alternatives": 1,
+  "stage_anchor": null,
+  "status": "ready",
+  "svd_routes": 0,
+  "t_end": 17.01777434512823,
+  "trial_d": 2,
+  "trial_t_end": 17.01777434512823,
+  "wall_seconds": 1187.791647143662
+}

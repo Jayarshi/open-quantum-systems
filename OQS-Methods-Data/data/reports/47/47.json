@@ -1,0 +1,16 @@
+{
+  "id": 47,
+  "status": "ready",
+  "retryable": true,
+  "reason": "cheaper_parameters_after_memory",
+  "attempts": 1,
+  "dt": 0.013265822666710395,
+  "tcut": 0.17245569466723515,
+  "epsrel": 0.0005473,
+  "t_end": 8.490126506694653,
+  "initial_t_end": 8.490126506694653,
+  "distance": null,
+  "tolerance": null,
+  "peak_memory_mib": 8725.2,
+  "output": null
+}

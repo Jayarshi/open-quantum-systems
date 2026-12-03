@@ -1,0 +1,20 @@
+81: prepared prepared
+82: prepared prepared
+83: prepared prepared
+84: prepared prepared
+85: failed RuntimeError: K versus K+2 did not converge within hierarchy_limit
+86: failed RuntimeError: K versus K+2 did not converge within hierarchy_limit
+87: failed RuntimeError: K versus K+2 did not converge within hierarchy_limit
+88: prepared prepared
+89: prepared prepared
+90: failed RuntimeError: K versus K+2 did not converge within hierarchy_limit
+91: failed RuntimeError: K versus K+2 did not converge within hierarchy_limit
+92: prepared prepared
+93: failed RuntimeError: K versus K+2 did not converge within hierarchy_limit
+94: failed RuntimeError: K versus K+2 did not converge within hierarchy_limit
+95: prepared prepared
+96: prepared prepared
+97: prepared prepared
+98: failed RuntimeError: K versus K+2 did not converge within hierarchy_limit
+99: failed RuntimeError: K versus K+2 did not converge within hierarchy_limit
+100: prepared prepared

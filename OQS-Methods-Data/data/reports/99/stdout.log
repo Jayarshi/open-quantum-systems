@@ -1,0 +1,21 @@
+stage 1/7: fitting bath C(t)
+bath Nr=2: fit_L2=1.026e-01, fit_max=2.715e-01, validation_L2=9.577e-02, validation_max=2.715e-01
+bath Nr=4: fit_L2=6.696e-03, fit_max=1.765e-02, validation_L2=6.327e-03, validation_max=1.765e-02
+bath Nr=4 fails FFT covariance tolerance (2.593e-02>5.000e-03); trying Nr=6
+bath Nr=6: fit_L2=5.246e-04, fit_max=1.564e-03, validation_L2=5.021e-04, validation_max=1.564e-03
+stage 2/7: one fixed-noise adaptive benchmark
+probe benchmark_K8: seed 1/1 complete
+probe benchmark_fallback_K8: seed 1/1 complete
+adaptive fallback validation: {'attempted': True, 'accepted': True, 'reason': 'system-state basis saturation', 'proposed_delta_a': 0.001, 'proposed_delta_s': 0.0, 'comparison': {'comparison_metric': 'density_elements', 'metric_observed': 9.065938034219458e-07, 'max_density_element_difference': 9.065938034219458e-07, 'max_trace_distance': 2.499339030978863e-06, 'paired_2se_bound': 0.0, 'upper_diagnostic': 9.065938034219458e-07, 'tolerance': 0.005, 'pilot_trajectories': 1, 'passed': True}, 'diagnostics': {'trajectories': 1, 'max_active_states': 25, 'mean_active_states': 25.0, 'max_active_state_fraction': 1.0, 'mean_active_state_fraction': 1.0, 'max_active_auxiliaries': 3003, 'mean_active_auxiliaries': 2902.3333333333335, 'max_occupied_hierarchy_depth': 8, 'hierarchy_boundary_hit': True, 'max_worker_peak_rss_mib': 365.25390625, 'mesohops_version': '1.7.0', 'generalized_offdiagonal_coupling': True}}
+adaptive benchmark K=8: {'trajectories': 1, 'max_active_states': 25, 'mean_active_states': 22.950248756218905, 'max_active_state_fraction': 1.0, 'mean_active_state_fraction': 0.9180099502487562, 'max_active_auxiliaries': 3003, 'mean_active_auxiliaries': 2902.3333333333335, 'max_occupied_hierarchy_depth': 8, 'hierarchy_boundary_hit': True, 'max_worker_peak_rss_mib': 362.88671875, 'mesohops_version': '1.7.0', 'generalized_offdiagonal_coupling': True}
+stages 3-4/7: active-basis diagnostics and paired K validation
+probe hierarchy_K8: seed 1/1 complete
+probe hierarchy_K10: seed 1/1 complete
+paired hierarchy_K8 vs hierarchy_K10, N=1: {'comparison_metric': 'density_elements', 'metric_observed': 0.4156882832543327, 'max_density_element_difference': 0.4156882832543327, 'max_trace_distance': 0.9545232900634535, 'paired_2se_bound': 0.0, 'upper_diagnostic': 0.4156882832543327, 'tolerance': 0.03, 'pilot_trajectories': 1, 'passed': False}
+paired hierarchy_K8 vs hierarchy_K10: screened after N=1
+probe hierarchy_K12: seed 1/1 complete
+paired hierarchy_K10 vs hierarchy_K12, N=1: {'comparison_metric': 'density_elements', 'metric_observed': 0.18212245257662332, 'max_density_element_difference': 0.18212245257662332, 'max_trace_distance': 0.8601361000560572, 'paired_2se_bound': 0.0, 'upper_diagnostic': 0.18212245257662332, 'tolerance': 0.03, 'pilot_trajectories': 1, 'passed': False}
+paired hierarchy_K10 vs hierarchy_K12: screened after N=1
+probe hierarchy_K14: seed 1/1 complete
+paired hierarchy_K12 vs hierarchy_K14, N=1: {'comparison_metric': 'density_elements', 'metric_observed': 0.551222462000728, 'max_density_element_difference': 0.551222462000728, 'max_trace_distance': 0.9999998264848182, 'paired_2se_bound': 0.0, 'upper_diagnostic': 0.551222462000728, 'tolerance': 0.03, 'pilot_trajectories': 1, 'passed': False}
+paired hierarchy_K12 vs hierarchy_K14: screened after N=1

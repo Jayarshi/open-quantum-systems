@@ -1,0 +1,483 @@
+{
+  "anchor": null,
+  "calibrated": {},
+  "candidate": {
+    "epsrel": 2.277e-08,
+    "memory_steps": 648,
+    "n_steps": 648
+  },
+  "checks": {},
+  "comparison_history": [
+    {
+      "anchor_trial": 1,
+      "error": 0.005556238565835394,
+      "passed": false,
+      "phase": "guess_joint_1",
+      "probe_trial": 2,
+      "threshold": 0.005
+    },
+    {
+      "anchor_trial": 2,
+      "error": 0.006788058865070769,
+      "passed": false,
+      "phase": "guess_joint_2",
+      "probe_trial": 3,
+      "threshold": 0.005
+    }
+  ],
+  "contract": "a24ba0146adefe034a5f3f3d531c199c6dc5b834ba65239d32ac99bee82e283d",
+  "deadline_retries": 0,
+  "guess": {
+    "aligned": {
+      "dt": 0.020517254187659758,
+      "epsrel": 2.277e-05,
+      "memory_steps": 40,
+      "n_steps": 81,
+      "tcut": 0.8206901675063903,
+      "uniform_memory": true
+    },
+    "backend_memory": "UniformTEMPO auto_nc; legacy dkmax is not used",
+    "correlation_evaluator": "oqupy_finite_temperature",
+    "dkmax": 39,
+    "dt": 0.02077,
+    "epsrel": 2.277e-05,
+    "method": "oqupy.guess_tempo_parameters_seed_only",
+    "tolerance": 0.01
+  },
+  "guess_results": [
+    {
+      "affinity": [
+        14
+      ],
+      "budget_mib": 1771,
+      "candidate_path": "trials/63/00001/candidate.npz",
+      "computational_parameters": {
+        "dt": 0.020517254187659758,
+        "epsrel": 2.277e-05,
+        "memory_steps": 40,
+        "n_steps": 81,
+        "tcut": 0.8206901675063903,
+        "uniform_memory": true
+      },
+      "contract": "a24ba0146adefe034a5f3f3d531c199c6dc5b834ba65239d32ac99bee82e283d",
+      "deadline_seconds": 172800,
+      "finished": "2026-12-02T14:14:54Z",
+      "hostname": "SNB-XC50-login2",
+      "number": 1,
+      "outcome": "computed",
+      "peak_rss_mib": 2524.87109375,
+      "peak_virtual_mib": 235.46484375,
+      "phase": "guess",
+      "physical": {
+        "alpha": 0.2145123848206616,
+        "d": 4,
+        "omega0": 1.0,
+        "omega_c": 14.534391647432534,
+        "s": 0.8349519708752428,
+        "t_max": 1.6618975892004404,
+        "temperature": 0.9576699799442321
+      },
+      "reason": "computed",
+      "returncode": 0,
+      "selection_reason": "guessed_parameters",
+      "t_end": 1.6618975892004404,
+      "theta": {
+        "epsrel": 2.277e-05,
+        "memory_steps": 40,
+        "n_steps": 81
+      },
+      "wall_seconds": 147.5503914281726
+    },
+    {
+      "affinity": [
+        2
+      ],
+      "budget_mib": 3788,
+      "candidate_path": "trials/63/00002/candidate.npz",
+      "computational_parameters": {
+        "dt": 0.010258627093829879,
+        "epsrel": 2.277e-06,
+        "memory_steps": 120,
+        "n_steps": 162,
+        "tcut": 1.2310352512595855,
+        "uniform_memory": true
+      },
+      "contract": "a24ba0146adefe034a5f3f3d531c199c6dc5b834ba65239d32ac99bee82e283d",
+      "deadline_seconds": 172800,
+      "finished": "2026-12-02T14:21:48Z",
+      "hostname": "SNB-XC50-login2",
+      "number": 2,
+      "outcome": "computed",
+      "peak_rss_mib": 3325.6875,
+      "peak_virtual_mib": 234.4375,
+      "phase": "guess",
+      "physical": {
+        "alpha": 0.2145123848206616,
+        "d": 4,
+        "omega0": 1.0,
+        "omega_c": 14.534391647432534,
+        "s": 0.8349519708752428,
+        "t_max": 1.6618975892004404,
+        "temperature": 0.9576699799442321
+      },
+      "reason": "computed",
+      "returncode": 0,
+      "selection_reason": "guessed_refinement_1",
+      "t_end": 1.6618975892004404,
+      "theta": {
+        "epsrel": 2.277e-06,
+        "memory_steps": 120,
+        "n_steps": 162
+      },
+      "wall_seconds": 260.5554503155872
+    },
+    {
+      "affinity": [
+        2
+      ],
+      "budget_mib": 4989,
+      "candidate_path": "trials/63/00003/candidate.npz",
+      "computational_parameters": {
+        "dt": 0.0051293135469149395,
+        "epsrel": 2.277e-07,
+        "memory_steps": 324,
+        "n_steps": 324,
+        "tcut": 1.6618975892004404,
+        "uniform_memory": true
+      },
+      "contract": "a24ba0146adefe034a5f3f3d531c199c6dc5b834ba65239d32ac99bee82e283d",
+      "deadline_seconds": 172800,
+      "finished": "2026-12-02T14:30:28Z",
+      "hostname": "SNB-XC50-login2",
+      "number": 3,
+      "outcome": "computed",
+      "peak_rss_mib": 3112.08203125,
+      "peak_virtual_mib": 234.4375,
+      "phase": "guess",
+      "physical": {
+        "alpha": 0.2145123848206616,
+        "d": 4,
+        "omega0": 1.0,
+        "omega_c": 14.534391647432534,
+        "s": 0.8349519708752428,
+        "t_max": 1.6618975892004404,
+        "temperature": 0.9576699799442321
+      },
+      "reason": "computed",
+      "returncode": 0,
+      "selection_reason": "guessed_refinement_2",
+      "t_end": 1.6618975892004404,
+      "theta": {
+        "epsrel": 2.277e-07,
+        "memory_steps": 324,
+        "n_steps": 324
+      },
+      "wall_seconds": 518.1226779958233
+    }
+  ],
+  "history": [
+    {
+      "affinity": [
+        14
+      ],
+      "budget_mib": 1771,
+      "candidate_path": "trials/63/00001/candidate.npz",
+      "computational_parameters": {
+        "dt": 0.020517254187659758,
+        "epsrel": 2.277e-05,
+        "memory_steps": 40,
+        "n_steps": 81,
+        "tcut": 0.8206901675063903,
+        "uniform_memory": true
+      },
+      "contract": "a24ba0146adefe034a5f3f3d531c199c6dc5b834ba65239d32ac99bee82e283d",
+      "deadline_seconds": 172800,
+      "finished": "2026-12-02T14:14:54Z",
+      "hostname": "SNB-XC50-login2",
+      "number": 1,
+      "outcome": "computed",
+      "peak_rss_mib": 2524.87109375,
+      "peak_virtual_mib": 235.46484375,
+      "phase": "guess",
+      "physical": {
+        "alpha": 0.2145123848206616,
+        "d": 4,
+        "omega0": 1.0,
+        "omega_c": 14.534391647432534,
+        "s": 0.8349519708752428,
+        "t_max": 1.6618975892004404,
+        "temperature": 0.9576699799442321
+      },
+      "reason": "computed",
+      "returncode": 0,
+      "selection_reason": "guessed_parameters",
+      "t_end": 1.6618975892004404,
+      "theta": {
+        "epsrel": 2.277e-05,
+        "memory_steps": 40,
+        "n_steps": 81
+      },
+      "wall_seconds": 147.5503914281726
+    },
+    {
+      "affinity": [
+        2
+      ],
+      "budget_mib": 3788,
+      "candidate_path": "trials/63/00002/candidate.npz",
+      "computational_parameters": {
+        "dt": 0.010258627093829879,
+        "epsrel": 2.277e-06,
+        "memory_steps": 120,
+        "n_steps": 162,
+        "tcut": 1.2310352512595855,
+        "uniform_memory": true
+      },
+      "contract": "a24ba0146adefe034a5f3f3d531c199c6dc5b834ba65239d32ac99bee82e283d",
+      "deadline_seconds": 172800,
+      "finished": "2026-12-02T14:21:48Z",
+      "hostname": "SNB-XC50-login2",
+      "number": 2,
+      "outcome": "computed",
+      "peak_rss_mib": 3325.6875,
+      "peak_virtual_mib": 234.4375,
+      "phase": "guess",
+      "physical": {
+        "alpha": 0.2145123848206616,
+        "d": 4,
+        "omega0": 1.0,
+        "omega_c": 14.534391647432534,
+        "s": 0.8349519708752428,
+        "t_max": 1.6618975892004404,
+        "temperature": 0.9576699799442321
+      },
+      "reason": "computed",
+      "returncode": 0,
+      "selection_reason": "guessed_refinement_1",
+      "t_end": 1.6618975892004404,
+      "theta": {
+        "epsrel": 2.277e-06,
+        "memory_steps": 120,
+        "n_steps": 162
+      },
+      "wall_seconds": 260.5554503155872
+    },
+    {
+      "affinity": [
+        2
+      ],
+      "budget_mib": 4989,
+      "candidate_path": "trials/63/00003/candidate.npz",
+      "computational_parameters": {
+        "dt": 0.0051293135469149395,
+        "epsrel": 2.277e-07,
+        "memory_steps": 324,
+        "n_steps": 324,
+        "tcut": 1.6618975892004404,
+        "uniform_memory": true
+      },
+      "contract": "a24ba0146adefe034a5f3f3d531c199c6dc5b834ba65239d32ac99bee82e283d",
+      "deadline_seconds": 172800,
+      "finished": "2026-12-02T14:30:28Z",
+      "hostname": "SNB-XC50-login2",
+      "number": 3,
+      "outcome": "computed",
+      "peak_rss_mib": 3112.08203125,
+      "peak_virtual_mib": 234.4375,
+      "phase": "guess",
+      "physical": {
+        "alpha": 0.2145123848206616,
+        "d": 4,
+        "omega0": 1.0,
+        "omega_c": 14.534391647432534,
+        "s": 0.8349519708752428,
+        "t_max": 1.6618975892004404,
+        "temperature": 0.9576699799442321
+      },
+      "reason": "computed",
+      "returncode": 0,
+      "selection_reason": "guessed_refinement_2",
+      "t_end": 1.6618975892004404,
+      "theta": {
+        "epsrel": 2.277e-07,
+        "memory_steps": 324,
+        "n_steps": 324
+      },
+      "wall_seconds": 518.1226779958233
+    },
+    {
+      "affinity": [
+        2
+      ],
+      "allocation_suspected": false,
+      "budget_mib": 4669,
+      "candidate_path": "trials/63/00004/candidate.npz",
+      "computational_parameters": {
+        "dt": 0.0025646567734574697,
+        "epsrel": 2.277e-08,
+        "memory_steps": 648,
+        "n_steps": 648,
+        "tcut": 1.6618975892004404,
+        "uniform_memory": true
+      },
+      "contract": "a24ba0146adefe034a5f3f3d531c199c6dc5b834ba65239d32ac99bee82e283d",
+      "deadline_seconds": 172800,
+      "finished": "2026-12-02T14:31:02Z",
+      "hostname": "SNB-XC50-login2",
+      "message": "UniformTEMPO.jl exited with status 1",
+      "number": 4,
+      "outcome": "numerical_error",
+      "peak_rss_mib": 929.41796875,
+      "peak_virtual_mib": 234.4375,
+      "phase": "guess",
+      "physical": {
+        "alpha": 0.2145123848206616,
+        "d": 4,
+        "omega0": 1.0,
+        "omega_c": 14.534391647432534,
+        "s": 0.8349519708752428,
+        "t_max": 1.6618975892004404,
+        "temperature": 0.9576699799442321
+      },
+      "reason": "JuliaProcessError",
+      "returncode": 1,
+      "selection_reason": "guessed_refinement_3",
+      "t_end": 1.6618975892004404,
+      "theta": {
+        "epsrel": 2.277e-08,
+        "memory_steps": 648,
+        "n_steps": 648
+      },
+      "wall_seconds": 31.869730564765632
+    },
+    {
+      "affinity": [
+        0
+      ],
+      "allocation_suspected": false,
+      "budget_mib": 28140,
+      "candidate_path": "trials/63/00005/candidate.npz",
+      "computational_parameters": {
+        "dt": 0.0025646567734574697,
+        "epsrel": 2.277e-08,
+        "memory_steps": 648,
+        "n_steps": 648,
+        "tcut": 1.6618975892004404,
+        "uniform_memory": true
+      },
+      "contract": "a24ba0146adefe034a5f3f3d531c199c6dc5b834ba65239d32ac99bee82e283d",
+      "deadline_seconds": 172800,
+      "finished": "2026-12-02T15:27:35Z",
+      "hostname": "SNB-XC50-login2",
+      "message": "UniformTEMPO.jl exited with status 1",
+      "number": 5,
+      "outcome": "numerical_error",
+      "peak_rss_mib": 887.75390625,
+      "peak_virtual_mib": 234.4375,
+      "phase": "guess",
+      "physical": {
+        "alpha": 0.2145123848206616,
+        "d": 4,
+        "omega0": 1.0,
+        "omega_c": 14.534391647432534,
+        "s": 0.8349519708752428,
+        "t_max": 1.6618975892004404,
+        "temperature": 0.9576699799442321
+      },
+      "reason": "JuliaProcessError",
+      "returncode": 1,
+      "selection_reason": "retry_after_JuliaProcessError",
+      "t_end": 1.6618975892004404,
+      "theta": {
+        "epsrel": 2.277e-08,
+        "memory_steps": 648,
+        "n_steps": 648
+      },
+      "wall_seconds": 64.5516122803092
+    },
+    {
+      "affinity": [
+        0
+      ],
+      "allocation_suspected": false,
+      "budget_mib": 23965,
+      "candidate_path": "trials/63/00006/candidate.npz",
+      "computational_parameters": {
+        "dt": 0.0025646567734574697,
+        "epsrel": 2.277e-08,
+        "memory_steps": 648,
+        "n_steps": 648,
+        "tcut": 1.6618975892004404,
+        "uniform_memory": true
+      },
+      "contract": "a24ba0146adefe034a5f3f3d531c199c6dc5b834ba65239d32ac99bee82e283d",
+      "deadline_seconds": 172800,
+      "finished": "2026-12-02T15:30:53Z",
+      "hostname": "SNB-XC50-login2",
+      "message": "UniformTEMPO.jl exited with status 1",
+      "number": 6,
+      "outcome": "numerical_error",
+      "peak_rss_mib": 861.171875,
+      "peak_virtual_mib": 234.4375,
+      "phase": "guess",
+      "physical": {
+        "alpha": 0.2145123848206616,
+        "d": 4,
+        "omega0": 1.0,
+        "omega_c": 14.534391647432534,
+        "s": 0.8349519708752428,
+        "t_max": 1.6618975892004404,
+        "temperature": 0.9576699799442321
+      },
+      "reason": "JuliaProcessError",
+      "returncode": 1,
+      "selection_reason": "retry_after_JuliaProcessError",
+      "t_end": 1.6618975892004404,
+      "theta": {
+        "epsrel": 2.277e-08,
+        "memory_steps": 648,
+        "n_steps": 648
+      },
+      "wall_seconds": 64.35399346519262
+    }
+  ],
+  "last_scheduled": 1796225389.1978006,
+  "memory_ceiling_mib": 23965,
+  "memory_relaxations": 0,
+  "original_t_end": 1.6618975892004404,
+  "phase": "guess",
+  "physical": {
+    "alpha": 0.2145123848206616,
+    "d": 4,
+    "omega0": 1.0,
+    "omega_c": 14.534391647432534,
+    "s": 0.8349519708752428,
+    "t_max": 1.6618975892004404,
+    "temperature": 0.9576699799442321
+  },
+  "reason": "memory_issue_after_retry_budget_exhausted",
+  "requested_mib": 23965,
+  "retry_failure_trials": [
+    4,
+    5,
+    6
+  ],
+  "retry_failures": 3,
+  "retry_policy_version": 2,
+  "route": "guess",
+  "sample_id": "63",
+  "schema": 3,
+  "seed": {
+    "epsrel": 2.277e-05,
+    "memory_steps": 40,
+    "n_steps": 81
+  },
+  "seed_alternatives": 0,
+  "stage_anchor": null,
+  "status": "memory_limited",
+  "svd_routes": 0,
+  "t_end": 1.6618975892004404,
+  "trial_d": 4,
+  "trial_t_end": 1.6618975892004404,
+  "wall_seconds": 1087.0038560498506
+}

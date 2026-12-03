@@ -1,0 +1,38 @@
+launcher cpu=3 grant=1771MiB active_workers=4/18
+id=74 trial=1 computed peak=915MiB -> ready (guessed_refinement_1)
+launcher cpu=3 grant=1373MiB active_workers=14/18
+id=74 trial=2 computed peak=818MiB -> ready (guessed_refinement_2)
+launcher cpu=3 grant=1228MiB active_workers=15/18
+id=74 trial=3 computed peak=803MiB -> ready (guessed_refinement_3)
+launcher cpu=3 grant=1206MiB active_workers=10/18
+id=74 trial=4 computed peak=1013MiB -> ready (individual_search_after_guess_comparisons)
+launcher cpu=3 grant=1373MiB active_workers=9/18
+id=74 trial=5 computed peak=943MiB -> ready (original_system_short_dt)
+launcher cpu=3 grant=1431MiB active_workers=8/18
+id=74 trial=6 computed peak=913MiB -> ready (verify_short_dt)
+launcher cpu=6 grant=1373MiB active_workers=8/18
+id=74 trial=7 computed peak=947MiB -> ready (refine_short_dt)
+launcher cpu=6 grant=1420MiB active_workers=8/18
+id=74 trial=8 computed peak=912MiB -> ready (refine_short_dt)
+launcher cpu=6 grant=1368MiB active_workers=8/18
+id=74 trial=9 computed peak=833MiB -> ready (refine_short_dt)
+launcher cpu=6 grant=1379MiB active_workers=8/18
+id=74 trial=10 computed peak=982MiB -> ready (refine_short_dt)
+launcher cpu=6 grant=2072MiB active_workers=7/18
+id=74 trial=11 computed peak=827MiB -> ready (refine_short_dt)
+launcher cpu=5 grant=2207MiB active_workers=6/18
+id=74 trial=12 computed peak=769MiB -> ready (refine_short_dt)
+launcher cpu=2 grant=3057MiB active_workers=5/18
+id=74 trial=13 computed peak=874MiB -> ready (original_system_full_horizon)
+launcher cpu=0 grant=3396MiB active_workers=4/18
+id=74 trial=14 computed peak=937MiB -> ready (verify_precision)
+launcher cpu=0 grant=2900MiB active_workers=4/18
+id=74 trial=15 computed peak=825MiB -> ready (refine_precision)
+launcher cpu=0 grant=2368MiB active_workers=4/18
+id=74 trial=16 computed peak=1045MiB -> ready (refine_precision)
+launcher cpu=0 grant=1833MiB active_workers=3/18
+id=74 trial=17 computed peak=1030MiB -> ready (refine_precision)
+launcher cpu=0 grant=1833MiB active_workers=3/18
+id=74 trial=18 computed peak=1042MiB -> ready (refine_precision)
+launcher cpu=0 grant=2408MiB active_workers=2/18
+id=74 trial=19 computed peak=1041MiB -> memory_limited (memory_issue_after_precision_guardrail)

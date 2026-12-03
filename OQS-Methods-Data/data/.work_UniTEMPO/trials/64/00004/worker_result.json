@@ -1,0 +1,7 @@
+{
+  "message": "UniformTEMPO.jl exited with status 1",
+  "outcome": "numerical_error",
+  "peak_rss_mib": 860.046875,
+  "reason": "JuliaProcessError",
+  "wall_seconds": 64.22092548664659
+}

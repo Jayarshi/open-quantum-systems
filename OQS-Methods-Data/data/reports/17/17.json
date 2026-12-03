@@ -1,0 +1,16 @@
+{
+  "id": 17,
+  "status": "completed",
+  "output": "/lustrefs0/sc/sc1/Dibyendu/Jayarshi/Project-Pilot20/data/trajectories/17.npz",
+  "runtime": 0.11606571171432734,
+  "convergence_parameters": {
+    "gksl_confidence": 0.9622441552731976,
+    "n_times": 1001,
+    "method": "secular_GKSL",
+    "gamma_down": 0.0545997894699448,
+    "gamma_up": 7.773822655521713e-07,
+    "population_relaxation_gap": 0.054599012087679394,
+    "equilibrium_tolerance_percent": 1.0,
+    "reconstruction_error": 0.0
+  }
+}

@@ -1,0 +1,7 @@
+launcher cpu=0 grant=1639MiB active_workers=1/18
+id=49 trial=1 memory peak=1641MiB -> ready (larger_memory_reservation)
+launcher cpu=0 grant=44905MiB active_workers=1/18
+id=49 trial=2 computed peak=1884MiB -> ready (guessed_refinement_1)
+launcher cpu=0 grant=2827MiB active_workers=1/18
+id=49 trial=3 memory peak=2829MiB -> ready (larger_memory_reservation)
+launcher cpu=0 grant=49563MiB active_workers=1/18

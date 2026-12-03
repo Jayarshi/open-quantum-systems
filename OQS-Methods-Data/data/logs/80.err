@@ -1,0 +1,33 @@
+trial 1:
+ERROR: LoadError: Could not find a memory cutoff within the maximum limit 100000. Consider increasing n_c or lowering the tolerance. Your bath correlation function may decay too slowly.
+Stacktrace:
+ [1] find_nc(bcf::UniformTEMPO.var"#68#69"{var"#2#4"{Float64, Float64, Float64, Float64, Float64}}, tol::Float64, delta_t::Float64, s_vals::Vector{Vector{Float64}}, s_diff_red::Vector{Vector{Float64}}; n_c::Int64, step::Int64, n0::Int64, truncation::Symbol, ftype::DataType)
+   @ UniformTEMPO ~/.julia/packages/UniformTEMPO/xBNww/src/unitempo_base.jl:272
+ [2] uniTEMPO(s::Matrix{ComplexF64}, delta_t::Float64, bcf::var"#2#4"{Float64, Float64, Float64, Float64, Float64}, tol::Float64; auto_nc::Bool, n_c::Int64, truncation::Symbol, cap_rank::Int64, low_rank_svd::Bool, svd_filtering_tol::Int64, ftype::DataType, max_rank::Int64)
+   @ UniformTEMPO ~/.julia/packages/UniformTEMPO/xBNww/src/unitempo_base.jl:326
+ [3] top-level scope
+   @ /lustrefs0/sc/sc1/Dibyendu/Jayarshi/Project-Pilot20/UniTEMPO_trial.jl:81
+in expression starting at /lustrefs0/sc/sc1/Dibyendu/Jayarshi/Project-Pilot20/UniTEMPO_trial.jl:81
+
+trial 2:
+ERROR: LoadError: Could not find a memory cutoff within the maximum limit 100000. Consider increasing n_c or lowering the tolerance. Your bath correlation function may decay too slowly.
+Stacktrace:
+ [1] find_nc(bcf::UniformTEMPO.var"#68#69"{var"#2#4"{Float64, Float64, Float64, Float64, Float64}}, tol::Float64, delta_t::Float64, s_vals::Vector{Vector{Float64}}, s_diff_red::Vector{Vector{Float64}}; n_c::Int64, step::Int64, n0::Int64, truncation::Symbol, ftype::DataType)
+   @ UniformTEMPO ~/.julia/packages/UniformTEMPO/xBNww/src/unitempo_base.jl:272
+ [2] uniTEMPO(s::Matrix{ComplexF64}, delta_t::Float64, bcf::var"#2#4"{Float64, Float64, Float64, Float64, Float64}, tol::Float64; auto_nc::Bool, n_c::Int64, truncation::Symbol, cap_rank::Int64, low_rank_svd::Bool, svd_filtering_tol::Int64, ftype::DataType, max_rank::Int64)
+   @ UniformTEMPO ~/.julia/packages/UniformTEMPO/xBNww/src/unitempo_base.jl:326
+ [3] top-level scope
+   @ /lustrefs0/sc/sc1/Dibyendu/Jayarshi/Project-Pilot20/UniTEMPO_trial.jl:81
+in expression starting at /lustrefs0/sc/sc1/Dibyendu/Jayarshi/Project-Pilot20/UniTEMPO_trial.jl:81
+
+trial 3:
+ERROR: LoadError: Could not find a memory cutoff within the maximum limit 100000. Consider increasing n_c or lowering the tolerance. Your bath correlation function may decay too slowly.
+Stacktrace:
+ [1] find_nc(bcf::UniformTEMPO.var"#68#69"{var"#2#4"{Float64, Float64, Float64, Float64, Float64}}, tol::Float64, delta_t::Float64, s_vals::Vector{Vector{Float64}}, s_diff_red::Vector{Vector{Float64}}; n_c::Int64, step::Int64, n0::Int64, truncation::Symbol, ftype::DataType)
+   @ UniformTEMPO ~/.julia/packages/UniformTEMPO/xBNww/src/unitempo_base.jl:272
+ [2] uniTEMPO(s::Matrix{ComplexF64}, delta_t::Float64, bcf::var"#2#4"{Float64, Float64, Float64, Float64, Float64}, tol::Float64; auto_nc::Bool, n_c::Int64, truncation::Symbol, cap_rank::Int64, low_rank_svd::Bool, svd_filtering_tol::Int64, ftype::DataType, max_rank::Int64)
+   @ UniformTEMPO ~/.julia/packages/UniformTEMPO/xBNww/src/unitempo_base.jl:326
+ [3] top-level scope
+   @ /lustrefs0/sc/sc1/Dibyendu/Jayarshi/Project-Pilot20/UniTEMPO_trial.jl:81
+in expression starting at /lustrefs0/sc/sc1/Dibyendu/Jayarshi/Project-Pilot20/UniTEMPO_trial.jl:81
+

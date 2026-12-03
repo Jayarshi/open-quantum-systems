@@ -1,0 +1,51 @@
+/cray_home/sc1/anaconda3/envs/hops/lib/python3.12/site-packages/qutip/__init__.py:24: UserWarning: matplotlib not found: Graphics will not work.
+  warnings.warn("matplotlib not found: Graphics will not work.")
+/cray_home/sc1/anaconda3/envs/hops/lib/python3.12/site-packages/mesohops/trajectory/hops_trajectory.py:582: UserWarning: At some point during propagation, the time step (0.03318099953406979 fs) was larger than the timescale associated with the auxiliary self-decay terms (0.01759160447580163 fs). A smaller time step may be necessary to correctly resolve dynamics.
+  warnings.warn(f"At some point during propagation, the time step ({tau} fs)"
+/lustrefs0/sc/sc1/Dibyendu/Jayarshi/Project-Pilot20/HOPS_core.py:388: RuntimeWarning: Noise Model initialized with SEED =  3408757160
+WARNING: circulant embedding is NOT positive semidefinite.
+* Negative values will be set to 0.
+max negative: -626009.5425023143
+fractional negative: 0.000705293253892773
+negative number: 39720
+Integration from  0  to  53.08959925451167
+Early Integration: Using INCH_WORM
+Early Integration: Using INCH_WORM
+Early Integration: Using INCH_WORM
+Early Integration: Using INCH_WORM
+Early Integration: Using INCH_WORM
+
+  warnings.warn(self.last_noise_warning, RuntimeWarning)
+/cray_home/sc1/anaconda3/envs/hops/lib/python3.12/site-packages/mesohops/trajectory/hops_trajectory.py:582: UserWarning: At some point during propagation, the time step (0.03318099953406979 fs) was larger than the timescale associated with the auxiliary self-decay terms (0.01759160447580163 fs). A smaller time step may be necessary to correctly resolve dynamics.
+  warnings.warn(f"At some point during propagation, the time step ({tau} fs)"
+/cray_home/sc1/anaconda3/envs/hops/lib/python3.12/site-packages/mesohops/trajectory/hops_trajectory.py:582: UserWarning: At some point during propagation, the time step (0.03309828296107525 fs) was larger than the timescale associated with the auxiliary self-decay terms (0.01759160447580163 fs). A smaller time step may be necessary to correctly resolve dynamics.
+  warnings.warn(f"At some point during propagation, the time step ({tau} fs)"
+/lustrefs0/sc/sc1/Dibyendu/Jayarshi/Project-Pilot20/HOPS_core.py:388: RuntimeWarning: Noise Model initialized with SEED =  3408757160
+WARNING: circulant embedding is NOT positive semidefinite.
+* Negative values will be set to 0.
+max negative: -627567.157976896
+fractional negative: 0.000705285680608535
+negative number: 39822
+Integration from  0  to  171.05192634283688
+Early Integration: Using INCH_WORM
+Early Integration: Using INCH_WORM
+Early Integration: Using INCH_WORM
+Early Integration: Using INCH_WORM
+Early Integration: Using INCH_WORM
+
+  warnings.warn(self.last_noise_warning, RuntimeWarning)
+/cray_home/sc1/anaconda3/envs/hops/lib/python3.12/site-packages/mesohops/trajectory/hops_trajectory.py:582: UserWarning: At some point during propagation, the time step (0.03309828296107525 fs) was larger than the timescale associated with the auxiliary self-decay terms (0.014073283580641305 fs). A smaller time step may be necessary to correctly resolve dynamics.
+  warnings.warn(f"At some point during propagation, the time step ({tau} fs)"
+/cray_home/sc1/anaconda3/envs/hops/lib/python3.12/site-packages/mesohops/trajectory/hops_trajectory.py:582: UserWarning: At some point during propagation, the time step (0.016549141480537623 fs) was larger than the timescale associated with the auxiliary self-decay terms (0.014073283580641305 fs). A smaller time step may be necessary to correctly resolve dynamics.
+  warnings.warn(f"At some point during propagation, the time step ({tau} fs)"
+/cray_home/sc1/anaconda3/envs/hops/lib/python3.12/site-packages/mesohops/trajectory/hops_trajectory.py:582: UserWarning: At some point during propagation, the time step (0.016549141480537623 fs) was larger than the timescale associated with the auxiliary self-decay terms (0.011727736317201086 fs). A smaller time step may be necessary to correctly resolve dynamics.
+  warnings.warn(f"At some point during propagation, the time step ({tau} fs)"
+/cray_home/sc1/anaconda3/envs/hops/lib/python3.12/site-packages/mesohops/trajectory/hops_trajectory.py:582: UserWarning: At some point during propagation, the time step (0.016549141480537623 fs) was larger than the timescale associated with the auxiliary self-decay terms (0.010052345414743789 fs). A smaller time step may be necessary to correctly resolve dynamics.
+  warnings.warn(f"At some point during propagation, the time step ({tau} fs)"
+Traceback (most recent call last):
+  File "/lustrefs0/sc/sc1/Dibyendu/Jayarshi/Project-Pilot20/HOPS_worker.py", line 852, in main
+    report = converge(path, request['physical'], request['t_end'],
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/lustrefs0/sc/sc1/Dibyendu/Jayarshi/Project-Pilot20/HOPS_worker.py", line 623, in converge
+    raise RuntimeError('K versus K+2 did not converge within hierarchy_limit')
+RuntimeError: K versus K+2 did not converge within hierarchy_limit

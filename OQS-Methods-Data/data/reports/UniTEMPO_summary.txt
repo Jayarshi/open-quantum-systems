@@ -1,0 +1,23 @@
+RAM: total=64320 MiB; occupied=35040 MiB; available=29280 MiB; safety_reserve=4096 MiB; TEMPO_usable=25184 MiB; worker_ceiling=24992 MiB
+ID   STATUS             TRIES   RESULT / REASON
+61   converged            2   trajectories/61.npz
+62   converged            2   trajectories/62.npz
+63   memory_issue         6   memory_issue_after_retry_budget_exhausted
+64   memory_issue         5   memory_issue_after_retry_budget_exhausted
+65   memory_issue        16   memory_issue_after_retry_budget_exhausted
+66   memory_issue        15   memory_issue_after_retry_budget_exhausted
+67   memory_issue        16   memory_issue_after_retry_budget_exhausted
+68   converged            3   trajectories/68.npz
+69   memory_issue        16   memory_issue_after_retry_budget_exhausted
+70   converged            3   trajectories/70.npz
+71   converged            3   trajectories/71.npz
+72   converged            3   trajectories/72.npz
+73   memory_issue         6   memory_issue_after_retry_budget_exhausted
+74   memory_issue        19   memory_issue_after_precision_guardrail
+75   converged            2   trajectories/75.npz
+76   memory_issue         4   memory_issue_after_retry_budget_exhausted
+77   converged            2   trajectories/77.npz
+78   converged            3   trajectories/78.npz
+79   memory_issue         4   memory_issue_after_retry_budget_exhausted
+80   memory_issue         3   memory_issue_after_retry_budget_exhausted
+Converged: 9/20; Memory_issue: 11/20; Pending: 0/20

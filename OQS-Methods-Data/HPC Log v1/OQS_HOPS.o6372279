@@ -1,0 +1,34 @@
+/cray_home/sc1/anaconda3/envs/hops/lib/python3.12/site-packages/qutip/__init__.py:24: UserWarning: matplotlib not found: Graphics will not work.
+  warnings.warn("matplotlib not found: Graphics will not work.")
+HOPS Python dependencies OK
+Preparing 20 samples in parallel through stage 6
+sample 81 preparation PID 34398
+sample 82 preparation PID 34399
+sample 83 preparation PID 34400
+sample 84 preparation PID 34401
+sample 85 preparation PID 34402
+sample 86 preparation PID 34403
+sample 87 preparation PID 34404
+sample 88 preparation PID 34405
+sample 89 preparation PID 34406
+sample 90 preparation PID 34407
+sample 91 preparation PID 34408
+sample 92 preparation PID 34409
+sample 93 preparation PID 34410
+sample 94 preparation PID 34411
+sample 95 preparation PID 34412
+sample 96 preparation PID 34413
+sample 97 preparation PID 34414
+sample 98 preparation PID 34415
+sample 99 preparation PID 34416
+sample 100 preparation PID 34417
+sample 85 failed during stages 1-6; see 85.err
+sample 86 failed during stages 1-6; see 86.err
+sample 87 failed during stages 1-6; see 87.err
+sample 90 failed during stages 1-6; see 90.err
+sample 91 failed during stages 1-6; see 91.err
+sample 93 failed during stages 1-6; see 93.err
+sample 94 failed during stages 1-6; see 94.err
+sample 98 failed during stages 1-6; see 98.err
+sample 99 failed during stages 1-6; see 99.err
+Stage 7 was not started because at least one sample was not prepared.

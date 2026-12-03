@@ -346,7 +346,7 @@ def terminate_tree(process):
         process.wait()
 
 
-def supervise(command, folder, budget_mib, deadline, poll):
+def supervise(command, folder, hard_limit_mib, deadline, poll):
     """Bound a solver's RSS/time; preserve structured errors even if exit hangs."""
     stopped = []
     def stop(signum, frame):
@@ -371,8 +371,10 @@ def supervise(command, folder, budget_mib, deadline, poll):
                 if result is not None and now-published_at >= 1:
                     # Exception-reporting progress threads must not burn hours.
                     break
-                if rss > budget_mib:
-                    result = {'outcome': 'memory', 'reason': 'measured_rss_exceeded_reservation'}
+                if rss > hard_limit_mib:
+                    result = {'outcome': 'memory',
+                              'reason': 'measured_rss_exceeded_hard_limit',
+                              'hard_limit_mib': hard_limit_mib}
                     break
                 if now-started >= deadline:
                     result = {'outcome': 'timeout', 'reason': 'trial_deadline'}
@@ -453,8 +455,14 @@ def run_one(args, cfg):
         write_json(state_path(root, args.sample_id), state)
         public_report(root, state, cfg)
         write_summary(root)
+        # requested_mib is the scheduler reservation, not a byte-exact kill
+        # threshold. The separately reserved per-worker headroom absorbs RSS
+        # polling jitter and normal allocator growth without risking node RAM.
+        hard_limit_mib = min(
+            args.ceiling, request['budget_mib'] + cfg['worker_overhead_mib'])
         result = supervise([sys.executable, str(HERE/'PT_TEMPO_worker.py'), str(folder/'request.json')],
-                           folder, request['budget_mib'], deadline, cfg['memory_poll_seconds'])
+                           folder, hard_limit_mib, deadline,
+                           cfg['memory_poll_seconds'])
         worker_error = (folder/'stderr.log').read_text(errors='replace')
         if worker_error:
             with (root.parent/'logs'/f'{args.sample_id}.err').open('a') as stream:

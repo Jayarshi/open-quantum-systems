@@ -1,0 +1,13 @@
+{
+  "generalized_offdiagonal_coupling": true,
+  "hierarchy_boundary_hit": true,
+  "max_active_auxiliaries": 3003,
+  "max_active_state_fraction": 1.0,
+  "max_active_states": 25,
+  "max_occupied_hierarchy_depth": 8,
+  "mean_active_auxiliaries": 2981.433208489388,
+  "mean_active_state_fraction": 0.9822721598002496,
+  "mean_active_states": 24.55680399500624,
+  "mesohops_version": "1.7.0",
+  "worker_peak_rss_mib": 372.734375
+}

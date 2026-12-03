@@ -1,0 +1,10 @@
+/cray_home/sc1/anaconda3/envs/hops/lib/python3.12/site-packages/qutip/__init__.py:24: UserWarning: matplotlib not found: Graphics will not work.
+  warnings.warn("matplotlib not found: Graphics will not work.")
+HOPS Python dependencies OK
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "/lustrefs0/sc/sc1/Dibyendu/Jayarshi/Project-Pilot20_v2/HOPS_controller.py", line 69, in rows_from_csv
+    raise ValueError('samples need unique, positive HOPS sample_id values')
+ValueError: samples need unique, positive HOPS sample_id values
+No HOPS samples found in /lustrefs0/sc/sc1/Dibyendu/Jayarshi/Project-Pilot20_v2/oqs_parameter_dataset.csv
+HOPS runner: samples need unique, positive HOPS sample_id values

@@ -1,0 +1,24 @@
+stage 1/7: fitting bath C(t)
+bath Nr=2: fit_L2=5.385e-02, fit_max=1.243e-01, validation_L2=5.542e-02, validation_max=1.243e-01
+bath Nr=4: fit_L2=1.154e-03, fit_max=2.471e-03, validation_L2=1.090e-03, validation_max=2.471e-03
+stage 2/7: one fixed-noise adaptive benchmark
+probe benchmark_K8: seed 1/1 complete
+probe benchmark_fallback_K8: seed 1/1 complete
+adaptive fallback validation: {'attempted': True, 'accepted': True, 'reason': 'system-state basis saturation', 'proposed_delta_a': 0.001, 'proposed_delta_s': 0.0, 'comparison': {'comparison_metric': 'density_elements', 'metric_observed': 3.545864925651234e-07, 'max_density_element_difference': 3.545864925651234e-07, 'max_trace_distance': 6.383297755792166e-07, 'paired_2se_bound': 0.0, 'upper_diagnostic': 3.545864925651234e-07, 'tolerance': 0.005, 'pilot_trajectories': 1, 'passed': True}, 'diagnostics': {'trajectories': 1, 'max_active_states': 20, 'mean_active_states': 20.0, 'max_active_state_fraction': 1.0, 'mean_active_state_fraction': 1.0, 'max_active_auxiliaries': 495, 'mean_active_auxiliaries': 479.74257425742576, 'max_occupied_hierarchy_depth': 8, 'hierarchy_boundary_hit': True, 'max_worker_peak_rss_mib': 263.2109375, 'mesohops_version': '1.7.0', 'generalized_offdiagonal_coupling': True}}
+adaptive benchmark K=8: {'trajectories': 1, 'max_active_states': 20, 'mean_active_states': 19.18811881188119, 'max_active_state_fraction': 1.0, 'mean_active_state_fraction': 0.9594059405940595, 'max_active_auxiliaries': 495, 'mean_active_auxiliaries': 479.74257425742576, 'max_occupied_hierarchy_depth': 8, 'hierarchy_boundary_hit': True, 'max_worker_peak_rss_mib': 257.23046875, 'mesohops_version': '1.7.0', 'generalized_offdiagonal_coupling': True}
+stages 3-4/7: active-basis diagnostics and paired K validation
+probe hierarchy_K8: seed 1/1 complete
+probe hierarchy_K10: seed 1/1 complete
+paired hierarchy_K8 vs hierarchy_K10, N=1: {'comparison_metric': 'density_elements', 'metric_observed': 0.15790298223093957, 'max_density_element_difference': 0.15790298223093957, 'max_trace_distance': 0.65780523931014, 'paired_2se_bound': 0.0, 'upper_diagnostic': 0.15790298223093957, 'tolerance': 0.03, 'pilot_trajectories': 1, 'passed': False}
+paired hierarchy_K8 vs hierarchy_K10: screened after N=1
+probe hierarchy_K12: seed 1/1 complete
+paired hierarchy_K10 vs hierarchy_K12, N=1: {'comparison_metric': 'density_elements', 'metric_observed': 0.042164090528443554, 'max_density_element_difference': 0.042164090528443554, 'max_trace_distance': 0.1525437919641101, 'paired_2se_bound': 0.0, 'upper_diagnostic': 0.042164090528443554, 'tolerance': 0.03, 'pilot_trajectories': 1, 'passed': False}
+probe hierarchy_K14: seed 1/1 complete
+paired hierarchy_K12 vs hierarchy_K14, N=1: {'comparison_metric': 'density_elements', 'metric_observed': 0.013512385678827898, 'max_density_element_difference': 0.013512385678827898, 'max_trace_distance': 0.04374143036865391, 'paired_2se_bound': 0.0, 'upper_diagnostic': 0.013512385678827898, 'tolerance': 0.03, 'pilot_trajectories': 1, 'passed': True}
+probe static_K12: seed 1/1 complete
+adaptive/static saturation validation: {'comparison_metric': 'density_elements', 'metric_observed': 1.6906824478868844e-07, 'max_density_element_difference': 1.6906824478868844e-07, 'max_trace_distance': 3.055356508698943e-07, 'paired_2se_bound': 0.0, 'upper_diagnostic': 1.6906824478868844e-07, 'tolerance': 0.03, 'pilot_trajectories': 1, 'passed': True}
+stage 5/7: integration-step and noise-step pilots
+probe dt_0_fine: seed 1/1 complete
+paired static_K12 vs dt_0_fine, N=1: {'comparison_metric': 'density_elements', 'metric_observed': 5.136181930875949e-07, 'max_density_element_difference': 5.136181930875949e-07, 'max_trace_distance': 1.5775882083541628e-06, 'paired_2se_bound': 0.0, 'upper_diagnostic': 5.136181930875949e-07, 'tolerance': 0.02, 'pilot_trajectories': 1, 'passed': True}
+noise-grid validation: {'noise_tau': 0.0012454864010491926, 'rk4_midpoint_ratio': 2.0, 'rk4_midpoint_aligned': True, 'fastest_bath_dimensionless_step': 0.03891105745008809, 'resolution_limit': 0.05, 'covariance_tolerance': 0.005, 'covariance': {'noise_points': 1353, 'clipped_eigenvalues': 2636, 'covariance_relative_max': 0.0031816159292602344, 'covariance_relative_l2': 0.000791322961609006, 'correlation_tail_relative': 0.005813007211808199}, 'passed': True}
+stage 6/7: froze numerical parameters {'hierarchy_depth': 12, 'dt': 0.0049819456041967705, 'noise_tau': 0.0012454864010491926, 'noise_tlen': 1.6838976142185085, 'delta_a': None, 'delta_s': 0.0, 'adaptive_update_step': 5, 'adaptive_f_discard': 0.2, 'worker_policy': 'all_available_cores_subject_to_memory'}

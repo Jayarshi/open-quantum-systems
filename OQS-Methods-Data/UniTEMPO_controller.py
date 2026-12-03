@@ -23,6 +23,8 @@ from UniTEMPO_storage import fingerprint, read_json, write_json, write_npz, utc_
 import UniTEMPO_search as search
 
 HERE = Path(__file__).resolve().parent
+TERMINAL_STATUSES = {
+    'validated', 'memory_limited', 'method_limited', 'convergence_limited'}
 POLICY_KEYS = {'epsrel_floor', 'max_steps', 'max_trials_per_sample', 'max_sample_seconds',
                'max_trial_seconds', 'max_retries_per_sample', 'retry_policy_version',
                'system_reserve_mib', 'worker_overhead_mib',
@@ -179,7 +181,10 @@ def public_report(root, state, cfg):
     from UniTEMPO_core import parameters
     status = state['status']
     label = {'validated': 'converged', 'memory_limited': 'memory_issue',
-             'budget_limited': 'memory_issue', 'needs_review': 'memory_issue'}.get(status, status)
+             'method_limited': 'method_limit',
+             'convergence_limited': 'convergence_limit',
+             'budget_limited': 'budget_issue',
+             'needs_review': 'needs_review'}.get(status, status)
     chosen = state['anchor']['theta'] if status == 'validated' else state['candidate']
     p = parameters(chosen, state['t_end'] if status == 'validated' else state['trial_t_end'])
     comparison = next((c for c in reversed(state['comparison_history']) if 'error' in c), None)
@@ -275,6 +280,30 @@ def settle(root, state, cfg, ceiling):
     publish(root, state, cfg)
 
 
+def classify_saved_uniform_cutoff(root, state):
+    """Upgrade legacy generic Julia failures from their retained stderr."""
+    if state.get('status') == 'validated':
+        return
+    for trial in reversed(state.get('history', [])):
+        if (trial.get('outcome') != 'numerical_error'
+                or trial.get('reason') not in {
+                    'JuliaProcessError', 'uniform_memory_cutoff_not_found'}):
+            continue
+        stderr = (root / 'trials' / str(state['sample_id'])
+                  / f"{int(trial['number']):05d}" / 'stderr.log')
+        if (trial.get('reason') == 'uniform_memory_cutoff_not_found'
+                or (stderr.exists() and
+                    'Could not find a memory cutoff within the maximum limit'
+                    in stderr.read_text(errors='replace'))):
+            trial['reason'] = 'uniform_memory_cutoff_not_found'
+            trial['message'] = (
+                'UniformTEMPO auto_nc could not find a bath-memory cutoff '
+                'within n_c=100000')
+            state.update(status='method_limited',
+                         reason='uniform_memory_cutoff_not_found')
+            return
+
+
 def prepare(args, cfg):
     from UniTEMPO_core import physical_parameters, end_time, parameters, guessed_parameters
     with args.samples.open(newline='') as stream:
@@ -323,6 +352,7 @@ def prepare(args, cfg):
                 if state['contract'] != signature:
                     raise ValueError(f'Incompatible state for {sample_id}')
                 recover(args.data_root, state, cfg, args.ceiling)
+                classify_saved_uniform_cutoff(args.data_root, state)
             else:
                 p = physical_parameters(row, cfg['omega0'])
                 tend = end_time(p, cfg)
@@ -459,6 +489,12 @@ def run_one(args, cfg):
         result = supervise([sys.executable, str(HERE/'UniTEMPO_worker.py'), str(folder/'request.json')],
                            folder, request['budget_mib'], deadline, cfg['memory_poll_seconds'])
         worker_error = (folder/'stderr.log').read_text(errors='replace')
+        if ('Could not find a memory cutoff within the maximum limit' in worker_error
+                and result.get('outcome') == 'numerical_error'):
+            result['reason'] = 'uniform_memory_cutoff_not_found'
+            result['message'] = (
+                'UniformTEMPO auto_nc could not find a bath-memory cutoff '
+                'within n_c=100000')
         if worker_error:
             with (root.parent/'logs'/f'{args.sample_id}.err').open('a') as stream:
                 stream.write(f'trial {number}:\n{worker_error}\n')
@@ -499,7 +535,7 @@ def serial_candidates(root):
     """Return serial candidates, or None until the parallel sweep is complete."""
     states = all_states(root)
     if (not states or
-            any(s['status'] not in {'validated', 'memory_limited'} for s in states) or
+            any(s['status'] not in TERMINAL_STATUSES for s in states) or
             any(not s.get('history') for s in states)):
         return None
     return [(s['sample_id'], serial_retry_reason(s))
@@ -550,7 +586,10 @@ def write_summary(root):
         counts = Counter(s['status'] for s in states)
         converged = counts['validated']
         memory = counts['memory_limited']
-        pending = len(states)-converged-memory
+        method_limited = counts['method_limited']
+        convergence_limited = counts['convergence_limited']
+        pending = (len(states)-converged-memory-method_limited
+                   - convergence_limited)
         resource_path = root/'resource_status.json'
         resource = read_json(resource_path) if resource_path.exists() else None
         lines = []
@@ -561,7 +600,10 @@ def write_summary(root):
                          'worker_ceiling={ceiling_mib} MiB'.format(**resource))
         lines.append('ID   STATUS             TRIES   RESULT / REASON')
         labels = {'validated': 'converged', 'memory_limited': 'memory_issue',
-                  'budget_limited': 'memory_issue', 'needs_review': 'memory_issue'}
+                  'method_limited': 'method_limit',
+                  'convergence_limited': 'convergence_limit',
+                  'budget_limited': 'budget_issue',
+                  'needs_review': 'needs_review'}
         for state in states:
             label = labels.get(state['status'], state['status'])
             result = (f"trajectories/{state['sample_id']}.npz"
@@ -573,7 +615,10 @@ def write_summary(root):
                            f"(requested {needed}, session ceiling {resource['ceiling_mib']})")
             lines.append(f"{state['sample_id']:>2}   {label:<18} {len(state['history']):>3}   {result}")
         lines.append(f"Converged: {converged}/{len(states)}; "
-                     f"Memory_issue: {memory}/{len(states)}; Pending: {pending}/{len(states)}")
+                     f"Memory_issue: {memory}/{len(states)}; "
+                     f"Method_limit: {method_limited}/{len(states)}; "
+                     f"Convergence_limit: {convergence_limited}/{len(states)}; "
+                     f"Pending: {pending}/{len(states)}")
         output = '\n'.join(lines)+'\n'
         target = root.parent/'reports'/'UniTEMPO_summary.txt'
         temporary = target.with_name(f'.summary.{os.getpid()}.tmp')
@@ -614,7 +659,7 @@ def summary(root, samples, cfg):
         return 1
     states, output = write_summary(root)
     print(output, end='')
-    return 0 if states and all(s['status'] in {'validated', 'memory_limited'} for s in states) else 2
+    return 0 if states and all(s['status'] in TERMINAL_STATUSES for s in states) else 2
 
 
 def main():

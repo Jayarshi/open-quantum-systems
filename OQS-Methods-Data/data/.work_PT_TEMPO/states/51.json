@@ -1,0 +1,110 @@
+{
+  "anchor": null,
+  "calibrated": {},
+  "candidate": {
+    "epsrel": 9.042e-05,
+    "memory_steps": 18,
+    "n_steps": 321
+  },
+  "checks": {},
+  "comparison_history": [],
+  "contract": "8c5539e05152eaf595a6fd8fc23e267aa536d8ff122e6596e6c2cef399da8dd8",
+  "deadline_retries": 0,
+  "guess": {
+    "aligned": {
+      "dt": 0.2428688678678963,
+      "epsrel": 9.042e-05,
+      "memory_steps": 18,
+      "n_steps": 321,
+      "tcut": 4.371639621622133
+    },
+    "correlation_evaluator": "oqupy_finite_temperature",
+    "dkmax": 17,
+    "dt": 0.2436,
+    "epsrel": 9.042e-05,
+    "method": "oqupy.guess_tempo_parameters",
+    "tolerance": 0.01
+  },
+  "guess_results": [],
+  "history": [
+    {
+      "affinity": [
+        2
+      ],
+      "budget_mib": 2048,
+      "candidate_path": "trials/51/00001/candidate.npz",
+      "computational_parameters": {
+        "dt": 0.2428688678678963,
+        "epsrel": 9.042e-05,
+        "memory_steps": 18,
+        "n_steps": 321,
+        "tcut": 4.371639621622133
+      },
+      "contract": "8c5539e05152eaf595a6fd8fc23e267aa536d8ff122e6596e6c2cef399da8dd8",
+      "deadline_seconds": 172800,
+      "finished": "2026-12-02T14:40:10Z",
+      "hostname": "SNB-XC50-login2",
+      "number": 1,
+      "outcome": "memory",
+      "peak_rss_mib": 2062.34765625,
+      "peak_virtual_mib": 2763.046875,
+      "phase": "guess",
+      "physical": {
+        "alpha": 0.1269313499636093,
+        "d": 5,
+        "omega0": 1.0,
+        "omega_c": 1.0270277360181577,
+        "s": 1.7520173943075892,
+        "t_max": 77.96090658559471,
+        "temperature": 0.02041471168849944
+      },
+      "reason": "measured_rss_exceeded_reservation",
+      "returncode": -15,
+      "selection_reason": "guessed_parameters",
+      "t_end": 77.96090658559471,
+      "theta": {
+        "epsrel": 9.042e-05,
+        "memory_steps": 18,
+        "n_steps": 321
+      },
+      "wall_seconds": 342.4348067548126
+    }
+  ],
+  "last_scheduled": 1796222067.8754473,
+  "memory_ceiling_mib": 32767,
+  "memory_relaxations": 0,
+  "original_t_end": 77.96090658559471,
+  "phase": "guess",
+  "physical": {
+    "alpha": 0.1269313499636093,
+    "d": 5,
+    "omega0": 1.0,
+    "omega_c": 1.0270277360181577,
+    "s": 1.7520173943075892,
+    "t_max": 77.96090658559471,
+    "temperature": 0.02041471168849944
+  },
+  "reason": "larger_memory_reservation",
+  "requested_mib": 46270,
+  "retry_failure_trials": [
+    1
+  ],
+  "retry_failures": 1,
+  "retry_policy_version": 2,
+  "route": "guess",
+  "sample_id": "51",
+  "schema": 3,
+  "seed": {
+    "epsrel": 9.042e-05,
+    "memory_steps": 18,
+    "n_steps": 321
+  },
+  "seed_alternatives": 0,
+  "stage_anchor": null,
+  "status": "ready",
+  "svd_routes": 0,
+  "t_end": 77.96090658559471,
+  "trial_d": 5,
+  "trial_t_end": 77.96090658559471,
+  "wall_seconds": 342.4348067548126
+}

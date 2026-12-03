@@ -1,0 +1,45 @@
+{
+  "affinity": [
+    5
+  ],
+  "allocation_suspected": false,
+  "budget_mib": 4766,
+  "candidate_path": "trials/73/00004/candidate.npz",
+  "computational_parameters": {
+    "dt": 0.01740747908752866,
+    "epsrel": 3.52e-08,
+    "memory_steps": 328,
+    "n_steps": 328,
+    "tcut": 5.709653140709401,
+    "uniform_memory": true
+  },
+  "contract": "a24ba0146adefe034a5f3f3d531c199c6dc5b834ba65239d32ac99bee82e283d",
+  "deadline_seconds": 172800,
+  "finished": "2026-12-02T14:29:17Z",
+  "hostname": "SNB-XC50-login2",
+  "message": "UniformTEMPO.jl exited with status 1",
+  "number": 4,
+  "outcome": "numerical_error",
+  "peak_rss_mib": 871.3984375,
+  "peak_virtual_mib": 234.4375,
+  "phase": "guess",
+  "physical": {
+    "alpha": 0.21579477791966964,
+    "d": 4,
+    "omega0": 1.0,
+    "omega_c": 2.2168229269448263,
+    "s": 0.8605507819551891,
+    "t_max": 5.709653140709401,
+    "temperature": 0.27874713081453667
+  },
+  "reason": "JuliaProcessError",
+  "returncode": 1,
+  "selection_reason": "guessed_refinement_3",
+  "t_end": 5.709653140709401,
+  "theta": {
+    "epsrel": 3.52e-08,
+    "memory_steps": 328,
+    "n_steps": 328
+  },
+  "wall_seconds": 33.47746966779232
+}

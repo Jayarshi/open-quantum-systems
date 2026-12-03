@@ -1,0 +1,121 @@
+
+Testing Nr=4
+  esprit    | K=  8 | L2=1.692e-02 | Linf=6.550e-03 | successive=inf
+  espira-II | failed: FloatingPointError: The fit contains exponentially growing correlation terms.
+  espira-I  | failed: FloatingPointError: The fit contains exponentially growing correlation terms.
+  prony     | K=  8 | L2=1.692e-02 | Linf=6.550e-03 | successive=inf
+
+Testing Nr=5
+  esprit    | K= 10 | L2=1.811e-02 | Linf=6.620e-03 | successive=1.581e-02
+  espira-II | K= 10 | L2=5.200e-04 | Linf=1.676e-03 | successive=inf
+  espira-I  | K= 10 | L2=2.179e-04 | Linf=8.119e-04 | successive=inf
+  prony     | K= 10 | L2=1.822e-02 | Linf=6.625e-03 | successive=1.622e-02
+
+Testing Nr=6
+  esprit    | failed: FloatingPointError: The fit contains exponentially growing correlation terms.
+  espira-II | K= 12 | L2=3.785e-04 | Linf=1.147e-03 | successive=2.995e-04
+  espira-I  | K= 12 | L2=1.368e-04 | Linf=5.511e-04 | successive=1.335e-04
+  prony     | K= 12 | L2=1.595e-02 | Linf=7.396e-03 | successive=1.965e-02
+
+Converged correlation approximation:
+  Nr = 6
+  method = espira-I
+  final exponent count = 12
+  relative L2 error = 1.368e-04
+  maximum error = 5.511e-04
+  successive error = 1.335e-04
+10.0%. Run time:   0.04s. Est. time left: 00:00:00:00
+20.0%. Run time:   0.08s. Est. time left: 00:00:00:00
+30.0%. Run time:   0.12s. Est. time left: 00:00:00:00
+40.0%. Run time:   0.16s. Est. time left: 00:00:00:00
+50.0%. Run time:   0.20s. Est. time left: 00:00:00:00
+60.0%. Run time:   0.23s. Est. time left: 00:00:00:00
+70.0%. Run time:   0.27s. Est. time left: 00:00:00:00
+80.0%. Run time:   0.31s. Est. time left: 00:00:00:00
+90.0%. Run time:   0.34s. Est. time left: 00:00:00:00
+100.0%. Run time:   0.38s. Est. time left: 00:00:00:00
+Total run time:   0.38s
+10.0%. Run time:   0.23s. Est. time left: 00:00:00:02
+20.0%. Run time:   0.42s. Est. time left: 00:00:00:01
+30.0%. Run time:   0.62s. Est. time left: 00:00:00:01
+40.0%. Run time:   0.82s. Est. time left: 00:00:00:01
+50.0%. Run time:   1.02s. Est. time left: 00:00:00:01
+60.0%. Run time:   1.21s. Est. time left: 00:00:00:00
+70.0%. Run time:   1.41s. Est. time left: 00:00:00:00
+80.0%. Run time:   1.61s. Est. time left: 00:00:00:00
+90.0%. Run time:   1.81s. Est. time left: 00:00:00:00
+100.0%. Run time:   2.00s. Est. time left: 00:00:00:00
+Total run time:   2.00s
+HEOM max_depth 3 -> 4: max trace distance = 2.473105e-01 (not converged)
+10.0%. Run time:   0.79s. Est. time left: 00:00:00:07
+20.0%. Run time:   1.31s. Est. time left: 00:00:00:05
+30.0%. Run time:   1.68s. Est. time left: 00:00:00:03
+40.0%. Run time:   2.00s. Est. time left: 00:00:00:03
+50.0%. Run time:   2.34s. Est. time left: 00:00:00:02
+60.0%. Run time:   2.65s. Est. time left: 00:00:00:01
+70.0%. Run time:   2.97s. Est. time left: 00:00:00:01
+80.0%. Run time:   3.28s. Est. time left: 00:00:00:00
+90.0%. Run time:   3.61s. Est. time left: 00:00:00:00
+100.0%. Run time:   3.93s. Est. time left: 00:00:00:00
+Total run time:   3.93s
+HEOM max_depth 4 -> 5: max trace distance = 1.647945e-01 (not converged)
+10.0%. Run time:   3.04s. Est. time left: 00:00:00:27
+20.0%. Run time:   4.54s. Est. time left: 00:00:00:18
+30.0%. Run time:   5.75s. Est. time left: 00:00:00:13
+40.0%. Run time:   6.96s. Est. time left: 00:00:00:10
+50.0%. Run time:   7.82s. Est. time left: 00:00:00:07
+60.0%. Run time:   8.58s. Est. time left: 00:00:00:05
+70.0%. Run time:   9.35s. Est. time left: 00:00:00:04
+80.0%. Run time:  10.10s. Est. time left: 00:00:00:02
+90.0%. Run time:  10.90s. Est. time left: 00:00:00:01
+100.0%. Run time:  11.74s. Est. time left: 00:00:00:00
+Total run time:  11.74s
+HEOM max_depth 5 -> 6: max trace distance = 1.158225e-01 (not converged)
+10.0%. Run time:  11.43s. Est. time left: 00:00:01:42
+20.0%. Run time:  22.26s. Est. time left: 00:00:01:29
+30.0%. Run time:  32.89s. Est. time left: 00:00:01:16
+40.0%. Run time:  44.00s. Est. time left: 00:00:01:06
+50.0%. Run time:  55.85s. Est. time left: 00:00:00:55
+60.0%. Run time:  68.29s. Est. time left: 00:00:00:45
+70.0%. Run time:  79.98s. Est. time left: 00:00:00:34
+80.0%. Run time:  92.14s. Est. time left: 00:00:00:23
+90.0%. Run time: 104.46s. Est. time left: 00:00:00:11
+100.0%. Run time: 116.76s. Est. time left: 00:00:00:00
+Total run time: 116.77s
+HEOM max_depth 6 -> 7: max trace distance = 8.574046e-02 (not converged)
+10.0%. Run time:  40.86s. Est. time left: 00:00:06:07
+20.0%. Run time:  76.24s. Est. time left: 00:00:05:04
+30.0%. Run time: 111.07s. Est. time left: 00:00:04:19
+40.0%. Run time: 145.74s. Est. time left: 00:00:03:38
+50.0%. Run time: 180.23s. Est. time left: 00:00:03:00
+60.0%. Run time: 215.00s. Est. time left: 00:00:02:23
+70.0%. Run time: 249.26s. Est. time left: 00:00:01:46
+80.0%. Run time: 284.08s. Est. time left: 00:00:01:11
+90.0%. Run time: 318.90s. Est. time left: 00:00:00:35
+100.0%. Run time: 353.85s. Est. time left: 00:00:00:00
+Total run time: 353.86s
+HEOM max_depth 7 -> 8: max trace distance = 6.165591e-02 (not converged)
+10.0%. Run time:  83.48s. Est. time left: 00:00:12:31
+20.0%. Run time: 143.49s. Est. time left: 00:00:09:33
+30.0%. Run time: 211.34s. Est. time left: 00:00:08:13
+40.0%. Run time: 282.12s. Est. time left: 00:00:07:03
+50.0%. Run time: 353.12s. Est. time left: 00:00:05:53
+60.0%. Run time: 423.82s. Est. time left: 00:00:04:42
+70.0%. Run time: 494.71s. Est. time left: 00:00:03:32
+80.0%. Run time: 565.61s. Est. time left: 00:00:02:21
+90.0%. Run time: 636.86s. Est. time left: 00:00:01:10
+100.0%. Run time: 708.12s. Est. time left: 00:00:00:00
+Total run time: 708.13s
+HEOM max_depth 8 -> 9: max trace distance = 4.305332e-02 (not converged)
+10.0%. Run time: 198.44s. Est. time left: 00:00:29:45
+20.0%. Run time: 410.33s. Est. time left: 00:00:27:21
+30.0%. Run time: 629.80s. Est. time left: 00:00:24:29
+40.0%. Run time: 850.28s. Est. time left: 00:00:21:15
+50.0%. Run time: 1071.32s. Est. time left: 00:00:17:51
+60.0%. Run time: 1292.69s. Est. time left: 00:00:14:21
+70.0%. Run time: 1513.80s. Est. time left: 00:00:10:48
+80.0%. Run time: 1735.40s. Est. time left: 00:00:07:13
+90.0%. Run time: 1955.81s. Est. time left: 00:00:03:37
+100.0%. Run time: 2176.52s. Est. time left: 00:00:00:00
+Total run time: 2176.54s
+HEOM max_depth 9 -> 10: max trace distance = 2.925320e-02 (not converged)

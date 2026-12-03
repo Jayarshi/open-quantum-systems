@@ -1,0 +1,12 @@
+launcher cpu=6 grant=1024MiB active_workers=14/18
+id=73 trial=1 computed peak=2359MiB -> ready (guessed_refinement_1)
+launcher cpu=11 grant=3539MiB active_workers=14/18
+id=73 trial=2 computed peak=2925MiB -> ready (guessed_refinement_2)
+launcher cpu=8 grant=4387MiB active_workers=9/18
+id=73 trial=3 computed peak=3177MiB -> ready (guessed_refinement_3)
+launcher cpu=5 grant=4766MiB active_workers=7/18
+id=73 trial=4 numerical_error peak=871MiB -> ready (retry_after_JuliaProcessError)
+launcher cpu=0 grant=29206MiB active_workers=1/18
+id=73 trial=5 numerical_error peak=871MiB -> ready (retry_after_JuliaProcessError)
+launcher cpu=0 grant=26589MiB active_workers=1/18
+id=73 trial=6 numerical_error peak=860MiB -> memory_limited (memory_issue_after_retry_budget_exhausted)

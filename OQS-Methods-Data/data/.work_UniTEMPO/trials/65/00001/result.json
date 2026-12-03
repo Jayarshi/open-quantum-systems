@@ -1,0 +1,43 @@
+{
+  "affinity": [
+    16
+  ],
+  "budget_mib": 1771,
+  "candidate_path": "trials/65/00001/candidate.npz",
+  "computational_parameters": {
+    "dt": 0.09508954868820371,
+    "epsrel": 2.6e-05,
+    "memory_steps": 37,
+    "n_steps": 320,
+    "tcut": 3.5183133014635373,
+    "uniform_memory": true
+  },
+  "contract": "a24ba0146adefe034a5f3f3d531c199c6dc5b834ba65239d32ac99bee82e283d",
+  "deadline_seconds": 172800,
+  "finished": "2026-12-02T14:14:37Z",
+  "hostname": "SNB-XC50-login2",
+  "number": 1,
+  "outcome": "computed",
+  "peak_rss_mib": 1546.9921875,
+  "peak_virtual_mib": 234.4375,
+  "phase": "guess",
+  "physical": {
+    "alpha": 0.1937325057906246,
+    "d": 4,
+    "omega0": 1.0,
+    "omega_c": 3.7370896558984557,
+    "s": 0.8268057222050004,
+    "t_max": 30.42865558022519,
+    "temperature": 0.05230429674169571
+  },
+  "reason": "computed",
+  "returncode": 0,
+  "selection_reason": "guessed_parameters",
+  "t_end": 30.42865558022519,
+  "theta": {
+    "epsrel": 2.6e-05,
+    "memory_steps": 37,
+    "n_steps": 320
+  },
+  "wall_seconds": 129.9440845688805
+}

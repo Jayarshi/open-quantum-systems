@@ -1,0 +1,9 @@
+{
+  "total_mib": 64320,
+  "available_mib": 50558,
+  "occupied_mib": 13762,
+  "reserve_mib": 4096,
+  "usable_mib": 46462,
+  "ceiling_mib": 46270,
+  "updated": "2026-12-03T07:11:10Z"
+}

@@ -1,0 +1,16 @@
+{
+  "id": 74,
+  "status": "memory_issue",
+  "retryable": false,
+  "reason": "memory_issue_after_precision_guardrail",
+  "attempts": 19,
+  "dt": 0.00013020790849167528,
+  "tcut": 1.1020797374735396,
+  "epsrel": 1.936e-11,
+  "t_end": 10.686553673637265,
+  "initial_t_end": 10.686553673637265,
+  "distance": 0.0282136,
+  "tolerance": 0.0016666666666666668,
+  "peak_memory_mib": 1044.8,
+  "output": null
+}

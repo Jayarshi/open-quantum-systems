@@ -1,0 +1,17 @@
+{
+  "attempt": 1,
+  "hostname": "SNB-XC50-login1",
+  "pid": 24164,
+  "process_start_id": "762272433",
+  "remarks": "parameter_or_data: failed after 3485.33 seconds due to RuntimeError: Max-depth convergence was not reached through max_depth_limit=10. Last error: 2.925320e-02.",
+  "retryable": false,
+  "sample_id": 22,
+  "solver_options": {
+    "atol": 1e-08,
+    "method": "adams",
+    "nsteps": 2500,
+    "rtol": 1e-06
+  },
+  "started_at_utc": "2026-12-02T13:06:28+00:00",
+  "state": "failed"
+}

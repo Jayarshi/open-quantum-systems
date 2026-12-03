@@ -1,0 +1,66 @@
+HEOM Python dependencies OK
+CPU cap                  : 36 processes
+CPU source               : nproc --all
+PBS nodefile entries     : 1
+total visible memory     : 64320 MiB (/proc/meminfo)
+memory launch watermark  : 48240 MiB (fraction 0.75)
+memory resume watermark  : 45024 MiB (fraction 0.70)
+emergency memory ceiling : 56280 MiB (fraction 0.875000)
+maximum retry ceiling    : 63033 MiB (fraction 0.98)
+system memory reserve    : 8040 MiB
+per-worker headroom      : 1024 MiB
+launch interval          : 5 seconds
+memory kill grace        : 10 seconds
+solver maximum depth     : 10
+maximum attempts         : 6
+selected HEOM samples    : 20
+completed trajectories   : 0
+permanently skipped      : 0
+active elsewhere         : 0
+resource-failure queue   : 0
+review queue             : 0
+retry queue              : 0
+pending queue            : 20
+run queue                : 20
+Started sample_id=21 pid=6464
+Failed sample_id=21 pid=6464 exit_code=1
+Started sample_id=22 pid=6479
+Failed sample_id=22 pid=6479 exit_code=1
+Started sample_id=23 pid=6493
+Failed sample_id=23 pid=6493 exit_code=1
+Started sample_id=24 pid=6503
+Failed sample_id=24 pid=6503 exit_code=1
+Started sample_id=25 pid=6514
+Failed sample_id=25 pid=6514 exit_code=1
+Started sample_id=26 pid=6526
+Failed sample_id=26 pid=6526 exit_code=1
+Started sample_id=27 pid=6538
+Failed sample_id=27 pid=6538 exit_code=1
+Started sample_id=28 pid=6549
+Failed sample_id=28 pid=6549 exit_code=1
+Started sample_id=29 pid=6560
+Failed sample_id=29 pid=6560 exit_code=1
+Started sample_id=30 pid=6570
+Failed sample_id=30 pid=6570 exit_code=1
+Started sample_id=31 pid=6581
+Failed sample_id=31 pid=6581 exit_code=1
+Started sample_id=32 pid=6591
+Failed sample_id=32 pid=6591 exit_code=1
+Started sample_id=33 pid=6604
+Failed sample_id=33 pid=6604 exit_code=1
+Started sample_id=34 pid=6614
+Failed sample_id=34 pid=6614 exit_code=1
+Started sample_id=35 pid=6625
+Failed sample_id=35 pid=6625 exit_code=1
+Started sample_id=36 pid=6635
+Failed sample_id=36 pid=6635 exit_code=1
+Started sample_id=37 pid=6646
+Failed sample_id=37 pid=6646 exit_code=1
+Started sample_id=38 pid=9066
+Failed sample_id=38 pid=9066 exit_code=1
+Started sample_id=39 pid=9078
+Failed sample_id=39 pid=9078 exit_code=1
+Started sample_id=40 pid=9089
+Failed sample_id=40 pid=9089 exit_code=1
+Master reports: /lustrefs0/sc/sc1/Dibyendu/Jayarshi/Project-Pilot20_v2/data/reports/MASTER_REPORT.txt and /lustrefs0/sc/sc1/Dibyendu/Jayarshi/Project-Pilot20_v2/data/reports/MASTER_REPORT.json
+Master reports: /lustrefs0/sc/sc1/Dibyendu/Jayarshi/Project-Pilot20_v2/data/reports/MASTER_REPORT.txt and MASTER_REPORT.json

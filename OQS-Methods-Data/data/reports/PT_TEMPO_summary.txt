@@ -1,0 +1,23 @@
+RAM: total=64320 MiB; occupied=13765 MiB; available=50555 MiB; safety_reserve=4096 MiB; TEMPO_usable=46459 MiB; worker_ceiling=46267 MiB
+ID   STATUS             TRIES   RESULT / REASON
+41   ready                1   cheaper_parameters_after_memory; next grant 46267 MiB (requested 46270, session ceiling 46267)
+42   ready                1   cheaper_parameters_after_memory; next grant 46267 MiB (requested 46270, session ceiling 46267)
+43   ready                1   cheaper_parameters_after_memory; next grant 46267 MiB (requested 46270, session ceiling 46267)
+44   memory_issue         4   memory_issue_after_retry_budget_exhausted
+45   ready                1   larger_memory_reservation; next grant 46267 MiB (requested 46270, session ceiling 46267)
+46   ready                1   larger_memory_reservation; next grant 46267 MiB (requested 46267, session ceiling 46267)
+47   ready                1   cheaper_parameters_after_memory; next grant 46267 MiB (requested 46270, session ceiling 46267)
+48   ready                1   cheaper_parameters_after_memory; next grant 46267 MiB (requested 46270, session ceiling 46267)
+49   running              3   larger_memory_reservation
+50   ready                1   cheaper_parameters_after_memory; next grant 46267 MiB (requested 46270, session ceiling 46267)
+51   ready                1   larger_memory_reservation; next grant 46267 MiB (requested 46270, session ceiling 46267)
+52   ready                3   larger_memory_reservation; next grant 46267 MiB (requested 46267, session ceiling 46267)
+53   ready                1   cheaper_parameters_after_memory; next grant 46267 MiB (requested 46270, session ceiling 46267)
+54   ready                1   cheaper_parameters_after_memory; next grant 46267 MiB (requested 46270, session ceiling 46267)
+55   ready                1   cheaper_parameters_after_memory; next grant 46267 MiB (requested 46270, session ceiling 46267)
+56   ready                1   cheaper_parameters_after_memory; next grant 46267 MiB (requested 46270, session ceiling 46267)
+57   ready                1   cheaper_parameters_after_memory; next grant 46267 MiB (requested 46270, session ceiling 46267)
+58   ready                1   cheaper_parameters_after_memory; next grant 46267 MiB (requested 46270, session ceiling 46267)
+59   ready                1   cheaper_parameters_after_memory; next grant 46267 MiB (requested 46270, session ceiling 46267)
+60   ready                1   cheaper_parameters_after_memory; next grant 46267 MiB (requested 46270, session ceiling 46267)
+Converged: 0/20; Memory_issue: 1/20; Pending: 19/20

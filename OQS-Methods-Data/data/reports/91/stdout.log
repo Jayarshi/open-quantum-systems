@@ -1,0 +1,18 @@
+stage 1/7: fitting bath C(t)
+bath Nr=2: fit_L2=8.243e-02, fit_max=2.015e-01, validation_L2=7.887e-02, validation_max=2.015e-01
+bath Nr=4: fit_L2=5.174e-03, fit_max=2.208e-02, validation_L2=4.308e-03, validation_max=2.208e-02
+bath Nr=6: fit_L2=7.934e-05, fit_max=3.331e-04, validation_L2=6.988e-05, validation_max=3.331e-04
+stage 2/7: one fixed-noise adaptive benchmark
+probe benchmark_K8: seed 1/1 complete
+adaptive benchmark K=8: {'trajectories': 1, 'max_active_states': 25, 'mean_active_states': 18.91089108910891, 'max_active_state_fraction': 1.0, 'mean_active_state_fraction': 0.7564356435643564, 'max_active_auxiliaries': 2961, 'mean_active_auxiliaries': 2602.3465346534654, 'max_occupied_hierarchy_depth': 8, 'hierarchy_boundary_hit': True, 'max_worker_peak_rss_mib': 366.671875, 'mesohops_version': '1.7.0', 'generalized_offdiagonal_coupling': True}
+stages 3-4/7: active-basis diagnostics and paired K validation
+probe hierarchy_K8: seed 1/1 complete
+probe hierarchy_K10: seed 1/1 complete
+paired hierarchy_K8 vs hierarchy_K10, N=1: {'comparison_metric': 'density_elements', 'metric_observed': 0.25859005184969697, 'max_density_element_difference': 0.25859005184969697, 'max_trace_distance': 0.9876981400312288, 'paired_2se_bound': 0.0, 'upper_diagnostic': 0.25859005184969697, 'tolerance': 0.03, 'pilot_trajectories': 1, 'passed': False}
+paired hierarchy_K8 vs hierarchy_K10: screened after N=1
+probe hierarchy_K12: seed 1/1 complete
+paired hierarchy_K10 vs hierarchy_K12, N=1: {'comparison_metric': 'density_elements', 'metric_observed': 0.1916097256717866, 'max_density_element_difference': 0.1916097256717866, 'max_trace_distance': 0.9788820221999881, 'paired_2se_bound': 0.0, 'upper_diagnostic': 0.1916097256717866, 'tolerance': 0.03, 'pilot_trajectories': 1, 'passed': False}
+paired hierarchy_K10 vs hierarchy_K12: screened after N=1
+probe hierarchy_K14: seed 1/1 complete
+paired hierarchy_K12 vs hierarchy_K14, N=1: {'comparison_metric': 'density_elements', 'metric_observed': 0.15986737522191613, 'max_density_element_difference': 0.15986737522191613, 'max_trace_distance': 0.7468107441697588, 'paired_2se_bound': 0.0, 'upper_diagnostic': 0.15986737522191613, 'tolerance': 0.03, 'pilot_trajectories': 1, 'passed': False}
+paired hierarchy_K12 vs hierarchy_K14: screened after N=1

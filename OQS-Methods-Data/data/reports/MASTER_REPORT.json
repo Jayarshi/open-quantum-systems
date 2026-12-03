@@ -1,0 +1,82 @@
+{
+  "active": [],
+  "active_samples": 0,
+  "completed": [
+    {
+      "sample_id": 21
+    },
+    {
+      "sample_id": 23
+    },
+    {
+      "sample_id": 24
+    },
+    {
+      "sample_id": 25
+    },
+    {
+      "sample_id": 26
+    },
+    {
+      "sample_id": 27
+    },
+    {
+      "sample_id": 28
+    },
+    {
+      "sample_id": 29
+    },
+    {
+      "sample_id": 30
+    },
+    {
+      "sample_id": 31
+    },
+    {
+      "sample_id": 32
+    },
+    {
+      "sample_id": 33
+    },
+    {
+      "sample_id": 34
+    },
+    {
+      "sample_id": 35
+    },
+    {
+      "sample_id": 36
+    },
+    {
+      "sample_id": 37
+    },
+    {
+      "sample_id": 38
+    },
+    {
+      "sample_id": 39
+    },
+    {
+      "sample_id": 40
+    }
+  ],
+  "completed_samples": 19,
+  "for_review": [],
+  "for_review_samples": 0,
+  "generated_at_utc": "2026-12-02T19:07:39+00:00",
+  "not_tried": [],
+  "not_tried_samples": 0,
+  "retry_pending": [],
+  "retry_pending_samples": 0,
+  "sample_failure": [
+    {
+      "attempt": 1,
+      "details": "parameter_or_data: failed after 3485.33 seconds due to RuntimeError: Max-depth convergence was not reached through max_depth_limit=10. Last error: 2.925320e-02.",
+      "reason": "parameter_or_data",
+      "sample_id": 22
+    }
+  ],
+  "sample_failures": 1,
+  "total_samples": 20,
+  "tried_samples": 20
+}

@@ -1,0 +1,17 @@
+{
+  "attempt": 1,
+  "hostname": "SNB-XC50-login1",
+  "pid": 26775,
+  "process_start_id": "762277957",
+  "remarks": "elapsed time 17.02 seconds",
+  "retryable": false,
+  "sample_id": 33,
+  "solver_options": {
+    "atol": 1e-08,
+    "method": "adams",
+    "nsteps": 2500,
+    "rtol": 1e-06
+  },
+  "started_at_utc": "2026-12-02T13:07:24+00:00",
+  "state": "success"
+}

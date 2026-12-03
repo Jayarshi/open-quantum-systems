@@ -14,7 +14,7 @@ ML-Project-Final_Code/
 ├── run_GKSL.sh, run_HEOM.sh, run_PT_TEMPO.sh,
 │   run_UniTEMPO.sh, run_HOPS.sh
 └── submit_GKSL.pbs, submit_HEOM.pbs,
-    submit_UniTEMPO.pbs, submit_HOPS.pbs
+    submit_PT_TEMPO.pbs, submit_UniTEMPO.pbs, submit_HOPS.pbs
 ```
 
 Submit from this directory, for example `qsub submit_GKSL.pbs`. All five PBS jobs have distinct names. The two TEMPO controllers keep private intermediate work under `data/.work_PT_TEMPO` and `data/.work_UniTEMPO`. Published results and reports use the shared tree.
@@ -23,6 +23,6 @@ The Python submit scripts activate the existing `oqs` or `hops` Conda environmen
 
 Published trajectory NPZ files contain `id`, `method`, `times`, `rho`, `physical_parameters`, `convergence_parameters`, and `runtime`. Parameter values are JSON strings readable with `np.load(..., allow_pickle=False)` and `json.loads(...)`. `physical_parameters` contains `alpha`, `d`, `omega0`, `omega_c`, `T`, `s`, and `t_max`. GKSL confidence is in its convergence parameters.
 
-The source CSV has `analysis_end`, rather than a column named `t_end` or `t_max`. This copy adds `t_max = analysis_end` for direct lookup. The source generator describes `analysis_end` as a workload ranking horizon, so review these values before production if an equilibration horizon is required. All methods use the table value directly.
+The source generator and this CSV use the canonical `t_max` column. All five methods load that table value directly into `physical_parameters`; no method recalculates the simulation horizon during execution.
 
 The code interprets `d` as Hilbert space dimension, with levels `0` through `d-1`. The shared model has `H_S = omega0 a†a`, coupling `a+a†`, ground-state initial condition, and spectral density `J(ω) = alpha ω^s omega_c^(1-s) exp(-ω/omega_c)`. GKSL's extra factor of two was corrected. Correlation implementations use the `⟨B(t)B(0)⟩` convention, with `-i sin(ωt)`.

@@ -10,7 +10,7 @@
   "max_steps": 81920,
   "max_trial_seconds": 172800,
   "max_retries_per_sample": 3,
-  "retry_policy_version": 2,
+  "retry_policy_version": 3,
   "max_trials_per_sample": 200,
   "memory_poll_seconds": 0.2,
   "system_reserve_mib": 4096,

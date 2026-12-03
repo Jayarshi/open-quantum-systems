@@ -1,0 +1,6 @@
+launcher cpu=9 grant=1771MiB active_workers=10/18
+id=80 trial=1 numerical_error peak=864MiB -> ready (retry_after_JuliaProcessError)
+launcher cpu=0 grant=23180MiB active_workers=1/18
+id=80 trial=2 numerical_error peak=860MiB -> ready (retry_after_JuliaProcessError)
+launcher cpu=0 grant=26116MiB active_workers=1/18
+id=80 trial=3 numerical_error peak=860MiB -> memory_limited (memory_issue_after_retry_budget_exhausted)

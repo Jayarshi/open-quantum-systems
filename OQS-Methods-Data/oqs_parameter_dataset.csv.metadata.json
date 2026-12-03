@@ -1,0 +1,81 @@
+{
+  "schema_version": 2,
+  "methods": [
+    "GKSL",
+    "HEOM",
+    "PT-TEMPO",
+    "UniTEMPO",
+    "HOPS"
+  ],
+  "rows_per_method": 20,
+  "total_rows": 100,
+  "seed": 42,
+  "gksl_confidence_min_strict": 0.8,
+  "gksl_epsilon_cap": 0.9,
+  "pt_tempo_filter": "t_end/dt < 100 and tcut/dt < 40",
+  "unitempo_filter": "50% mild sub-Ohmic: 0.6 <= s < 0.95, beta <= 20, d=2-3, and t_end/dt <= 320; 40% zero-temperature exception: s >= 1, alpha <= 0.5, Memory <= 2, d=2-3; 10% finite Ohmic/super-Ohmic",
+  "hops_filter": "t_max < 500",
+  "finite_horizon_factor": 10.0,
+  "zero_temperature_horizon_factor": 10.0,
+  "heuristic": "bath_parameter_formula.guess_dt_tcut(..., check_range=False)",
+  "sampling_attempts": {
+    "GKSL": 21,
+    "HEOM": 20,
+    "PT-TEMPO": 2299,
+    "UniTEMPO": 33,
+    "HOPS": 20
+  },
+  "retained_statistics": {
+    "GKSL": {
+      "count": 20,
+      "zero_temperature_count": 2,
+      "zero_temperature_fraction": 0.1,
+      "spectral_counts": {
+        "ohmic": 14,
+        "sub_ohmic": 2,
+        "super_ohmic": 4
+      }
+    },
+    "HEOM": {
+      "count": 20,
+      "zero_temperature_count": 0,
+      "zero_temperature_fraction": 0.0,
+      "spectral_counts": {
+        "ohmic": 6,
+        "sub_ohmic": 4,
+        "super_ohmic": 10
+      }
+    },
+    "PT-TEMPO": {
+      "count": 20,
+      "zero_temperature_count": 0,
+      "zero_temperature_fraction": 0.0,
+      "spectral_counts": {
+        "ohmic": 5,
+        "sub_ohmic": 0,
+        "super_ohmic": 15
+      }
+    },
+    "UniTEMPO": {
+      "count": 20,
+      "zero_temperature_count": 8,
+      "zero_temperature_fraction": 0.4,
+      "spectral_counts": {
+        "ohmic": 8,
+        "sub_ohmic": 10,
+        "super_ohmic": 2
+      }
+    },
+    "HOPS": {
+      "count": 20,
+      "zero_temperature_count": 0,
+      "zero_temperature_fraction": 0.0,
+      "spectral_counts": {
+        "ohmic": 12,
+        "sub_ohmic": 4,
+        "super_ohmic": 4
+      }
+    }
+  },
+  "known_design_conflict": "PT-TEMPO beta=inf candidates cannot satisfy tcut/dt < 40 with the current guess_dt_tcut zero-temperature branch"
+}
